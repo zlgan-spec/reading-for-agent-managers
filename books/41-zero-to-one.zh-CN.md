@@ -4,11 +4,12 @@ kind: book
 title: "Zero to One"
 topics: ["startup"]
 guest_mentions: 4
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 41-zero-to-one.md
-source_sha256: e9d8b3f77b3128a4958f78564cfb1a1cdf3724792161722d0e39bad507390f85
+source_sha256: 6533a2f87fd7807501a63d30a565fc67350321ee6ea4c8d18d868dcd22e67450
 ---
 
 # Zero to One

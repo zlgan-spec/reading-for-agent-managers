@@ -4,11 +4,12 @@ kind: book
 title: "The Three-Body Problem"
 topics: ["novel"]
 guest_mentions: 6
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 19-the-three-body-problem.md
-source_sha256: 8626cb6c4c7cc1c2d0c10df6bc5096c4c65613a8553f2ffa7c150fc268380c2d
+source_sha256: 38f9b3bac335be64cf7e129ea00c948d031633b29f737d3b86670a3eb3d76d17
 ---
 
 # The Three-Body Problem
@@ -33,7 +34,7 @@ Liu Cixin · 小说 · 6 位嘉宾提及 · 中文版：《三体》
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 4 位嘉宾提到这本书：4 位都在闪电轮，回答最推荐哪本书。
+Lenny 的配图记了 6 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 4 位嘉宾提到这本书：4 位都在闪电轮，回答最推荐哪本书。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

@@ -4,11 +4,12 @@ kind: book
 title: "The Power Broker"
 topics: ["biography"]
 guest_mentions: 4
+transcript_guests: 1
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 40-the-power-broker.md
-source_sha256: 4c952a369430470f64efa3f6ae0211490ac368f38cbc517eb4d96317db50684e
+source_sha256: 9173ced4a45c174ed368ebcc3d28b967f62e26df310e2ab4e883e2f506402bcc
 ---
 
 # The Power Broker
@@ -31,7 +32,7 @@ Caro 为 Robert Moses 写的传记。Moses 从未赢得民选职位，却建成�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 1 位嘉宾提到这本书：1 位在闪电轮，回答最推荐哪本书。
+Lenny 的配图记了 4 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 1 位嘉宾提到这本书：1 位在闪电轮，回答最推荐哪本书。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

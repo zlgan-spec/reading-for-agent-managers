@@ -4,6 +4,7 @@ kind: book
 title: "The Power Broker"
 topics: ["biography"]
 guest_mentions: 4
+transcript_guests: 1
 body_status: catalog_only
 checked: 2026-12-02
 ---
@@ -28,7 +29,7 @@ It answers how one unelected official reshaped a city for decades. It is long; t
 
 ## 3. Who recommends it, and why
 
-1 guest mentions it in transcripts: 1 in the lightning round, answering which books they recommend most.
+Lenny's chart counts 4 mentions. The transcript archive is older than the chart, so fewer can be traced here. 1 guest mentions it in transcripts: 1 in the lightning round, answering which books they recommend most.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

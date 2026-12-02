@@ -4,11 +4,12 @@ kind: book
 title: "Thinking, Fast and Slow"
 topics: ["thinking"]
 guest_mentions: 6
+transcript_guests: 6
 body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 20-thinking-fast-and-slow.md
-source_sha256: 418f23dd5943461e41d512c55bce3d6ae41d962ca6cf6fc145b3c7c40cce7fbf
+source_sha256: b1de14417f85845fddd3c363d330e4dcdaa525ca53b5f703e838a901f7c28f13
 ---
 
 # Thinking, Fast and Slow

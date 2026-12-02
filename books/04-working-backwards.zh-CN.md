@@ -4,11 +4,12 @@ kind: book
 title: "Working Backwards"
 topics: ["startup"]
 guest_mentions: 9
+transcript_guests: 6
 body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 04-working-backwards.md
-source_sha256: a603eb64c5a9bd83214a975bbd9b12333cde88291b4b881676c0d3dd0f1881da
+source_sha256: 778486170f2069b016291c4dc420724ecd937a41699cb235fdbb8216173c9044
 ---
 
 # Working Backwards
@@ -33,7 +34,7 @@ Colin Bryar & Bill Carr · 创业 · 9 位嘉宾提及 · 中文版：《亚马�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 6 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；3 位在节目中间。
+Lenny 的配图记了 9 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 6 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；3 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

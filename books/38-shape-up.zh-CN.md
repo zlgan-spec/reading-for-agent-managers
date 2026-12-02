@@ -4,11 +4,12 @@ kind: book
 title: "Shape Up"
 topics: ["product"]
 guest_mentions: 4
+transcript_guests: 3
 body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 38-shape-up.md
-source_sha256: 711b8f494f511ab329f38d6f1496e4f90ff4fe716e3aa96e2fda9e87f632957c
+source_sha256: f8d906c29df8e14fc9b7c5cc5badf36b2700977b976ef6305c04248e6583b0be
 ---
 
 # Shape Up
@@ -33,7 +34,7 @@ Basecamp 的产品方法：先把工作塑形再承诺，以固定的六周周�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 3 位嘉宾提到这本书：1 位在闪电轮，回答最推荐哪本书；2 位在节目中间。
+Lenny 的配图记了 4 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 3 位嘉宾提到这本书：1 位在闪电轮，回答最推荐哪本书；2 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

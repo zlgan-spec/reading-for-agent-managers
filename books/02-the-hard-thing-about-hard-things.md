@@ -4,6 +4,7 @@ kind: book
 title: "The Hard Thing About Hard Things"
 topics: ["startup"]
 guest_mentions: 10
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It answers how a CEO keeps making decisions when things are going wrong. The fir
 
 ## 3. Who recommends it, and why
 
-4 guests mention it in transcripts: 3 in the lightning round, answering which books they recommend most; 1 mid-episode. 1 more appears only in show notes.
+Lenny's chart counts 10 mentions. The transcript archive is older than the chart, so fewer can be traced here. 4 guests mention it in transcripts: 3 in the lightning round, answering which books they recommend most; 1 mid-episode. 1 more appears only in show notes.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

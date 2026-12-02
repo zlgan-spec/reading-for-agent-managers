@@ -4,6 +4,7 @@ kind: book
 title: "Range"
 topics: ["thinking"]
 guest_mentions: 7
+transcript_guests: 6
 body_status: author_material_read
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It answers whether you should specialise early, using research on athletes, scie
 
 ## 3. Who recommends it, and why
 
-6 guests mention it in transcripts: 2 in the lightning round, answering which books they recommend most; 4 mid-episode.
+Lenny's chart counts 7 mentions. The transcript archive is older than the chart, so fewer can be traced here. 6 guests mention it in transcripts: 2 in the lightning round, answering which books they recommend most; 4 mid-episode.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

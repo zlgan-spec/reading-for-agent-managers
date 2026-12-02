@@ -4,11 +4,12 @@ kind: book
 title: "The Design of Everyday Things"
 topics: ["design"]
 guest_mentions: 7
+transcript_guests: 5
 body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 12-the-design-of-everyday-things.md
-source_sha256: de348cba687f3b36550e64d00e5bdc796819fc41aa33b07c9a95732b8f83b76e
+source_sha256: bf487d424387a5b067a96c224ee84d5982dfc46385fcb68d64596b812f814a66
 ---
 
 # The Design of Everyday Things
@@ -33,7 +34,7 @@ Don Norman · 设计 · 7 位嘉宾提及 · 中文版：《设计心理学1》
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 5 位嘉宾提到这本书：5 位都在闪电轮，回答最推荐哪本书。
+Lenny 的配图记了 7 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 5 位嘉宾提到这本书：5 位都在闪电轮，回答最推荐哪本书。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

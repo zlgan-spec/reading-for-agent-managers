@@ -4,11 +4,12 @@ kind: book
 title: "Crossing the Chasm"
 topics: ["product"]
 guest_mentions: 8
+transcript_guests: 5
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 05-crossing-the-chasm.md
-source_sha256: 0e423cf77ca86faabf612fd8cf2403aa060f359e26e9325c82d37a584ab28179
+source_sha256: 9b850abc8fa2e918a4159ca86a0f5cce5a0c20c19f3bd4b1bd522087a354c374
 ---
 
 # Crossing the Chasm
@@ -33,7 +34,7 @@ Moore 认为，新技术产品会卡在一道缺口里，也就是“鸿沟”�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 5 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；2 位在节目中间。另有 1 处只出现在节目简介里。
+Lenny 的配图记了 8 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 5 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；2 位在节目中间。另有 1 处只出现在节目简介里。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

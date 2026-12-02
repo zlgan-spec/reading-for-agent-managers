@@ -4,6 +4,7 @@ kind: book
 title: "Build"
 topics: ["startup"]
 guest_mentions: 6
+transcript_guests: 5
 body_status: intro_read
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It answers practical questions about building products and teams, written as sho
 
 ## 3. Who recommends it, and why
 
-5 guests mention it in transcripts: 5 in the lightning round, answering which books they recommend most. 1 more appears only in show notes.
+Lenny's chart counts 6 mentions. The transcript archive is older than the chart, so fewer can be traced here. 5 guests mention it in transcripts: 5 in the lightning round, answering which books they recommend most. 1 more appears only in show notes.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

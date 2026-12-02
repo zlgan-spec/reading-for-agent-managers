@@ -4,11 +4,12 @@ kind: book
 title: "The Goal"
 topics: ["novel"]
 guest_mentions: 5
+transcript_guests: 5
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 29-the-goal.md
-source_sha256: 0756bccbccf52e83e056ffa6d829d2b985fb3070e78875c432ed891fb8ef1002
+source_sha256: 623618aca13396c491b6c86a36bae6e04e0bb8755d46689d767f008ae39d2767
 ---
 
 # The Goal

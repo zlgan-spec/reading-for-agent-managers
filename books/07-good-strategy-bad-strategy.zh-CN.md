@@ -4,11 +4,12 @@ kind: book
 title: "Good Strategy Bad Strategy"
 topics: ["strategy"]
 guest_mentions: 7
+transcript_guests: 5
 body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 07-good-strategy-bad-strategy.md
-source_sha256: d6223878d243607459be04be1f43a88e60bfd6f9dbf4b399f9f108c69596fd31
+source_sha256: ef148921be9d8c5dbe0b9e78b87a407393d107fa8bc0b2243b891c2e084de7de
 ---
 
 # Good Strategy Bad Strategy
@@ -33,7 +34,7 @@ Rumelt 把战略和目标分开。好战略有一个内核：诊断、指导方�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 5 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；2 位在节目中间。
+Lenny 的配图记了 7 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 5 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；2 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

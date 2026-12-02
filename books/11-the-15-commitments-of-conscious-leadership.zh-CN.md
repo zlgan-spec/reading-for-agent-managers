@@ -4,11 +4,12 @@ kind: book
 title: "The 15 Commitments of Conscious Leadership"
 topics: ["management"]
 guest_mentions: 7
+transcript_guests: 7
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 11-the-15-commitments-of-conscious-leadership.md
-source_sha256: d5f482a65b83be3f388ac9372d608b80e68966704a1b388987d88ae4ba142e15
+source_sha256: d0249ba7277e439b84774b0b90c79fd6849986b62627adc4db8a4d9c7bb75688
 ---
 
 # The 15 Commitments of Conscious Leadership

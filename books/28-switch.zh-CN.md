@@ -4,11 +4,12 @@ kind: book
 title: "Switch"
 topics: ["management"]
 guest_mentions: 5
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 28-switch.md
-source_sha256: e91fe1d21c6ced021ea407428fd8bacce056e05c5e46b75fa6c5b006873d9fe6
+source_sha256: efd71128a363e06a479f48d934660dc86dd82d0c5f00eeb1148a1298d9214c6c
 ---
 
 # Switch
@@ -33,7 +34,7 @@ Chip Heath & Dan Heath · 管理 · 5 位嘉宾提及 · 中文版：《瞬变�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 4 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
+Lenny 的配图记了 5 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 4 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

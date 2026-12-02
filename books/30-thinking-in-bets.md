@@ -4,6 +4,7 @@ kind: book
 title: "Thinking in Bets"
 topics: ["thinking"]
 guest_mentions: 5
+transcript_guests: 3
 body_status: sections_read
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It answers how to make and review decisions when luck and hidden information mat
 
 ## 3. Who recommends it, and why
 
-3 guests mention it in transcripts: 2 in the lightning round, answering which books they recommend most; 1 mid-episode.
+Lenny's chart counts 5 mentions. The transcript archive is older than the chart, so fewer can be traced here. 3 guests mention it in transcripts: 2 in the lightning round, answering which books they recommend most; 1 mid-episode.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

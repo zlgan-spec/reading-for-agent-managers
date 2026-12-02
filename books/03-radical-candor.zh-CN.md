@@ -4,11 +4,12 @@ kind: book
 title: "Radical Candor"
 topics: ["management"]
 guest_mentions: 10
+transcript_guests: 6
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 03-radical-candor.md
-source_sha256: d9cad746bc8c1c310e4d915c655ed2cf322cd0990a48beeeb4b981de620aab2e
+source_sha256: 6184f2607a6833ca966f06316e526a074659469da3f01987e823b680be488711
 ---
 
 # Radical Candor
@@ -33,7 +34,7 @@ Scott 给上司的规则：同时做到真正关心，和直接挑战。没有�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 6 位嘉宾提到这本书：4 位在闪电轮，回答最推荐哪本书；2 位在节目中间。
+Lenny 的配图记了 10 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 6 位嘉宾提到这本书：4 位在闪电轮，回答最推荐哪本书；2 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

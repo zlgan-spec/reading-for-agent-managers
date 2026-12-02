@@ -4,11 +4,12 @@ kind: book
 title: "The Hard Thing About Hard Things"
 topics: ["startup"]
 guest_mentions: 10
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 02-the-hard-thing-about-hard-things.md
-source_sha256: a32e609b240acdfaa05c85c11d5627f82ae60d873f41b08892d34193893450f6
+source_sha256: 9cc2d30cce1ee9db087286a52a88a8e9ceb4308b811673a31fd2c377f753cb8a
 ---
 
 # The Hard Thing About Hard Things
@@ -33,7 +34,7 @@ Horowitz 写的是没有公式的那些问题：裁员、解雇高管、降朋�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 4 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；1 位在节目中间。另有 1 处只出现在节目简介里。
+Lenny 的配图记了 10 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 4 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；1 位在节目中间。另有 1 处只出现在节目简介里。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

@@ -4,11 +4,12 @@ kind: book
 title: "The Innovator’s Dilemma"
 topics: ["strategy"]
 guest_mentions: 7
+transcript_guests: 5
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 13-the-innovator-s-dilemma.md
-source_sha256: eac77307f319168d59551328dac0a007595a30430befbfa5b4ed03fadcdb7cfc
+source_sha256: fda339c33c6cfa894e5752585e3187c105715bf6340fdb060858e4c429490a96
 ---
 
 # The Innovator’s Dilemma
@@ -33,7 +34,7 @@ Christensen 说明，经营得好的公司也会失败，而且往往是因为�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 5 位嘉宾提到这本书：5 位都在闪电轮，回答最推荐哪本书。另有 1 处只出现在节目简介里。
+Lenny 的配图记了 7 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 5 位嘉宾提到这本书：5 位都在闪电轮，回答最推荐哪本书。另有 1 处只出现在节目简介里。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

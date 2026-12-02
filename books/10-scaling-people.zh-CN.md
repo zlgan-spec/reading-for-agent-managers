@@ -4,11 +4,12 @@ kind: book
 title: "Scaling People"
 topics: ["management"]
 guest_mentions: 7
+transcript_guests: 5
 body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 10-scaling-people.md
-source_sha256: d3859578d7748930c3dc7a8074bc70371f1725c5f4ae08af6c2e738afb1ec507
+source_sha256: 750c26fc8241d5171fbf2a7ddbc4584be56a8d720fd09929b6a5ca3ed6b9f98a
 ---
 
 # Scaling People
@@ -33,7 +34,7 @@ Claire Hughes Johnson · 管理 · 7 位嘉宾提及
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 5 位嘉宾提到这本书：4 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
+Lenny 的配图记了 7 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 5 位嘉宾提到这本书：4 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

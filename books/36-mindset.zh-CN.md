@@ -4,11 +4,12 @@ kind: book
 title: "Mindset"
 topics: ["thinking"]
 guest_mentions: 4
+transcript_guests: 3
 body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 36-mindset.md
-source_sha256: 57d69454f34411e3cd11879f27910e5994ee5e3cd7a0f0e00bf18e90d353114c
+source_sha256: 95687ceb83bef77a62a35d97b0d1769bf43269275c2f242712db8fbc899c0eb8
 ---
 
 # Mindset
@@ -33,7 +34,7 @@ Dweck 对比两种心态：固定心态认为能力是定死的；成长心态�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 3 位嘉宾提到这本书：1 位在闪电轮，回答最推荐哪本书；2 位在节目中间。
+Lenny 的配图记了 4 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 3 位嘉宾提到这本书：1 位在闪电轮，回答最推荐哪本书；2 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

@@ -4,11 +4,12 @@ kind: book
 title: "Never Split the Difference"
 topics: ["communication"]
 guest_mentions: 6
+transcript_guests: 5
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 16-never-split-the-difference.md
-source_sha256: 2c36f10665110eef950ad42a7e6b127eb4371d09c58a2207a9550ad467329046
+source_sha256: fabc95367cfb6a327c09d9bb8a54598b31140d3ac823fbe50576120f4a7dfca4
 ---
 
 # Never Split the Difference
@@ -33,7 +34,7 @@ Chris Voss & Tahl Raz · 沟通 · 6 位嘉宾提及 · 中文版：《掌控谈
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 5 位嘉宾提到这本书：4 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
+Lenny 的配图记了 6 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 5 位嘉宾提到这本书：4 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

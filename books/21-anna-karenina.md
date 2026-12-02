@@ -4,6 +4,7 @@ kind: book
 title: "Anna Karenina"
 topics: ["novel"]
 guest_mentions: 5
+transcript_guests: 2
 body_status: catalog_only
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ Guests offer it as their favourite novel, not as a business book. Dan Shipper li
 
 ## 3. Who recommends it, and why
 
-2 guests mention it in transcripts: 2 in the lightning round, answering which books they recommend most.
+Lenny's chart counts 5 mentions. The transcript archive is older than the chart, so fewer can be traced here. 2 guests mention it in transcripts: 2 in the lightning round, answering which books they recommend most.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

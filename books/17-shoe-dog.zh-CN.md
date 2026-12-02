@@ -4,11 +4,12 @@ kind: book
 title: "Shoe Dog"
 topics: ["startup"]
 guest_mentions: 6
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 17-shoe-dog.md
-source_sha256: b94e018f328eee7779b755bf0fcf133c961f08357049bc854e1e29d7ab58675b
+source_sha256: a3a8314b005714ec5486a09717fbcbfe42f170805dc324ffbfad715f6c6d4329
 ---
 
 # Shoe Dog
@@ -33,7 +34,7 @@ Nike 的联合创始人讲述公司早期：从以 Blue Ribbon Sports 的名义�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 4 位嘉宾提到这本书：4 位都在闪电轮，回答最推荐哪本书。另有 1 处只出现在节目简介里。
+Lenny 的配图记了 6 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 4 位嘉宾提到这本书：4 位都在闪电轮，回答最推荐哪本书。另有 1 处只出现在节目简介里。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

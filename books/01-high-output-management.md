@@ -4,6 +4,7 @@ kind: book
 title: "High Output Management"
 topics: ["management"]
 guest_mentions: 11
+transcript_guests: 11
 body_status: intro_read
 checked: 2026-12-02
 ---

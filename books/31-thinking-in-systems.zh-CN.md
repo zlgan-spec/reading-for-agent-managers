@@ -4,11 +4,12 @@ kind: book
 title: "Thinking in Systems"
 topics: ["thinking"]
 guest_mentions: 5
+transcript_guests: 5
 body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 31-thinking-in-systems.md
-source_sha256: e90e335326a7e267a37f865c5d650f28d1e8d8ec6dcfc123bb7f159fe4349c0f
+source_sha256: 3b36630926d408e3dc89d8ce0707c6db0160f807e6365af5d36aa99fc9fefa9d
 ---
 
 # Thinking in Systems

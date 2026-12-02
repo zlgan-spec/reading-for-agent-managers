@@ -4,11 +4,12 @@ kind: book
 title: "High Output Management"
 topics: ["management"]
 guest_mentions: 11
+transcript_guests: 11
 body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 01-high-output-management.md
-source_sha256: a87cdd2f6aa5f7dcb207556f9ac51c94866d1f9f30ecd0503bdf0ca77552848e
+source_sha256: 07ab707ce74b6d03e48b8790d456225e559f1b03a11e67a32fd6f8a0e6f8cf56
 ---
 
 # High Output Management

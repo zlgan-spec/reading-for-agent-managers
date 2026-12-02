@@ -4,11 +4,12 @@ kind: book
 title: "The Lean Startup"
 topics: ["startup"]
 guest_mentions: 6
+transcript_guests: 5
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 18-the-lean-startup.md
-source_sha256: 24ac05a2551ddfa0939c43d9612ac68a3c42c29a5ac6c47b761dabce07cd105b
+source_sha256: 658795e5962176c57991cd00893f25066b602aff4e0afee1c25af7c2408d245a
 ---
 
 # The Lean Startup
@@ -33,7 +34,7 @@ Eric Ries · 创业 · 6 位嘉宾提及 · 中文版：《精益创业》
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 5 位嘉宾提到这本书：2 位在闪电轮，回答最推荐哪本书；3 位在节目中间。
+Lenny 的配图记了 6 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 5 位嘉宾提到这本书：2 位在闪电轮，回答最推荐哪本书；3 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

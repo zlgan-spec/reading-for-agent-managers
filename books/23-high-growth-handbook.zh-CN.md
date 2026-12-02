@@ -4,11 +4,12 @@ kind: book
 title: "High Growth Handbook"
 topics: ["startup"]
 guest_mentions: 5
+transcript_guests: 4
 body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 23-high-growth-handbook.md
-source_sha256: e10dfb7d37bac0ada7c516eb0d8217e573e1f58ff6403d1dcfc28a46b4e88198
+source_sha256: f8938b6bf4647a4e8e49bfe9140bb7ef0c8f7e8fe92dc1cdf3608ffda676ef90
 ---
 
 # High Growth Handbook
@@ -33,7 +34,7 @@ Elad Gil · 创业 · 5 位嘉宾提及 · 中文版：《高增长手册》
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 4 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
+Lenny 的配图记了 5 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 4 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

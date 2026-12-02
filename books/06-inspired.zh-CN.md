@@ -4,11 +4,12 @@ kind: book
 title: "Inspired"
 topics: ["product"]
 guest_mentions: 8
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 06-inspired.md
-source_sha256: 91142d6cf948390ce1f73dead54c2c7145baf1ddd323cef87a74b3aa10287df0
+source_sha256: 55f99cf9e0d5cd9bebeb3e68eb7652cab818ceddc1478000966711883a16a998
 ---
 
 # Inspired
@@ -33,7 +34,7 @@ Cagan 讲产品发现的手册：在工程动手之前，先找到一个有价�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 4 位嘉宾提到这本书：4 位都在闪电轮，回答最推荐哪本书。
+Lenny 的配图记了 8 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 4 位嘉宾提到这本书：4 位都在闪电轮，回答最推荐哪本书。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

@@ -4,11 +4,12 @@ kind: book
 title: "How to Win Friends and Influence People"
 topics: ["communication"]
 guest_mentions: 5
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 25-how-to-win-friends-and-influence-people.md
-source_sha256: b54b5255dfa3ce6a585f89e4bc7cd89fb900b9887718f4b0ca09df8f136c6d60
+source_sha256: cddf40bfa41a74d24e47b956cc9d956db8bff49dc8ee53aee51ced889b25f4a6
 ---
 
 # How to Win Friends and Influence People
@@ -33,7 +34,7 @@ Carnegie 与人相处的规则：不要批评，对别人真正感兴趣，让�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 4 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
+Lenny 的配图记了 5 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 4 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

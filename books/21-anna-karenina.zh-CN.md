@@ -4,11 +4,12 @@ kind: book
 title: "Anna Karenina"
 topics: ["novel"]
 guest_mentions: 5
+transcript_guests: 2
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 21-anna-karenina.md
-source_sha256: b2b530cc47a271933085baf0a18624b900765d476965d4a8fdc858b1d97ff7f4
+source_sha256: c1534604036ae593f4bad9c3ab25880d458615944c617f13b186b5424d52e24b
 ---
 
 # Anna Karenina
@@ -33,7 +34,7 @@ Tolstoy 的小说一边写 Anna 的婚外情及其代价，一边写 Levin 在�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 2 位嘉宾提到这本书：2 位都在闪电轮，回答最推荐哪本书。
+Lenny 的配图记了 5 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 2 位嘉宾提到这本书：2 位都在闪电轮，回答最推荐哪本书。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

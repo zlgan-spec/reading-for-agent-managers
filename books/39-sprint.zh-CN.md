@@ -4,11 +4,12 @@ kind: book
 title: "Sprint"
 topics: ["product"]
 guest_mentions: 4
+transcript_guests: 3
 body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 39-sprint.md
-source_sha256: 240f13e8172c97919f8cbe420598f370bffd9c720647fd981ed216283ad0d54c
+source_sha256: f4dee631de3087e76f547384ab5eeee224c32aab103efb2d4dc0c84deb96dbc1
 ---
 
 # Sprint
@@ -33,7 +34,7 @@ Jake Knapp, John Zeratsky & Braden Kowitz · 产品 · 4 位嘉宾提及 · 中�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 3 位嘉宾提到这本书：2 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
+Lenny 的配图记了 4 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 3 位嘉宾提到这本书：2 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

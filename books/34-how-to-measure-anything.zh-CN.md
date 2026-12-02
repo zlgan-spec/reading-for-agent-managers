@@ -4,11 +4,12 @@ kind: book
 title: "How to Measure Anything"
 topics: ["thinking"]
 guest_mentions: 4
+transcript_guests: 3
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 34-how-to-measure-anything.md
-source_sha256: c1f60aee0d1f51980fc40421cf7766832ebfa9d009b02fcb85ffb64d23ea30f6
+source_sha256: ed2020ddd3db7066c876180f7f59dafa8b234513ba8bb1f76104dd87d01e48d2
 ---
 
 # How to Measure Anything
@@ -33,7 +34,7 @@ Hubbard 认为，决策所依赖的任何东西都可以测量，因为测量的
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 3 位嘉宾提到这本书：3 位都在闪电轮，回答最推荐哪本书。
+Lenny 的配图记了 4 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 3 位嘉宾提到这本书：3 位都在闪电轮，回答最推荐哪本书。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

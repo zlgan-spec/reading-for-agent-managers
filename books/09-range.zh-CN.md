@@ -4,11 +4,12 @@ kind: book
 title: "Range"
 topics: ["thinking"]
 guest_mentions: 7
+transcript_guests: 6
 body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 09-range.md
-source_sha256: 126e7aff3579e4bcc19927989a8e9962bdcfdef4015d21d9cd0d5ca24d2279ff
+source_sha256: 36a7264ced73e3d61f35c837775fb4c38c11c82e300d40545ab6c86ae4b74fcc
 ---
 
 # Range
@@ -33,7 +34,7 @@ Epstein 反对过早专精：在规则不清的“邪恶”领域里，经历更
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 6 位嘉宾提到这本书：2 位在闪电轮，回答最推荐哪本书；4 位在节目中间。
+Lenny 的配图记了 7 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 6 位嘉宾提到这本书：2 位在闪电轮，回答最推荐哪本书；4 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

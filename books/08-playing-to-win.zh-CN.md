@@ -4,11 +4,12 @@ kind: book
 title: "Playing to Win"
 topics: ["strategy"]
 guest_mentions: 7
+transcript_guests: 5
 body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 08-playing-to-win.md
-source_sha256: f234308a8da466703567616dde93adde0828624b51e27a68c91de8068781d771
+source_sha256: f460e9b6e1fe4edf1874cffcd97b7a65fcbd6acfe2a04a5afa8a67e76500ed5e
 ---
 
 # Playing to Win
@@ -33,7 +34,7 @@ A.G. Lafley & Roger L. Martin · 战略 · 7 位嘉宾提及 · 中文版：《�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 5 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；2 位在节目中间。
+Lenny 的配图记了 7 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 5 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；2 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

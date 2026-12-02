@@ -4,6 +4,7 @@ kind: book
 title: "The Three-Body Problem"
 topics: ["novel"]
 guest_mentions: 6
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ Guests read it as a mind-expander, not for business lessons. Kiriti Badam reads 
 
 ## 3. Who recommends it, and why
 
-4 guests mention it in transcripts: 4 in the lightning round, answering which books they recommend most.
+Lenny's chart counts 6 mentions. The transcript archive is older than the chart, so fewer can be traced here. 4 guests mention it in transcripts: 4 in the lightning round, answering which books they recommend most.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

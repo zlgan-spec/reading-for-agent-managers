@@ -4,6 +4,7 @@ kind: book
 title: "The Design of Everyday Things"
 topics: ["design"]
 guest_mentions: 7
+transcript_guests: 5
 body_status: intro_read
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It answers why everyday objects confuse people and how design can make the right
 
 ## 3. Who recommends it, and why
 
-5 guests mention it in transcripts: 5 in the lightning round, answering which books they recommend most.
+Lenny's chart counts 7 mentions. The transcript archive is older than the chart, so fewer can be traced here. 5 guests mention it in transcripts: 5 in the lightning round, answering which books they recommend most.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

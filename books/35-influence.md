@@ -4,6 +4,7 @@ kind: book
 title: "Influence"
 topics: ["communication"]
 guest_mentions: 4
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 ---

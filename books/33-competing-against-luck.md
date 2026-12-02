@@ -4,6 +4,7 @@ kind: book
 title: "Competing Against Luck"
 topics: ["product"]
 guest_mentions: 4
+transcript_guests: 4
 body_status: author_material_read
 checked: 2026-12-02
 ---

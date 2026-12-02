@@ -4,11 +4,12 @@ kind: book
 title: "Influence"
 topics: ["communication"]
 guest_mentions: 4
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 35-influence.md
-source_sha256: 86dfda1a409a95bef7a7f2e5a1cb5612c702c9ce784c1208a96dc81d8dfdde8e
+source_sha256: f8aa1e31cbb177e5b1216ba5937ad4d8c0dc18a574e77788a190e1ee8ed80710
 ---
 
 # Influence

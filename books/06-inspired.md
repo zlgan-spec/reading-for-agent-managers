@@ -4,6 +4,7 @@ kind: book
 title: "Inspired"
 topics: ["product"]
 guest_mentions: 8
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It answers how strong tech companies decide what to build, and covers roles, dis
 
 ## 3. Who recommends it, and why
 
-4 guests mention it in transcripts: 4 in the lightning round, answering which books they recommend most.
+Lenny's chart counts 8 mentions. The transcript archive is older than the chart, so fewer can be traced here. 4 guests mention it in transcripts: 4 in the lightning round, answering which books they recommend most.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

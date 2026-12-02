@@ -4,11 +4,12 @@ kind: book
 title: "Good to Great"
 topics: ["strategy"]
 guest_mentions: 5
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 22-good-to-great.md
-source_sha256: 0432872a7b3201ac7d3f553161a97ad68eeae1399bf3f038d3020ffbf5c855fd
+source_sha256: ad4dfa5e426752dd6fbe908195d2b2212c1e300307e989e46a28c83b43e78976
 ---
 
 # Good to Great
@@ -33,7 +34,7 @@ Collins 把从好业绩跃升到卓越的公司，和同行业里没有跃升的
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 4 位嘉宾提到这本书，都在闪电轮，回答最推荐哪本书。
+Lenny 的配图记了 5 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 4 位嘉宾提到这本书，都在闪电轮，回答最推荐哪本书。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

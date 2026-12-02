@@ -4,6 +4,7 @@ kind: book
 title: "Thinking in Systems"
 topics: ["thinking"]
 guest_mentions: 5
+transcript_guests: 5
 body_status: sections_read
 checked: 2026-12-02
 ---

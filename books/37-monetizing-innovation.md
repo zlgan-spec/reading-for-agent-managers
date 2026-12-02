@@ -4,6 +4,7 @@ kind: book
 title: "Monetizing Innovation"
 topics: ["product"]
 guest_mentions: 4
+transcript_guests: 2
 body_status: intro_read
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It answers how to avoid building products nobody pays for: talk willingness to p
 
 ## 3. Who recommends it, and why
 
-2 guests mention it in transcripts: 1 in the lightning round, answering which books they recommend most; 1 mid-episode.
+Lenny's chart counts 4 mentions. The transcript archive is older than the chart, so fewer can be traced here. 2 guests mention it in transcripts: 1 in the lightning round, answering which books they recommend most; 1 mid-episode.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

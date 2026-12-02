@@ -4,6 +4,7 @@ kind: book
 title: "Good to Great"
 topics: ["strategy"]
 guest_mentions: 5
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It asks why some companies make the leap and most don't. Its best-known ideas ar
 
 ## 3. Who recommends it, and why
 
-4 guests mention it in transcripts, all in the lightning round, answering which books they recommend most.
+Lenny's chart counts 5 mentions. The transcript archive is older than the chart, so fewer can be traced here. 4 guests mention it in transcripts, all in the lightning round, answering which books they recommend most.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

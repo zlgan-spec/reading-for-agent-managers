@@ -4,11 +4,12 @@ kind: book
 title: "Thinking in Bets"
 topics: ["thinking"]
 guest_mentions: 5
+transcript_guests: 3
 body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 30-thinking-in-bets.md
-source_sha256: 988c01cbef13cdf9fcde33721e36fd74a324117f73185ea419f28b58d61a1337
+source_sha256: 19fd32ba26575d77689dcce3fdd347289e754517f0b53f1890bf9b2d37cf1e7b
 ---
 
 # Thinking in Bets
@@ -33,7 +34,7 @@ Duke 曾是扑克冠军。她认为，判断决策应该看做决定时的概率
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 3 位嘉宾提到这本书：2 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
+Lenny 的配图记了 5 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 3 位嘉宾提到这本书：2 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

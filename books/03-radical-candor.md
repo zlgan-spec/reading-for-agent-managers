@@ -4,6 +4,7 @@ kind: book
 title: "Radical Candor"
 topics: ["management"]
 guest_mentions: 10
+transcript_guests: 6
 body_status: catalog_only
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It answers how to give praise and criticism without damaging the relationship, a
 
 ## 3. Who recommends it, and why
 
-6 guests mention it in transcripts: 4 in the lightning round, answering which books they recommend most; 2 mid-episode.
+Lenny's chart counts 10 mentions. The transcript archive is older than the chart, so fewer can be traced here. 6 guests mention it in transcripts: 4 in the lightning round, answering which books they recommend most; 2 mid-episode.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

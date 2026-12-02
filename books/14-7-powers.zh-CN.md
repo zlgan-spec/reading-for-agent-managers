@@ -4,11 +4,12 @@ kind: book
 title: "7 Powers"
 topics: ["strategy"]
 guest_mentions: 6
+transcript_guests: 3
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 14-7-powers.md
-source_sha256: 4e10c428055ace78febd80ed408a85873fafcbfdfda3ab7fb543af4d995ef31f
+source_sha256: 12500517598f1f7bbc6518de451b241ce4629ca6c77905e305ac0c56cfec88a1
 ---
 
 # 7 Powers
@@ -33,7 +34,7 @@ Helmer 列出持久优势的七个来源：规模经济、网络经济、反定�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 3 位嘉宾提到这本书：2 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
+Lenny 的配图记了 6 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 3 位嘉宾提到这本书：2 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

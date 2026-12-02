@@ -4,6 +4,7 @@ kind: book
 title: "Sprint"
 topics: ["product"]
 guest_mentions: 4
+transcript_guests: 3
 body_status: author_material_read
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It asks how to decide and test an idea before building it, and answers with a fi
 
 ## 3. Who recommends it, and why
 
-3 guests mention it in transcripts: 2 in the lightning round, answering which books they recommend most; 1 mid-episode.
+Lenny's chart counts 4 mentions. The transcript archive is older than the chart, so fewer can be traced here. 3 guests mention it in transcripts: 2 in the lightning round, answering which books they recommend most; 1 mid-episode.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

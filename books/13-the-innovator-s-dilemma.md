@@ -4,6 +4,7 @@ kind: book
 title: "The Innovator’s Dilemma"
 topics: ["strategy"]
 guest_mentions: 7
+transcript_guests: 5
 body_status: catalog_only
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It answers why great firms lose to newcomers, using the hard disk drive and mech
 
 ## 3. Who recommends it, and why
 
-5 guests mention it in transcripts: 5 in the lightning round, answering which books they recommend most. 1 more appears only in show notes.
+Lenny's chart counts 7 mentions. The transcript archive is older than the chart, so fewer can be traced here. 5 guests mention it in transcripts: 5 in the lightning round, answering which books they recommend most. 1 more appears only in show notes.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

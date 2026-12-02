@@ -4,11 +4,12 @@ kind: book
 title: "Atomic Habits"
 topics: ["habit"]
 guest_mentions: 4
+transcript_guests: 4
 body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 32-atomic-habits.md
-source_sha256: 0a7ffc1e7cbfd8c64f5d2d624a2ab0cdd2f070c68c620ee031e31ebce99669fa
+source_sha256: 874759293a4f50504c59d6ac01527a0b90d31beb3d2b7c2250c0aa9339c2c6bf
 ---
 
 # Atomic Habits

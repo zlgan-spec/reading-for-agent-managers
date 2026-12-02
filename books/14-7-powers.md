@@ -4,6 +4,7 @@ kind: book
 title: "7 Powers"
 topics: ["strategy"]
 guest_mentions: 6
+transcript_guests: 3
 body_status: catalog_only
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It answers what makes a business durable, and when in a company's life each powe
 
 ## 3. Who recommends it, and why
 
-3 guests mention it in transcripts: 2 in the lightning round, answering which books they recommend most; 1 mid-episode.
+Lenny's chart counts 6 mentions. The transcript archive is older than the chart, so fewer can be traced here. 3 guests mention it in transcripts: 2 in the lightning round, answering which books they recommend most; 1 mid-episode.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

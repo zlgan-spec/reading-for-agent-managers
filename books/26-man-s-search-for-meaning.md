@@ -4,6 +4,7 @@ kind: book
 title: "Man's Search for Meaning"
 topics: ["biography"]
 guest_mentions: 5
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It asks what keeps a person going when everything else is taken away. Most guest
 
 ## 3. Who recommends it, and why
 
-4 guests mention it in transcripts: 3 in the lightning round, answering which books they recommend most; 1 mid-episode. 1 more appears only in show notes.
+Lenny's chart counts 5 mentions. The transcript archive is older than the chart, so fewer can be traced here. 4 guests mention it in transcripts: 3 in the lightning round, answering which books they recommend most; 1 mid-episode. 1 more appears only in show notes.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

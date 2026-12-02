@@ -4,11 +4,12 @@ kind: book
 title: "Pachinko"
 topics: ["novel"]
 guest_mentions: 4
+transcript_guests: 3
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 42-pachinko.md
-source_sha256: bd444454ba39837eb73f0a5de152b9bb5369ab423ce9120d9651c97fc643a5d0
+source_sha256: ab9cdbf4fd150d0d73b967581c79dea11abcfeb4cb211e97ec0fda89302e7e95
 ---
 
 # Pachinko
@@ -33,7 +34,7 @@ Min Jin Lee · 小说 · 4 位嘉宾提及 · 中文版：《柏青哥》
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 3 位嘉宾提到这本书：3 位都在闪电轮，回答最推荐哪本书。
+Lenny 的配图记了 4 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 3 位嘉宾提到这本书：3 位都在闪电轮，回答最推荐哪本书。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

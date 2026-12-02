@@ -4,6 +4,7 @@ kind: book
 title: "How to Measure Anything"
 topics: ["thinking"]
 guest_mentions: 4
+transcript_guests: 3
 body_status: catalog_only
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It asks how to measure what looks unmeasurable, and answers with calibrated esti
 
 ## 3. Who recommends it, and why
 
-3 guests mention it in transcripts: 3 in the lightning round, answering which books they recommend most.
+Lenny's chart counts 4 mentions. The transcript archive is older than the chart, so fewer can be traced here. 3 guests mention it in transcripts: 3 in the lightning round, answering which books they recommend most.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

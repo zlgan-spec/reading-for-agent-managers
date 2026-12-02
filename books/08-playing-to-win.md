@@ -4,6 +4,7 @@ kind: book
 title: "Playing to Win"
 topics: ["strategy"]
 guest_mentions: 7
+transcript_guests: 5
 body_status: author_material_read
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It answers "strategy is not complex, but it is hard" (publisher description), an
 
 ## 3. Who recommends it, and why
 
-5 guests mention it in transcripts: 3 in the lightning round, answering which books they recommend most; 2 mid-episode.
+Lenny's chart counts 7 mentions. The transcript archive is older than the chart, so fewer can be traced here. 5 guests mention it in transcripts: 3 in the lightning round, answering which books they recommend most; 2 mid-episode.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

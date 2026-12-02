@@ -4,6 +4,7 @@ kind: book
 title: "The 15 Commitments of Conscious Leadership"
 topics: ["management"]
 guest_mentions: 7
+transcript_guests: 7
 body_status: catalog_only
 checked: 2026-12-02
 ---

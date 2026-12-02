@@ -4,11 +4,12 @@ kind: book
 title: "Obviously Awesome"
 topics: ["product"]
 guest_mentions: 5
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 27-obviously-awesome.md
-source_sha256: d63456dd4f92f84407f20325de32a3f1bff966100e1529396fa252dc6511dbc8
+source_sha256: 9d3b8c0a0e8a6eb58b5e80c78d4785ea56f14cd7d07bd3866e340ec64e0b7f5b
 ---
 
 # Obviously Awesome
@@ -33,7 +34,7 @@ Dunford 一步步讲如何给产品定位，让客户明白它是什么、为什
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 4 位嘉宾提到这本书，都在闪电轮，回答最推荐哪本书。
+Lenny 的配图记了 5 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 4 位嘉宾提到这本书，都在闪电轮，回答最推荐哪本书。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

@@ -4,11 +4,12 @@ kind: book
 title: "Man's Search for Meaning"
 topics: ["biography"]
 guest_mentions: 5
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 26-man-s-search-for-meaning.md
-source_sha256: 9f2af572922f3fcf6296d8f16f67330b18449b39cec029d90314cbc0a9600603
+source_sha256: 5bc291caced960fdd8faa6ccf5b0584cac837b3d2e61a9d5355aacbec49d3df8
 ---
 
 # Man's Search for Meaning
@@ -33,7 +34,7 @@ Frankl 讲述自己在纳粹集中营活下来的经历，再解释意义疗法�
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 4 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；1 位在节目中间。另有 1 处只出现在节目简介里。
+Lenny 的配图记了 5 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 4 位嘉宾提到这本书：3 位在闪电轮，回答最推荐哪本书；1 位在节目中间。另有 1 处只出现在节目简介里。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

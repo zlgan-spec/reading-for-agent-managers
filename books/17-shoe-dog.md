@@ -4,6 +4,7 @@ kind: book
 title: "Shoe Dog"
 topics: ["startup"]
 guest_mentions: 6
+transcript_guests: 4
 body_status: catalog_only
 checked: 2026-12-02
 ---
@@ -30,7 +31,7 @@ It answers what the early, uncertain years of a famous company actually felt lik
 
 ## 3. Who recommends it, and why
 
-4 guests mention it in transcripts: 4 in the lightning round, answering which books they recommend most. 1 more appears only in show notes.
+Lenny's chart counts 6 mentions. The transcript archive is older than the chart, so fewer can be traced here. 4 guests mention it in transcripts: 4 in the lightning round, answering which books they recommend most. 1 more appears only in show notes.
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|

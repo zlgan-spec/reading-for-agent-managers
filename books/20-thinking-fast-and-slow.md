@@ -4,6 +4,7 @@ kind: book
 title: "Thinking, Fast and Slow"
 topics: ["thinking"]
 guest_mentions: 6
+transcript_guests: 6
 body_status: sections_read
 checked: 2026-12-02
 ---

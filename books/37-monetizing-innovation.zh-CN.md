@@ -4,11 +4,12 @@ kind: book
 title: "Monetizing Innovation"
 topics: ["product"]
 guest_mentions: 4
+transcript_guests: 2
 body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 37-monetizing-innovation.md
-source_sha256: e7a7d81c0bd03081deb932f5d6cb784d8685f8efb2577b15c6a8a9dd541c557c
+source_sha256: eb457794ded9cf4798aa1e5cbf83e3f921a80099fd9020882006618f13cb517d
 ---
 
 # Monetizing Innovation
@@ -33,7 +34,7 @@ Madhavan Ramanujam & Georg Tacke · 产品 · 4 位嘉宾提及
 
 ## 3. 谁推荐，为什么
 
-逐字稿里有 2 位嘉宾提到这本书：1 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
+Lenny 的配图记了 4 次提及。逐字稿档案比配图早，这里能查到出处的少一些。逐字稿里有 2 位嘉宾提到这本书：1 位在闪电轮，回答最推荐哪本书；1 位在节目中间。
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|

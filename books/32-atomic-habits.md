@@ -4,6 +4,7 @@ kind: book
 title: "Atomic Habits"
 topics: ["habit"]
 guest_mentions: 4
+transcript_guests: 4
 body_status: sections_read
 checked: 2026-12-02
 ---
