@@ -53,60 +53,62 @@ Hughes Johnson 在 2014 到 2021 年任 Stripe 的 COO，此前在 Google 待了
 
 英文版（Stripe Press，2023），依据纽约 Suffolk 县公共图书馆联盟（Public Libraries of Suffolk County, New York）的目录记录。该记录列出引言、五章及各章小标题、Conclusion You 和书末附文。
 
-- Introduction
-    - Setting your metronome
-    - The core frameworks
-    - Who is this book for?
-    - How to read this book
-    - Exercises and templates
-- Chapter 1 Essential Operating Principles
-    - 1. Build self-awareness to build mutual awareness
-    - 2. Say the thing you think you cannot say
-    - 3. Distinguish between management and leadership
-    - 4. Come back to your operating system
-    - Exercises and templates
-- Chapter 2 Core Framework 1: Foundations and Planning for Goals and Resources
-    - Founding documents
-    - The operating system
-    - Operating cadence
-    - Exercises and templates
-- Chapter 3 Core Framework 2: A Comprehensive Hiring Approach
-    - Recruiting
-    - Hiring
-    - Onboarding
-    - Hiring mistakes
-    - Exercises and templates
-- Chapter 4 Core Framework 3: Intentional Team Development
-    - Team structures
-    - Diagnosing team state
-    - Team changes and restructuring
-    - (Re)building the team
-    - Creating the team environment
-    - Team-building complexities
-    - Diversity and inclusion
-    - Team communication
-    - Exercises and templates
-- Chapter 5 Core Framework 4: Feedback and Performance Mechanisms
-    - Hypothesis-based coaching
-    - Giving hard feedback
-    - Creating a culture of informal feedback
-    - The formal review process
-    - Compensation
-    - Managing high performers
-    - Managing low performers
-    - Managing managers
-    - Managing out, firing, and layoffs
-    - Some final thoughts on management
-    - Exercises and templates
-- Conclusion You
-    - Manage your time and energy
-    - Foster relationships
-    - Consider your career
-- Endnotes
-- Bibliography
-- Acknowledgments
-- Index
-- About the Author
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](10-scaling-people.md#5-contents)。
+
+- 引言
+    - 设定你的节拍器
+    - 核心框架
+    - 这本书写给谁？
+    - 怎样读这本书
+    - 练习与模板
+- 第 1 章 基本工作原则
+    - 1. 先建立自我认知，才能建立相互认知
+    - 2. 说出你觉得不能说的话
+    - 3. 区分管理与领导
+    - 4. 回到你的运作系统
+    - 练习与模板
+- 第 2 章 核心框架一：目标与资源的基础和规划
+    - 基础文件
+    - 运作系统
+    - 运作节奏
+    - 练习与模板
+- 第 3 章 核心框架二：完整的招聘方法
+    - 招募
+    - 录用
+    - 入职
+    - 招聘中的错误
+    - 练习与模板
+- 第 4 章 核心框架三：有意识的团队建设
+    - 团队结构
+    - 诊断团队状态
+    - 团队变动与重组
+    - （重新）组建团队
+    - 营造团队环境
+    - 团队建设中的复杂情况
+    - 多元与包容
+    - 团队沟通
+    - 练习与模板
+- 第 5 章 核心框架四：反馈与绩效机制
+    - 基于假设的辅导
+    - 给出难以开口的反馈
+    - 营造非正式反馈的文化
+    - 正式的评估流程
+    - 薪酬
+    - 管理高绩效者
+    - 管理低绩效者
+    - 管理管理者
+    - 劝退、解雇与裁员
+    - 关于管理的最后几点想法
+    - 练习与模板
+- 结语 你自己
+    - 管理你的时间和精力
+    - 培养关系
+    - 考虑你的职业生涯
+- 尾注
+- 参考书目
+- 致谢
+- 索引
+- 关于作者
 
 ## 6. 笔记
 

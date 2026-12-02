@@ -51,17 +51,19 @@ Voss 曾任 FBI 国际绑架案首席谈判代表，现在经营 The Black Swan 
 
 英文版，依据 Open Library 记录。
 
-- 1 The New Rules
-- 2 Be a Mirror
-- 3 Don't Feel Their Pain, Label It
-- 4 Beware "Yes"—Master "No"
-- 5 Trigger the Two Words That Immediately Transform Any Negotiation
-- 6 Bend Their Reality
-- 7 Create the Illusion of Control
-- 8 Guarantee Execution
-- 9 Bargain Hard
-- 10 Find the Black Swan
-- Appendix: Prepare a Negotiation One Sheet
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](16-never-split-the-difference.md#5-contents)。
+
+- 1 新规则
+- 2 做一面镜子
+- 3 不要去感受对方的痛苦，把它说出来
+- 4 警惕“是”，掌握“不”
+- 5 引出能立刻扭转任何谈判的那两个字
+- 6 改变对方眼中的现实
+- 7 制造掌控的错觉
+- 8 确保执行
+- 9 狠狠地讨价还价
+- 10 找到黑天鹅
+- 附录：准备一页纸的谈判提纲
 
 
 ## 6. 笔记

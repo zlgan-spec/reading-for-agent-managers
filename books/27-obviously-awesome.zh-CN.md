@@ -50,9 +50,11 @@ Dunford 是定位顾问；她的网站说，已有数百家成长中的 B2B 科�
 
 英文版（Ambient Press，2019），依据图书馆目录记录。该记录只列出三个部分，没有列出各章。
 
-- I. What Is Positioning?
-- II. The 10-step Positioning Process
-- III. Putting Positioning in Play
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](27-obviously-awesome.md#5-contents)。
+
+- 一、什么是定位？
+- 二、定位十步法
+- 三、把定位用起来
 
 
 ## 6. 笔记

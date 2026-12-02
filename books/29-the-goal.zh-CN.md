@@ -51,11 +51,13 @@ Goldratt 是以约束理论著称的商业顾问；Cox 写管理小说。这本�
 
 Routledge 电子版（2016，Third Revised Edition），依据出版社授权的 Google Books 预览。这本书没有目录页，章节只有编号、没有标题。40 章这个数来自二手来源，预览里没有看到末章。
 
-- Introduction
-- Introduction to the First Edition
-- About the Author
-- Chapters 1–40 (numbered, untitled)
-- Standing on the Shoulders of Giants
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](29-the-goal.md#5-contents)。
+
+- 引言
+- 第一版引言
+- 关于作者
+- 第 1 到 40 章（只有编号，没有标题）
+- 站在巨人的肩膀上
 
 各版次的附加内容不同。North River Press 说，30 周年版（2014）加了 Goldratt 的 Five Focusing Steps，收录了这篇文章，20、25 周年版里的访谈被拿掉了。
 

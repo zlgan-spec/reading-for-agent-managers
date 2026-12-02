@@ -50,14 +50,16 @@ Tolstoy 在 1875 到 1877 年连载这部小说；1878 年出单行本。
 
 英文文本，Constance Garnett 译本；Gutenberg 的目录只列到部。章数按正文统计。
 
-- Part One (34 chapters)
-- Part Two (35)
-- Part Three (32)
-- Part Four (23)
-- Part Five (33)
-- Part Six (32)
-- Part Seven (31)
-- Part Eight (19)
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](21-anna-karenina.md#5-contents)。
+
+- 第一部（34 章）
+- 第二部（35 章）
+- 第三部（32 章）
+- 第四部（23 章）
+- 第五部（33 章）
+- 第六部（32 章）
+- 第七部（31 章）
+- 第八部（19 章）
 
 
 ## 6. 笔记

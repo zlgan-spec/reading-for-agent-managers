@@ -50,22 +50,24 @@ Thiel 认为进步来自创造新事物（从 0 到 1），而不是复制（从
 
 英文版（Crown Business，2014），依据 Open Library 所列：
 
-- Preface: Zero to One
-- 1 The Challenge of the Future
-- 2 Party Like It's 1999
-- 3 All Happy Companies Are Different
-- 4 The Ideology of Competition
-- 5 Last Mover Advantage
-- 6 You Are Not a Lottery Ticket
-- 7 Follow the Money
-- 8 Secrets
-- 9 Foundations
-- 10 The Mechanics of Mafia
-- 11 If You Build It, Will They Come?
-- 12 Man and Machine
-- 13 Seeing Green
-- 14 The Founder's Paradox
-- Conclusion: Stagnation or Singularity?
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](41-zero-to-one.md#5-contents)。
+
+- 序言：从 0 到 1
+- 1 未来的挑战
+- 2 像 1999 年那样狂欢
+- 3 所有幸福的公司各不相同
+- 4 竞争的意识形态
+- 5 后发优势
+- 6 你不是一张彩票
+- 7 跟着钱走
+- 8 秘密
+- 9 基础
+- 10 帮派的运作方式
+- 11 做出来了，他们就会来吗？
+- 12 人与机器
+- 13 看见绿色
+- 14 创始人的悖论
+- 结语：停滞还是奇点？
 
 
 ## 6. 笔记

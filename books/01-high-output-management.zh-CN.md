@@ -62,83 +62,85 @@ Grove 是 Intel 联合创始人，1979 年任总裁，1987 年任 CEO。他写�
 
 英文版（Vintage，2015）。节标题取自各章正文；第 7、8、15、16 章没有节标题。
 
-- Introduction
-    - What happened after 1983
-    - Operating in the new environment
-    - Managing your own career
-- Foreword (Ben Horowitz)
-- Part I. The Breakfast Factory
-    - 1 The Basics of Production: Delivering a Breakfast (or a College Graduate, or a Compiler, or a Convicted Criminal…)
-        - The Three-Minute Egg
-        - Production Operations
-        - A Few Complications
-        - Adding Value
-    - 2 Managing the Breakfast Factory
-        - Indicators as a Key Tool
-        - The Black Box
-        - Controlling Future Output
-        - Assuring Quality
-        - Productivity
-- Part II. Management Is a Team Game
-    - 3 Managerial Leverage
-        - What Is a Manager's Output?
-        - "Daddy, What Do You Really Do?"
-        - A Day from My Life
-        - Leverage of Managerial Activity
-        - Increasing Managerial Activity Rate: Speeding Up the Line
-        - Interruptions—The Plague of Managerial Work
-    - 4 Meetings—The Medium of Managerial Work
-        - Process-Oriented Meetings
-        - Mission-Oriented Meetings
-    - 5 Decisions, Decisions
-        - Ideal Model
-        - The Peer-Group Syndrome
-        - Striving for the Output
-    - 6 Planning: Today's Actions for Tomorrow's Output
-        - The Planning Process
-        - The Output of the Planning Process
-        - Management by Objectives: The Planning Process Applied to Daily Work
-- Part III. Team of Teams
-    - 7 The Breakfast Factory Goes National
-    - 8 Hybrid Organizations
-    - 9 Dual Reporting
-        - Where Should Plant Security Report?
-        - Making Hybrid Organizations Work
-        - Another Wrinkle: The Two-Plane Organization
-    - 10 Modes of Control
-        - Free-Market Forces
-        - Contractual Obligations
-        - Cultural Values
-        - The Role of Management
-        - The Most Appropriate Mode of Control
-        - Modes of Control at Work
-- Part IV. The Players
-    - 11 The Sports Analogy
-        - Physiological Needs
-        - Security/Safety Needs
-        - Social/Affiliation Needs
-        - Esteem/Recognition Needs
-        - Self-Actualization Needs
-        - Money and Task-Relevant Feedback
-        - Fear
-        - The Sports Analogy
-    - 12 Task-Relevant Maturity
-        - Management Style and Managerial Leverage
-        - It's Not Easy to Be a Good Manager
-    - 13 Performance Appraisal: Manager as Judge and Jury
-        - Why Bother?
-        - Assessing Performance
-        - Delivering the Assessment
-        - "On the One Hand…On the Other Hand…"
-        - The Blast
-        - Reviewing the Ace
-        - Other Thoughts and Practices
-    - 14 Two Difficult Tasks
-        - Interviewing
-        - "I Quit!"
-    - 15 Compensation as Task-Relevant Feedback
-    - 16 Why Training Is the Boss's Job
-- One More Thing…: exercises scored in points
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](01-high-output-management.md#5-contents)。
+
+- 引言
+    - 1983 年之后发生了什么
+    - 在新环境中经营
+    - 管理你自己的职业生涯
+- 序言（Ben Horowitz）
+- 第一部分 早餐工厂
+    - 1 生产的基本原理：交付一份早餐（或一名大学毕业生、一个编译器、一名被定罪的罪犯……）
+        - 三分钟煮蛋
+        - 生产运作
+        - 几个复杂情况
+        - 增加价值
+    - 2 管理早餐工厂
+        - 指标是关键工具
+        - 黑箱
+        - 控制未来的产出
+        - 保证质量
+        - 生产率
+- 第二部分 管理是团队运动
+    - 3 管理杠杆
+        - 管理者的产出是什么？
+        - “爸爸，你到底是做什么的？”
+        - 我的一天
+        - 管理活动的杠杆率
+        - 提高管理活动的速率：加快生产线
+        - 干扰：管理工作的顽疾
+    - 4 会议：管理工作的媒介
+        - 过程导向会议
+        - 任务导向会议
+    - 5 决策，决策
+        - 理想模型
+        - 同侪群体综合征
+        - 力求产出
+    - 6 规划：今天的行动换明天的产出
+        - 规划过程
+        - 规划过程的产出
+        - 目标管理：把规划过程用到日常工作
+- 第三部分 团队的团队
+    - 7 早餐工厂走向全国
+    - 8 混合型组织
+    - 9 双重汇报
+        - 工厂保安该向谁汇报？
+        - 让混合型组织运转起来
+        - 另一个变化：双平面组织
+    - 10 控制模式
+        - 自由市场的力量
+        - 契约义务
+        - 文化价值观
+        - 管理层的角色
+        - 最合适的控制模式
+        - 工作中的控制模式
+- 第四部分 选手
+    - 11 体育类比
+        - 生理需求
+        - 安全需求
+        - 社交与归属需求
+        - 尊重与认可需求
+        - 自我实现需求
+        - 金钱与任务相关反馈
+        - 恐惧
+        - 体育类比
+    - 12 任务相关成熟度
+        - 管理风格与管理杠杆
+        - 当个好管理者不容易
+    - 13 绩效评估：管理者既是法官又是陪审团
+        - 为什么要费这个劲？
+        - 评估绩效
+        - 传达评估结果
+        - “一方面……另一方面……”
+        - 当头一棒
+        - 评估王牌员工
+        - 其他想法和做法
+    - 14 两项艰难的任务
+        - 面试
+        - “我不干了！”
+    - 15 薪酬作为任务相关反馈
+    - 16 为什么培训是上司的职责
+- 还有一件事……：按分值计分的练习
 
 
 先看第 3 章，讲管理者如何提高团队产出。

@@ -20,7 +20,7 @@ Stop routing once you have the relevant files. A narrow question rarely needs mo
 
 ## How the pages are built
 
-- Each book has an English page `books/NN-slug.md` and a Chinese companion `books/NN-slug.zh-CN.md`. The English page is the factual source. Chinese pages translate the narrative and keep quotations and contents in English.
+- Each book has an English page `books/NN-slug.md` and a Chinese companion `books/NN-slug.zh-CN.md`. The English page is the factual source. Chinese pages translate the narrative and the contents, and keep quotations in English. The Chinese chapter titles are this library's translation and may differ from the published Chinese edition.
 - Every book page has eight sections: 1 Overview, 2 Why read it, 3 Who recommends it and why, 4 Author and context, 5 Contents, 6 Notes, 7 For agent managers, 8 Sources.
 - Section 3 quotes guests from the public transcript archive, with episode and timestamp. The quotes were checked against transcripts, not audio.
 - Section 6 holds keywords and short notes. They come from public material such as author interviews, official excerpts and publisher descriptions. Section 1 says which. Most books were not read in full for this library.

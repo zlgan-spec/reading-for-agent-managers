@@ -54,23 +54,25 @@ Bryar 1998 年加入 Amazon，做过两年 Jeff Bezos 的幕僚长，这个职�
 
 英文版，依据一家书商的目录列表。
 
-- Introduction
-- Part One. Being Amazonian
-    - 1 Building Blocks: Leadership Principles and Mechanisms
-    - 2 Hiring: Amazon's Unique Bar Raiser Process
-    - 3 Organizing: Separable, Single-Threaded Leadership
-    - 4 Communicating: Narratives and the Six-Pager
-    - 5 Working Backwards: Start with the Desired Customer Experience
-    - 6 Metrics: Manage Your Inputs, Not Your Outputs
-- Part Two. The Invention Machine at Work
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](04-working-backwards.md#5-contents)。
+
+- 引言
+- 第一部分 做 Amazon 人
+    - 1 基石：领导力原则与机制
+    - 2 招聘：Amazon 独有的 Bar Raiser 流程
+    - 3 组织：可拆分的单线程领导
+    - 4 沟通：叙述文与六页纸
+    - 5 逆向工作：从想要的客户体验出发
+    - 6 指标：管理投入，而非产出
+- 第二部分 运转中的发明机器
     - 7 Kindle
     - 8 Prime
     - 9 Prime Video
     - 10 AWS
-- Conclusion: Being Amazonian Beyond Amazon
-- Appendix A: Interview Feedback Examples
-- Appendix B: Sample Narrative Tenets and FAQs
-- Appendix C: Timeline of Events in the Book
+- 结语：在 Amazon 之外做 Amazon 人
+- 附录 A：面试反馈示例
+- 附录 B：叙述文的原则与常见问题示例
+- 附录 C：书中事件时间线
 
 
 ## 6. 笔记

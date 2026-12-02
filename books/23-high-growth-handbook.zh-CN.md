@@ -50,95 +50,97 @@ Gil 在 Google 大约 1,500 人时加入，创办了 Mixer Labs，后被 Twitter
 
 英文版，依据官方在线版。
 
-- Introduction
-    - How to use this book
-    - Welcome to the High Growth Handbook
-    - An Interview with Marc Andreessen
-- 1 The Role of the CEO
-    - The role of the CEO: managing yourself
-    - The role of the CEO: managing your reports
-    - An interview with Claire Hughes Johnson
-    - Working with Claire: an unauthorized guide
-    - The changing co-founder dynamic
-- 2 Managing the board
-    - "Hiring" Your Board of Directors
-    - Choosing a VC Partner who is right for your board
-    - Choosing an Independent Board Member
-    - The chairman of the board
-    - Board diversity
-    - Ways to source diverse board candidates
-    - Board evolution over time
-    - Removing members from your board
-    - An interview with Reid Hoffman
-    - The role of the CEO: Managing your board of directors
-    - An interview with Naval Ravikant
-- 3 Recruiting, hiring, and managing talent
-    - Recruiting, hiring and managing talent
-    - Scaling a recruiting organization
-    - Employee onboarding
-    - Old-timer syndrome & early employees
-    - An interview with Sam Altman
-- 4 Building the executive team
-    - Hiring executives
-    - An interview with Keith Rabois
-    - Do you need a COO?
-    - How do you choose a COO?
-    - An interview with Aaron Levie
-    - Executive titles and pragmatism
-    - Firing executives
-    - How to hire great business development people
-    - An interview with Mariam Naficy
-- 5 Organizational structure and hypergrowth
-    - Organizational growth is all about pragmatism
-    - Doing a re-organization
-    - An interview with Ruchi Sanghvi
-    - Company culture and its evolution
-    - Hiring for culture & values
-    - An interview with Patrick Collison
-    - Diversity hiring
-    - An interview with Joelle Emerson
-    - Managing in a downturn
-- 6 Marketing and PR
-    - Marketing, PR, communications, growth and your brand
-    - Hiring marketing and PR teams
-    - An interview with Shannon Stubo Brayton
-    - PR Basics
-    - An interview with Erin Fors
-- 7 Product Management
-    - Product management overview
-    - Characteristics of great product managers
-    - Interviewing PMs
-    - Product, design, an engineering: How they fit together
-    - Hiring a strong VP product
-    - Product management processes
-    - Product management conversion and training
-    - Product to distribution mindset
-- 8 Financing and valuation
-    - Money money money
-    - Types of late-stage investors
-    - How to evaluate late-stage funding sources
-    - Don't over-optimize your valuation
-    - Secondary stock sales
-    - Types of secondary sales
-    - How much stock should employees be able to sell?
-    - Investor sales: An opportunity to renegotiate
-    - 409A and RSUs
-    - The secondary stock sale: The employee perspective
-    - IPOs: Taking a company public
-    - An interview with Keith Rabois
-    - An interview with Naval Ravikant
-- 9 Mergers & acquisitions
-    - M&A: Buying other companies
-    - Three types of acquisitions
-    - M&A road map
-    - Managing internal stakeholders
-    - M&A: How to set a valuation for companies you buy
-    - M&A: Convincing someone (and their major investors) to sell
-    - M&A: Negotiate the acquisition
-    - An interview with Hemant Taneja
-- Appendix: Things to just say no to
-    - Things to just say no to
-    - Extra Resources
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](23-high-growth-handbook.md#5-contents)。
+
+- 引言
+    - 怎样使用这本书
+    - 欢迎来到高增长手册
+    - 对谈 Marc Andreessen
+- 1 CEO 的角色
+    - CEO 的角色：管理你自己
+    - CEO 的角色：管理你的直接下属
+    - 对谈 Claire Hughes Johnson
+    - 与 Claire 共事：一份非官方指南
+    - 联合创始人之间关系的变化
+- 2 管理董事会
+    - “招聘”你的董事会
+    - 挑选适合你董事会的风投合伙人
+    - 挑选独立董事
+    - 董事长
+    - 董事会的多元化
+    - 寻找多元化董事候选人的途径
+    - 董事会随时间的演变
+    - 把成员请出董事会
+    - 对谈 Reid Hoffman
+    - CEO 的角色：管理你的董事会
+    - 对谈 Naval Ravikant
+- 3 招募、录用和管理人才
+    - 招募、录用和管理人才
+    - 扩大招聘团队
+    - 员工入职
+    - 老员工综合征与早期员工
+    - 对谈 Sam Altman
+- 4 组建高管团队
+    - 招聘高管
+    - 对谈 Keith Rabois
+    - 你需要一位 COO 吗？
+    - 怎样挑选 COO？
+    - 对谈 Aaron Levie
+    - 高管头衔与务实
+    - 解雇高管
+    - 怎样招到出色的商务拓展人才
+    - 对谈 Mariam Naficy
+- 5 组织结构与超高速增长
+    - 组织的成长全在于务实
+    - 做一次重组
+    - 对谈 Ruchi Sanghvi
+    - 公司文化及其演变
+    - 按文化和价值观招人
+    - 对谈 Patrick Collison
+    - 多元化招聘
+    - 对谈 Joelle Emerson
+    - 在下行期做管理
+- 6 营销与公关
+    - 营销、公关、传播、增长与你的品牌
+    - 组建营销和公关团队
+    - 对谈 Shannon Stubo Brayton
+    - 公关基础
+    - 对谈 Erin Fors
+- 7 产品管理
+    - 产品管理概览
+    - 出色的产品经理有哪些特质
+    - 面试产品经理
+    - 产品、设计与工程：怎样配合
+    - 招一位强有力的产品副总裁
+    - 产品管理的流程
+    - 转岗做产品管理与培训
+    - 从产品思维到分发思维
+- 8 融资与估值
+    - 钱，钱，钱
+    - 后期投资人的类型
+    - 怎样评估后期资金来源
+    - 不要过度优化估值
+    - 老股转让
+    - 老股转让的类型
+    - 员工应该能卖出多少股票？
+    - 投资人卖老股：一次重新谈判的机会
+    - 409A 与 RSU
+    - 老股转让：员工的视角
+    - IPO：带公司上市
+    - 对谈 Keith Rabois
+    - 对谈 Naval Ravikant
+- 9 并购
+    - 并购：收购其他公司
+    - 三种类型的收购
+    - 并购路线图
+    - 管理内部相关方
+    - 并购：怎样给你要买的公司定估值
+    - 并购：说服对方（和他们的主要投资人）出售
+    - 并购：谈判收购
+    - 对谈 Hemant Taneja
+- 附录：直接说不的事
+    - 直接说不的事
+    - 更多资源
 
 
 先看第 1 章，讲 CEO 自己的工作。

@@ -52,19 +52,21 @@ Christensen 是哈佛商学院教授。他在 1995 年的一篇文章里提出�
 
 英文版，依据 Open Library 记录。后来的版本加了一章讲如何评估能力，以及读书会指南。
 
-- Introduction
-- Part One. Why Great Companies Can Fail
-    - 1 How Can Great Firms Fail? Insights from the Hard Disk Drive Industry
-    - 2 Value Networks and the Impetus to Innovate
-    - 3 Disruptive Technological Change in the Mechanical Excavator Industry
-    - 4 What Goes Up, Can't Go Down
-- Part Two. Managing Disruptive Technological Change
-    - 5 Give Responsibility for Disruptive Technologies to Organizations Whose Customers Need Them
-    - 6 Match the Size of the Organization to the Size of the Market
-    - 7 Discovering New and Emerging Markets
-    - 8 Performance Provided, Market Demand, and the Product Life Cycle
-    - 9 Managing Disruptive Technological Change: A Case Study
-    - 10 The Dilemmas of Innovation: A Summary
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](13-the-innovator-s-dilemma.md#5-contents)。
+
+- 引言
+- 第一部分 为什么优秀的公司会失败
+    - 1 优秀的公司怎么会失败？来自硬盘驱动器行业的启示
+    - 2 价值网络与创新的动力
+    - 3 机械挖掘机行业的颠覆性技术变革
+    - 4 上得去，下不来
+- 第二部分 管理颠覆性技术变革
+    - 5 把颠覆性技术交给客户需要它的组织
+    - 6 让组织的规模与市场的规模相匹配
+    - 7 发现新的和正在兴起的市场
+    - 8 产品性能、市场需求与产品生命周期
+    - 9 管理颠覆性技术变革：一个案例研究
+    - 10 创新的两难：小结
 
 
 ## 6. 笔记

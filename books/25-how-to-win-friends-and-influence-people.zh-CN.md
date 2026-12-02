@@ -50,44 +50,46 @@ Carnegie 从 1912 年起在纽约教商业课程。Simon & Schuster 的 Leon Shi
 
 英文版（Simon & Schuster，2017），四部分文本，依据 Open Library 记录。
 
-- Preface
-- How This Book Was Written—and Why
-- Nine Suggestions on How to Get the Most Out of This Book
-- Part One. Fundamental Techniques in Handling People
-    - 1 "If You Want to Gather Honey, Don't Kick Over the Beehive"
-    - 2 The Big Secret of Dealing with People
-    - 3 "He Who Can Do This Has the Whole World with Him. He Who Cannot Walks a Lonely Way"
-- Part Two. Six Ways to Make People Like You
-    - 1 Do This and You'll Be Welcome Anywhere
-    - 2 A Simple Way to Make a Good First Impression
-    - 3 If You Don't Do This, You Are Headed for Trouble
-    - 4 An Easy Way to Become a Good Conversationalist
-    - 5 How to Interest People
-    - 6 How to Make People Like You Instantly
-- Part Three. How to Win People to Your Way of Thinking
-    - 1 You Can't Win an Argument
-    - 2 A Sure Way of Making Enemies—and How to Avoid It
-    - 3 If You're Wrong, Admit It
-    - 4 A Drop of Honey
-    - 5 The Secret of Socrates
-    - 6 The Safety Valve in Handling Complaints
-    - 7 How to Get Cooperation
-    - 8 A Formula That Will Work Wonders for You
-    - 9 What Everybody Wants
-    - 10 An Appeal That Everybody Likes
-    - 11 The Movies Do It. TV Does It. Why Don't You Do It?
-    - 12 When Nothing Else Works, Try This
-- Part Four. Be a Leader: How to Change People Without Giving Offense or Arousing Resentment
-    - 1 If You Must Find Fault, This Is the Way to Begin
-    - 2 How to Criticize—and Not Be Hated for It
-    - 3 Talk About Your Own Mistakes First
-    - 4 No One Likes to Take Orders
-    - 5 Let the Other Person Save Face
-    - 6 How to Spur People On to Success
-    - 7 Give a Dog a Good Name
-    - 8 Make the Fault Seem Easy to Correct
-    - 9 Making People Glad to Do What You Want
-- A Shortcut to Distinction
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](25-how-to-win-friends-and-influence-people.md#5-contents)。
+
+- 前言
+- 这本书是怎样写成的，以及为什么写
+- 让这本书发挥最大作用的九条建议
+- 第一部分 待人的基本技巧
+    - 1 “想采蜜，就别踢翻蜂箱”
+    - 2 与人相处的大秘密
+    - 3 “做得到这一点的人，全世界都与他同行；做不到的人，只能独行”
+- 第二部分 让人喜欢你的六种方式
+    - 1 这样做，你到哪里都受欢迎
+    - 2 留下良好第一印象的简单办法
+    - 3 不这样做，你就要有麻烦了
+    - 4 成为健谈者的简便办法
+    - 5 怎样引起别人的兴趣
+    - 6 怎样让人立刻喜欢你
+- 第三部分 怎样让人接受你的想法
+    - 1 争论是赢不了的
+    - 2 一个必定树敌的做法，以及怎样避免
+    - 3 错了就承认
+    - 4 一滴蜂蜜
+    - 5 苏格拉底的秘诀
+    - 6 处理抱怨的安全阀
+    - 7 怎样得到合作
+    - 8 一个能为你创造奇迹的公式
+    - 9 每个人都想要的东西
+    - 10 人人都喜欢的诉求
+    - 11 电影这样做，电视这样做，你为什么不这样做？
+    - 12 别的都不管用时，试试这个
+- 第四部分 做领导者：怎样改变别人而不冒犯人、不招致怨恨
+    - 1 如果一定要指出错误，就这样开头
+    - 2 怎样批评而不招人恨
+    - 3 先说自己的错
+    - 4 没有人喜欢听命令
+    - 5 让对方保住面子
+    - 6 怎样激励人走向成功
+    - 7 给人一个好名声
+    - 8 让错误显得容易改正
+    - 9 让别人乐意做你想要他做的事
+- 通往卓越的捷径
 
 
 1936 年版还加了第五部分（信函）和第六部分（家庭生活）。

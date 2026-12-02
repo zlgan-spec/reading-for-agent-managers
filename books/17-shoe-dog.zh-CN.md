@@ -51,12 +51,14 @@ Knight 联合创办了 Nike，并做了几十年 CEO。这本回忆录由 J. R. 
 
 英文版（Simon & Schuster UK，2016），依据 bibliotek.dk 对该英文版的目录记录。该记录把按年份命名的章节编为 1 到 21。
 
-- Intro
-- Title Page
-- Dedication
-- Epigraph
-- Dawn
-- Part One
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](17-shoe-dog.md#5-contents)。
+
+- 简介
+- 书名页
+- 献词
+- 题记
+- 黎明
+- 第一部分
     - 1. 1962
     - 2. 1963
     - 3. 1964
@@ -71,17 +73,17 @@ Knight 联合创办了 Nike，并做了几十年 CEO。这本回忆录由 J. R. 
     - 12. 1973
     - 13. 1974
     - 14. 1975
-- Part Two
+- 第二部分
     - 15. 1975
     - 16. 1976
     - 17. 1977
     - 18. 1978
     - 19. 1979
     - 20. 1980
-- 21. Night
-- Acknowledgments
-- About the Author
-- Copyright
+- 21. 夜晚
+- 致谢
+- 关于作者
+- 版权页
 
 ## 6. 笔记
 

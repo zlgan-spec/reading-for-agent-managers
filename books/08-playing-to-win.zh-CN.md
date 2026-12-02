@@ -53,18 +53,20 @@ Lafley 在 2000 到 2010 年任 Procter & Gamble 的 CEO。Martin 是他长期�
 
 英文版，依据 Open Library 记录。
 
-- Introduction: How Strategy Really Works
-- 1 Strategy Is Choice
-- 2 What Is Winning
-- 3 Where to Play
-- 4 How to Win
-- 5 Play to Your Strengths
-- 6 Manage What Matters
-- 7 Think Through Strategy
-- 8 Shorten Your Odds
-- Conclusion: The Endless Pursuit of Winning
-- Appendix A: P&G's Performance
-- Appendix B: The Microeconomic Foundations of Strategy and the Two Ways to Win
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](08-playing-to-win.md#5-contents)。
+
+- 引言：战略究竟如何运作
+- 1 战略就是选择
+- 2 什么是赢
+- 3 在哪里竞争
+- 4 怎样取胜
+- 5 发挥你的长处
+- 6 管理要紧的事
+- 7 把战略想透
+- 8 提高胜算
+- 结语：对赢的无尽追求
+- 附录 A：宝洁的业绩
+- 附录 B：战略的微观经济学基础与两种取胜方式
 
 
 核心选择在第 3、4 章。

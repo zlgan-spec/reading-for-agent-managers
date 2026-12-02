@@ -51,9 +51,11 @@ Lenny 在 Mihika Kapoor 那一期评论过它。不计。
 
 共三部，依据维基百科：
 
-- Book I. Gohyang/Hometown (1910–1933)
-- Book II. Motherland (1939–1962)
-- Book III. Pachinko (1962–1989)
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](42-pachinko.md#5-contents)。
+
+- 第一部 故乡（1910–1933）
+- 第二部 祖国（1939–1962）
+- 第三部 柏青哥（1962–1989）
 
 
 ## 6. 笔记

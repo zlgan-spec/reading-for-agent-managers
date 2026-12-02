@@ -50,14 +50,16 @@ Eyal 与 Ryan Hoover 合写了这本书。Portfolio 于 2014 年出版。
 
 英文版（Portfolio/Penguin，2014），依据 Open Library 记录。只到章这一级。
 
-- The Habit Zone
-- Trigger
-- Action
-- Variable Reward
-- Investment
-- What Are You Going to Do with This?
-- Case Study: The Bible App
-- Habit Testing and Where to Look for Habit-Forming Opportunities
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](24-hooked.md#5-contents)。
+
+- 习惯区
+- 触发
+- 行动
+- 多变的酬赏
+- 投入
+- 你打算拿它做什么？
+- 案例研究：圣经应用
+- 习惯测试，以及去哪里寻找养成习惯的机会
 
 
 先看 Trigger，讲模型本身。

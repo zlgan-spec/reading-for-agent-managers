@@ -50,17 +50,19 @@ Chip 和 Dan Heath 还写过 Made to Stick 和 Decisive。Broadway Books 于 201
 
 英文版（Broadway Books，2010），依据 Open Library 记录。只到章这一级。
 
-- 1 Three Surprises About Change
-- 2 Find the Bright Spots
-- 3 Script the Critical Moves
-- 4 Point to the Destination
-- 5 Find the Feeling
-- 6 Shrink the Change
-- 7 Grow Your People
-- 8 Tweak the Environment
-- 9 Build Habits
-- 10 Rally the Herd
-- 11 Keep the Switch Going
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](28-switch.md#5-contents)。
+
+- 1 关于改变的三个意外
+- 2 找到亮点
+- 3 给关键动作写好脚本
+- 4 指明终点
+- 5 找到感觉
+- 6 把改变缩小
+- 7 让你的人成长
+- 8 调整环境
+- 9 养成习惯
+- 10 召集群体
+- 11 让改变持续下去
 
 
 ## 6. 笔记

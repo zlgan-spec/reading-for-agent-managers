@@ -50,19 +50,21 @@ Christensen（1952–2020）是哈佛商学院教授，也是 The Innovator's Di
 
 英文第一版（HarperBusiness，2016），依据公共图书馆目录记录。该记录没有列出引言。
 
-- Section I: An introduction to jobs theory
-    - Chapter 1: The milk shake dilemma
-    - Chapter 2: Progress, not products
-    - Chapter 3: Jobs in the wild
-- Section 2: The hard work – and payoff – of applying jobs theory
-    - Chapter 4: Job hunting
-    - Chapter 5: How to hear what your customers don't say
-    - Chapter 6: Building your résumé
-- Section 3: The jobs to be done organization
-    - Chapter 7: Integrating around a job
-    - Chapter 8: Keeping your eye on the job
-    - Chapter 9: The jobs-focused organization
-    - Chapter 10: Final observations about the theory of jobs
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](33-competing-against-luck.md#5-contents)。
+
+- 第一部分 Jobs 理论入门
+    - 第 1 章 奶昔的难题
+    - 第 2 章 是进展，不是产品
+    - 第 3 章 现实里的 jobs
+- 第二部分 运用 Jobs 理论的苦功和回报
+    - 第 4 章 寻找 jobs
+    - 第 5 章 怎样听出客户没说出口的话
+    - 第 6 章 写好你的简历
+- 第三部分 围绕 jobs to be done 的组织
+    - 第 7 章 围绕一个 job 做整合
+    - 第 8 章 把眼睛盯在 job 上
+    - 第 9 章 以 jobs 为中心的组织
+    - 第 10 章 关于 Jobs 理论的最后几点观察
 
 
 ## 6. 笔记

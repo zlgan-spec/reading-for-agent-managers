@@ -54,46 +54,48 @@ Fadell 在 Apple 带领过 iPod 团队，并联合创办了 Nest。
 
 英文版，依据出版社样章 PDF 的目录页。
 
-- Introduction
-- Part I. Build Yourself
-    - 1.1 Adulthood
-    - 1.2 Get a Job
-    - 1.3 Heroes
-    - 1.4 Don't (Only) Look Down
-- Part II. Build Your Career
-    - 2.1 Just Managing
-    - 2.2 Data Versus Opinion
-    - 2.3 Assholes
-    - 2.4 I Quit
-- Part III. Build Your Product
-    - 3.1 Make the Intangible Tangible
-    - 3.2 Why Storytelling
-    - 3.3 Evolution Versus Disruption Versus Execution
-    - 3.4 Your First Adventure—and Your Second
-    - 3.5 Heartbeats and Handcuffs
-    - 3.6 Three Generations
-- Part IV. Build Your Business
-    - 4.1 How to Spot a Great Idea
-    - 4.2 Are You Ready?
-    - 4.3 Marrying for Money
-    - 4.4 You Can Only Have One Customer
-    - 4.5 Killing Yourself for Work
-    - 4.6 Crisis
-- Part V. Build Your Team
-    - 5.1 Hiring
-    - 5.2 Breakpoints
-    - 5.3 Design for Everyone
-    - 5.4 A Method to the Marketing
-    - 5.5 The Point of PMs
-    - 5.6 Death of a Sales Culture
-    - 5.7 Lawyer Up
-- Part VI. Be CEO
-    - 6.1 Becoming CEO
-    - 6.2 The Board
-    - 6.3 Buying and Being Bought
-    - 6.4 Fuck Massages
-    - 6.5 Unbecoming CEO
-- Conclusion: Beyond Yourself
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](15-build.md#5-contents)。
+
+- 引言
+- 第一部分 打造你自己
+    - 1.1 成年
+    - 1.2 找一份工作
+    - 1.3 英雄
+    - 1.4 别（只）低头看
+- 第二部分 打造你的职业
+    - 2.1 刚开始带人
+    - 2.2 数据与观点
+    - 2.3 混蛋
+    - 2.4 我不干了
+- 第三部分 打造你的产品
+    - 3.1 把无形的东西变得有形
+    - 3.2 为什么要讲故事
+    - 3.3 演进、颠覆与执行
+    - 3.4 你的第一次冒险，以及第二次
+    - 3.5 心跳与手铐
+    - 3.6 三代产品
+- 第四部分 打造你的生意
+    - 4.1 怎样认出一个好想法
+    - 4.2 你准备好了吗？
+    - 4.3 为钱而结合
+    - 4.4 你只能有一个客户
+    - 4.5 为工作拼命
+    - 4.6 危机
+- 第五部分 打造你的团队
+    - 5.1 招聘
+    - 5.2 临界点
+    - 5.3 为每个人做设计
+    - 5.4 营销自有章法
+    - 5.5 产品经理的意义
+    - 5.6 销售文化之死
+    - 5.7 请好律师
+- 第六部分 当 CEO
+    - 6.1 成为 CEO
+    - 6.2 董事会
+    - 6.3 收购与被收购
+    - 6.4 去他的按摩
+    - 6.5 卸任 CEO
+- 结语：超越你自己
 
 
 ## 6. 笔记

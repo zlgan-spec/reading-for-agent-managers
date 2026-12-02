@@ -53,14 +53,16 @@ Every book page has the same eight sections:
 
 | # | Section | Answers |
 |---|---|---|
-| 1 | Overview | What it is about and who it is for |
-| 2 | Why read it | Why it is worth the time |
-| 3 | Who recommends it, and why | Guest, episode, timestamp, their words |
-| 4 | Author and context | Who wrote it |
-| 5 | Contents | How the book is organized |
-| 6 | Notes | Keywords and key points |
-| 7 | For agent managers | What carries over to working with agents |
-| 8 | Sources | Where to check, English and Chinese editions |
+| 1 | [Overview](books/03-radical-candor.md#1-overview) | What it is about and who it is for |
+| 2 | [Why read it](books/03-radical-candor.md#2-why-read-it) | Why it is worth the time |
+| 3 | [Who recommends it, and why](books/03-radical-candor.md#3-who-recommends-it-and-why) | Guest, episode, timestamp, their words |
+| 4 | [Author and context](books/03-radical-candor.md#4-author-and-context) | Who wrote it |
+| 5 | [Contents](books/03-radical-candor.md#5-contents) | How the book is organized |
+| 6 | [Notes](books/03-radical-candor.md#6-notes) | Keywords and key points |
+| 7 | [For agent managers](books/03-radical-candor.md#7-for-agent-managers) | What carries over to working with agents |
+| 8 | [Sources](books/03-radical-candor.md#8-sources) | Where to check, English and Chinese editions |
+
+Each section name links to that section of the Radical Candor page.
 
 ## 📚 Find a book by theme
 

@@ -52,52 +52,54 @@ Lenny 在几期节目里点过它（Hila Qu、Kayvon Beykpour、Tom Conrad 等�
 
 英文版（Tor Books，2014，Ken Liu 译），依据 AbeBooks 对精装本（ISBN 9780765377067）的目录列出。Ann Arbor District Library 的目录记录只列出三个部分的标题。
 
-- Title Page
-- Copyright Notice
-- List of Characters
-- Part I: Silent Spring
-    - 1. The Madness Years
-    - 2. Silent Spring
-    - 3. Red Coast I
-- Part II: Three Body
-    - 4. The Frontiers of Science
-    - 5. A Game of Pool
-    - 6. The Shooter and the Farmer
-    - 7. Three Body: King Wen of Zhou and the Long Night
-    - 8. Ye Wenjie
-    - 9. The Universe Flickers
-    - 10. Da Shi
-    - 11. Three Body: Mozi and Fiery Flames
-    - 12. Red Coast II
-    - 13. Red Coast III
-    - 14. Red Coast IV
-    - 15. Three Body: Copernicus, Universal Football, and Tri-Solar Day
-    - 16. The Three-Body Problem
-    - 17. Three Body: Newton, Von Neumann, the First Emperor, and Tri-Solar Syzygy
-    - 18. Meet-up
-    - 19. Three Body: Einstein, the Pendulum Monument, and the Great Rip
-    - 20. Three Body: Expedition
-- Part III: Sunset for Humanity
-    - 21. Rebels of Earth
-    - 22. Red Coast V
-    - 23. Red Coast VI
-    - 24. Rebellion
-    - 25. The Deaths of Lei Zhicheng and Yang Weining
-    - 26. No One Repents
-    - 27. Evans
-    - 28. The Second Red Coast Base
-    - 29. The Earth-Trisolaris Movement
-    - 30. Two Protons
-    - 31. Operation Guzheng
-    - 32. Trisolaris: The Listener
-    - 33. Trisolaris: Sophon
-    - 34. Bugs
-    - 35. The Ruins
-- Author's Postscript for the American Edition
-- Translator's Postscript
-- About the Author
-- About the Translator
-- Copyright
+这本书的原著是中文，章名按中文原著；章节顺序按英文版。英文章名见[英文页](19-the-three-body-problem.md#5-contents)。
+
+- 书名页
+- 版权声明
+- 人物表
+- 第一部 寂静的春天
+    - 1. 疯狂年代
+    - 2. 寂静的春天
+    - 3. 红岸之一
+- 第二部 三体
+    - 4. 科学边界
+    - 5. 台球
+    - 6. 射手和农场主
+    - 7. 三体：周文王、长夜
+    - 8. 叶文洁
+    - 9. 宇宙闪烁
+    - 10. 大史
+    - 11. 三体：墨子、烈焰
+    - 12. 红岸之二
+    - 13. 红岸之三
+    - 14. 红岸之四
+    - 15. 三体：哥白尼、宇宙橄榄球、三日凌空
+    - 16. 三体问题
+    - 17. 三体：牛顿、冯·诺伊曼、秦始皇、三日连珠
+    - 18. 聚会
+    - 19. 三体：爱因斯坦、单摆、大撕裂
+    - 20. 三体：远征
+- 第三部 人类的落日
+    - 21. 地球叛军
+    - 22. 红岸之五
+    - 23. 红岸之六
+    - 24. 叛乱
+    - 25. 雷志成、杨卫宁之死
+    - 26. 无人忏悔
+    - 27. 伊文斯
+    - 28. 第二红岸基地
+    - 29. 地球三体运动
+    - 30. 两个质子
+    - 31. 古筝行动
+    - 32. 三体：监听员
+    - 33. 三体：智子
+    - 34. 虫子
+    - 35. 遗址
+- 美国版作者后记
+- 译者后记
+- 关于作者
+- 关于译者
+- 版权页
 
 ## 6. 笔记
 

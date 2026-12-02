@@ -51,10 +51,12 @@ Frankl 在第二次世界大战期间是纳粹集中营的囚犯。这本书（1
 
 英文版（Washington Square Press，1963），依据 Open Library 记录。
 
-- Preface
-- Experiences in a Concentration Camp
-- Basic Concepts of Logotherapy
-- Bibliography
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](26-man-s-search-for-meaning.md#5-contents)。
+
+- 前言
+- 集中营里的经历
+- 意义疗法的基本概念
+- 参考书目
 
 
 ## 6. 笔记

@@ -52,15 +52,17 @@ Cialdini 是亚利桑那州立大学的心理学教授。1984 年首版，书名
 
 英文第一版（Morrow，1984），依据 Open Library 所列：
 
-- Introduction
-- 1 Weapons of Influence
-- 2 Reciprocation: The Old Give and Take … and Take
-- 3 Commitment and Consistency: Hobgoblins of the Mind
-- 4 Social Proof: Truths Are Us
-- 5 Liking: The Friendly Thief
-- 6 Authority: Directed Deference
-- 7 Scarcity: The Rule of the Few
-- Epilogue: Instant Influence: Primitive Consent for an Automatic Age
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](35-influence.md#5-contents)。
+
+- 引言
+- 1 影响力的武器
+- 2 互惠：老一套的给予与索取……再索取
+- 3 承诺与一致：头脑里的小妖精
+- 4 社会认同：真相就是我们
+- 5 喜好：友好的窃贼
+- 6 权威：被引导的服从
+- 7 稀缺：少数的法则
+- 尾声：即时的影响力：自动化时代的原始同意
 
 
 ## 6. 笔记

@@ -47,65 +47,67 @@ Caro 为 Robert Moses 写的传记。Moses 从未赢得民选职位，却建成�
 
 英文版（Alfred A. Knopf，1974），依据 Greenville County 图书馆系统的目录记录。该记录列出引言、七部、50 章和 Notes。
 
-- Introduction: Wait Until the Evening
-- Part I: The Idealist
-    - 1. Line of Succession
-    - 2. Robert Moses at Yale
-    - 3. Home Away from Home
-- Part II: The Reformer
-    - 4. Burning
-    - 5. Age of Optimism
-- Part III: The Rise to Power
-    - 6. Curriculum Changes
-    - 7. Change in Major
-    - 8. The Taste of Power
-    - 9. A Dream
-    - 10. The Best Bill Drafter in Albany
-- Part IV: The Use of Power
-    - 11. The Majesty of the Law
-    - 12. Robert Moses and the Creature of the Machine
-    - 13. Driving
-    - 14. Changing
-    - 15. Curator of Cauliflowers
-    - 16. The Featherduster
-    - 17. The Mother of Accommodation
-    - 18. New York City Before Robert Moses
-    - 19. To Power in the City
-    - 20. One Year
-    - 21. The Candidate
-    - 22. Order Number 129
-    - 23. In the Saddle
-    - 24. Driving
-- Part V: The Love of Power
-    - 25. Changing
-    - 26. Two Brothers
-    - 27. Changing
-    - 28. The Warp on the Loom
-- Part VI: The Lust for Power
-    - 29. "And When the Last Law Was Down..."
-    - 30. Revenge
-    - 31. Monopoly
-    - 32. Quid Pro Quo
-    - 33. Leading Out the Regiment
-    - 34. Moses and the Mayors
-    - 35. "RM"
-    - 36. The Meat Ax
-    - 37. One Mile
-    - 38. One Mile (Afterward)
-    - 39. The Highwayman
-    - 40. Point of No Return
-- Part VII: The Loss of Power
-    - 41. Rumors and the Report of Rumors
-    - 42. Tavern in the Town
-    - 43. Late Arrival
-    - 44. Mustache and the Bard
-    - 45. Off to the Fair
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](40-the-power-broker.md#5-contents)。
+
+- 引言：等到傍晚
+- 第一部分 理想主义者
+    - 1. 一脉相承
+    - 2. Robert Moses 在耶鲁
+    - 3. 第二个家
+- 第二部分 改革者
+    - 4. 燃烧
+    - 5. 乐观的年代
+- 第三部分 权力的崛起
+    - 6. 课程变了
+    - 7. 换了专业
+    - 8. 权力的滋味
+    - 9. 一个梦想
+    - 10. 奥尔巴尼最好的法案起草人
+- 第四部分 权力的运用
+    - 11. 法律的威严
+    - 12. Robert Moses 与政治机器的产物
+    - 13. 驱策
+    - 14. 改变
+    - 15. 花椰菜馆长
+    - 16. 鸡毛掸子
+    - 17. 通融之母
+    - 18. Robert Moses 之前的纽约市
+    - 19. 在纽约市掌权
+    - 20. 一年
+    - 21. 候选人
+    - 22. 第 129 号令
+    - 23. 坐上马鞍
+    - 24. 驱策
+- 第五部分 对权力的热爱
+    - 25. 改变
+    - 26. 两兄弟
+    - 27. 改变
+    - 28. 织机上的经线
+- 第六部分 对权力的贪欲
+    - 29. “当最后一条法律也倒下……”
+    - 30. 复仇
+    - 31. 垄断
+    - 32. 利益交换
+    - 33. 率团出征
+    - 34. Moses 与历任市长
+    - 35. “RM”
+    - 36. 砍肉斧
+    - 37. 一英里
+    - 38. 一英里（之后）
+    - 39. 公路大盗
+    - 40. 不归点
+- 第七部分 权力的丧失
+    - 41. 传言与关于传言的报道
+    - 42. 城中酒馆
+    - 43. 迟到的人
+    - 44. 小胡子与诗人
+    - 45. 去世博会
     - 46. Nelson
-    - 47. The Great Fair
-    - 48. Old Lion, Young Mayor
-    - 49. The Last Stand
-    - 50. Old
-- Notes
+    - 47. 盛大的世博会
+    - 48. 老狮子，年轻市长
+    - 49. 最后一搏
+    - 50. 老去
+- 注释
 
 ## 6. 笔记
 

@@ -49,71 +49,73 @@ Dweck 是 Stanford 的心理学教授，以动机和心态研究著称。2006 �
 
 英文版（Robinson，2012），依据 Open Library 所列：
 
-- Introduction
-- 1 The Mindsets
-    - Why Do People Differ?
-    - What Does All This Mean for You? The Two Mindsets
-    - A View from the Two Mindsets
-    - So, What's New?
-    - Self-Insight: Who Has Accurate Views of Their Assets and Limitations?
-    - What's in Store
-- 2 Inside the Mindsets
-    - Is Success About Learning — Or Proving You're Smart?
-    - Mindsets Change the Meaning of Failure
-    - Mindsets Change the Meaning of Effort
-    - Questions and Answers
-- 3 The Truth About Ability and Accomplishment
-    - Mindset and School Achievement
-    - Is Artistic Ability a Gift?
-    - The Danger of Praise and Positive Labels
-    - Negative Labels and How They Work
-- 4 Sports: The Mindset of a Champion
-    - The Idea of the Natural
-    - "Character"
-    - What Is Success?
-    - What Is Failure?
-    - Taking Charge of Success
-    - What Does It Mean to Be a Star?
-    - Hearing the Mindsets
-- 5 Business: Mindset and Leadership
-    - Enron and the Talent Mindset
-    - Organizations That Grow
-    - A Study of Mindset and Management Decisions
-    - Leadership and the Fixed Mindset
-    - Fixed-Mindset Leaders in Action
-    - Growth-Mindset Leaders in Action
-    - A Study of Group Processes
-    - Groupthink Versus We Think
-    - The Praised Generation Hits the Workforce
-    - Are Negotiators Born or Made?
-    - Corporate Training: Are Managers Born or Made?
-    - Are Leaders Born or Made?
-- 6 Relationships: Mindsets in Love (or Not)
-    - Relationships Are Different
-    - Mindsets Falling in Love
-    - The Partner as Enemy
-    - Competition: Who's the Greatest?
-    - Developing in Relationships
-    - Friendship
-    - Shyness
-    - Bullies and Victims: Revenge Revisited
-- 7 Parents, Teachers, and Coaches: Where Do Mindsets Come From?
-    - Parents (and Teachers): Messages About Success and Failure
-    - Teachers (and Parents): What Makes a Great Teacher (or Parent)?
-    - Coaches: Winning Through Mindset
-    - Our Legacy
-- 8 Changing Mindsets
-    - The Nature of Change
-    - The Mindset Lectures
-    - A Mindset Workshop
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](36-mindset.md#5-contents)。
+
+- 引言
+- 1 心态
+    - 人为什么各不相同？
+    - 这一切对你意味着什么？两种心态
+    - 从两种心态看出去
+    - 那么，新在哪里？
+    - 自我认识：谁对自己的长处和局限看得准？
+    - 接下来讲什么
+- 2 走进心态内部
+    - 成功是关于学习，还是关于证明你聪明？
+    - 心态改变了失败的意义
+    - 心态改变了努力的意义
+    - 问与答
+- 3 关于能力和成就的真相
+    - 心态与学业成绩
+    - 艺术能力是天赋吗？
+    - 表扬和正面标签的危险
+    - 负面标签及其作用方式
+- 4 体育：冠军的心态
+    - 天生好手的说法
+    - “品格”
+    - 什么是成功？
+    - 什么是失败？
+    - 把成功握在自己手里
+    - 做明星意味着什么？
+    - 听出心态
+- 5 商业：心态与领导力
+    - Enron 与人才心态
+    - 会成长的组织
+    - 一项关于心态与管理决策的研究
+    - 领导力与固定型心态
+    - 固定型心态的领导者是怎么做的
+    - 成长型心态的领导者是怎么做的
+    - 一项关于群体过程的研究
+    - 群体思维与我们一起想
+    - 被表扬长大的一代进入职场
+    - 谈判者是天生的，还是练成的？
+    - 企业培训：管理者是天生的，还是练成的？
+    - 领导者是天生的，还是练成的？
+- 6 关系：恋爱中（或不在恋爱中）的心态
+    - 关系是不一样的
+    - 坠入爱河的心态
+    - 把伴侣当敌人
+    - 竞争：谁最了不起？
+    - 在关系中成长
+    - 友谊
+    - 害羞
+    - 欺凌者与受害者：再谈报复
+- 7 父母、老师和教练：心态从哪里来？
+    - 父母（和老师）：关于成功和失败的信息
+    - 老师（和父母）：什么造就了好老师（或好父母）？
+    - 教练：靠心态取胜
+    - 我们留下的东西
+- 8 改变心态
+    - 改变的本质
+    - 心态讲座
+    - 一个心态工作坊
     - Brainology
-    - More About Change
-    - Taking the First Step
-    - People Who Don't Want to Change
-    - Changing Your Child's Mindset
-    - Mindset and Willpower
-    - Maintaining Change
-    - The Road Ahead
+    - 再谈改变
+    - 迈出第一步
+    - 不想改变的人
+    - 改变你孩子的心态
+    - 心态与意志力
+    - 保持改变
+    - 前面的路
 
 
 ## 6. 笔记

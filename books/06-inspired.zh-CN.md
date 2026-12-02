@@ -52,51 +52,53 @@ Cagan 在 HP Labs 做了十年软件开发，之后在 Netscape 和 eBay 任产�
 
 英文第一版，依据 Open Library 记录。嘉宾多半指的 2017 年第二版已重新组织，尚未核对。
 
-- Part 1. People
-    - 1 Key Roles and Responsibilities
-    - 2 Product Management vs. Product Marketing
-    - 3 Product Management vs. Project Management
-    - 4 Product Management vs. Design
-    - 5 Product Management vs. Engineering
-    - 6 Recruiting Product Managers
-    - 7 Managing Product Managers
-    - 8 Patton's Advice for Product Managers
-    - 9 Deputy Product Managers
-    - 10 Managing Up
-- Part 2. Process
-    - 11 Assessing Product Opportunities
-    - 12 Product Discovery
-    - 13 Product Principles
-    - 14 The Product Council
-    - 15 Charter User Programs
-    - 16 Market Research
-    - 17 Personas for Product Management
-    - 18 Reinventing the Product Spec
-    - 19 Design vs. Implementation
-    - 20 Minimal Product
-    - 21 Product Validation
-    - 22 Prototype Testing
-    - 23 Improving Existing Products
-    - 24 Gentle Deployment
-    - 25 Rapid Response
-    - 26 Succeeding with Agile Methods
-    - 27 Succeeding with Waterfall Processes
-    - 28 Startup Product Management
-    - 29 Innovating in Large Companies
-    - 30 Succeeding in Large Companies
-- Part 3. Product
-    - 31 Lessons from Apple
-    - 32 Beware of Specials
-    - 33 The New Old Thing
-    - 34 Fear, Greed and Lust
-    - 35 The Emotional Adoption Curve
-    - 36 Usability vs. Aesthetics
-    - 37 Keys to Consumer Internet Service Products
-    - 38 Keys to Enterprise Products
-    - 39 Keys to Platform Products
-- Summary
-    - 40 Best Practices Summary
-    - 41 Product Manager Worry List
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](06-inspired.md#5-contents)。
+
+- 第一部分 人
+    - 1 关键角色与职责
+    - 2 产品管理与产品营销
+    - 3 产品管理与项目管理
+    - 4 产品管理与设计
+    - 5 产品管理与工程
+    - 6 招聘产品经理
+    - 7 管理产品经理
+    - 8 巴顿给产品经理的建议
+    - 9 副产品经理
+    - 10 向上管理
+- 第二部分 流程
+    - 11 评估产品机会
+    - 12 产品探索
+    - 13 产品原则
+    - 14 产品评审委员会
+    - 15 特许用户计划
+    - 16 市场调研
+    - 17 产品管理中的用户画像
+    - 18 重新定义产品规格文档
+    - 19 设计与实现
+    - 20 最小化产品
+    - 21 产品验证
+    - 22 原型测试
+    - 23 改进现有产品
+    - 24 平滑部署
+    - 25 快速响应
+    - 26 用好敏捷方法
+    - 27 用好瀑布流程
+    - 28 创业公司的产品管理
+    - 29 在大公司里创新
+    - 30 在大公司里取得成功
+- 第三部分 产品
+    - 31 来自 Apple 的经验
+    - 32 警惕定制需求
+    - 33 新的老东西
+    - 34 恐惧、贪婪与欲望
+    - 35 情感接纳曲线
+    - 36 可用性与美感
+    - 37 消费互联网服务产品的要点
+    - 38 企业级产品的要点
+    - 39 平台型产品的要点
+- 总结
+    - 40 最佳实践小结
+    - 41 产品经理的担忧清单
 
 
 ## 6. 笔记

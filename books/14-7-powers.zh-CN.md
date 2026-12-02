@@ -51,19 +51,21 @@ Helmer 是战略顾问和投资人，曾在 Stanford 教战略。
 
 英文版，依据一家书商的目录列表。
 
-- Foreword by Reed Hastings
-- Introduction
-- Part I. Strategy Statics
-    - 1 Scale Economies
-    - 2 Network Economies
-    - 3 Counter-Positioning
-    - 4 Switching Costs
-    - 5 Branding
-    - 6 Cornered Resources
-    - 7 Process Power
-- Part II. Strategy Dynamics
-    - 8 The Path to Power
-    - 9 The Power Progression
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](14-7-powers.md#5-contents)。
+
+- 序言（Reed Hastings）
+- 引言
+- 第一部分 战略静态学
+    - 1 规模经济
+    - 2 网络经济
+    - 3 反向定位
+    - 4 转换成本
+    - 5 品牌
+    - 6 垄断性资源
+    - 7 流程优势
+- 第二部分 战略动态学
+    - 8 通往 Power 之路
+    - 9 Power 的演进
 
 
 ## 6. 笔记

@@ -53,55 +53,57 @@ Horowitz 于 1999 年联合创办 Loudcloud，后来变成 Opsware，2007 年卖
 
 英文版，依据 Open Library 记录。第 4-8 章下面是各篇短文标题。
 
-- Introduction
-- 1 From Communist to Venture Capitalist
-- 2 "I Will Survive"
-- 3 This Time With Feeling
-- 4 When Things Fall Apart
-    - The Struggle
-    - CEOs Should Tell It Like It Is
-    - The Right Way to Lay People Off
-    - Preparing to Fire an Executive
-    - Demoting a Loyal Friend
-    - Lies That Losers Tell
-    - Lead Bullets
-    - Nobody Cares
-- 5 Take Care of the People, the Products, and the Profits — In That Order
-    - A Good Place to Work
-    - Why Startups Should Train Their People
-    - Is It Okay to Hire People from Your Friend's Company?
-    - Why It's Hard to Bring Big Company Execs into Little Companies
-    - Hiring Executives: If You've Never Done the Job, How Do You Hire Somebody Good?
-    - When Employees Misinterpret Managers
-    - Management Debt
-    - Management Quality Assurance
-- 6 Concerning the Going Concern
-    - How to Minimize Politics in Your Company
-    - The Right Kind of Ambition
-    - Titles and Promotions
-    - When Smart People Are Bad Employees
-    - Old People
-    - One-on-One
-    - Programming Your Culture
-    - Taking the Mystery Out of Scaling a Company
-    - The Scale Anticipation Fallacy
-- 7 How to Lead Even When You Don't Know Where You Are Going
-    - The Most Difficult CEO Skill
-    - The Fine Line Between Fear and Courage
-    - Ones and Twos
-    - Follow the Leader
-    - Peacetime CEO/Wartime CEO
-    - Making Yourself a CEO
-    - How to Evaluate CEOs
-- 8 First Rule of Entrepreneurship: There Are No Rules
-    - Solving the Accountability vs. Creativity Paradox
-    - The Freaky Friday Management Technique
-    - Staying Great
-    - Should You Sell Your Company?
-- 9 The End of the Beginning
-- Appendix: Questions for Head of Enterprise Sales Force
-- Acknowledgments
-- Credits
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](02-the-hard-thing-about-hard-things.md#5-contents)。
+
+- 引言
+- 1 从共产主义者到风险投资人
+- 2 “我会活下去”
+- 3 这一次要带着感情
+- 4 当一切分崩离析
+    - 挣扎
+    - CEO 应该实话实说
+    - 裁员的正确方式
+    - 准备解雇一位高管
+    - 给忠诚的朋友降职
+    - 失败者说的谎
+    - 铅弹
+    - 没人在乎
+- 5 照顾好人、产品和利润，按这个顺序
+    - 一个好的工作场所
+    - 创业公司为什么要培训员工
+    - 能不能从朋友的公司挖人？
+    - 为什么大公司的高管很难融入小公司
+    - 招聘高管：你自己没干过这份工作，怎么招到好的人？
+    - 当员工误解了管理者
+    - 管理债
+    - 管理质量保证
+- 6 关于持续经营
+    - 怎样把公司里的政治降到最低
+    - 正确的野心
+    - 头衔与晋升
+    - 聪明人成了糟糕员工的时候
+    - 资深老手
+    - 一对一
+    - 给公司文化编程
+    - 揭开公司扩张的神秘面纱
+    - 规模预判的谬误
+- 7 不知道往哪走时如何领导
+    - 最难的 CEO 技能
+    - 恐惧与勇气之间的一线之隔
+    - 一型和二型
+    - 跟随领导者
+    - 和平时期的 CEO 与战时 CEO
+    - 把自己炼成 CEO
+    - 如何评估 CEO
+- 8 创业第一法则：没有法则
+    - 解开问责与创造力的悖论
+    - 互换身份管理法
+    - 保持卓越
+    - 该不该卖掉公司？
+- 9 开端的结束
+- 附录：面试企业销售负责人的问题
+- 致谢
+- 版权说明
 
 
 ## 6. 笔记

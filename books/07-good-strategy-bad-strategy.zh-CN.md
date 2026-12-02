@@ -53,28 +53,30 @@ Rumelt 是 UCLA Anderson School of Management 的荣休教授。之后还有 The
 
 英文版，依据作者摘录的目录页（一份未经修订的出版前校样）。
 
-- Introduction: Overwhelming Obstacles
-- Part I. Good and Bad Strategy
-    - 1 Good Strategy Is Unexpected
-    - 2 Discovering Power
-    - 3 Bad Strategy
-    - 4 Why So Much Bad Strategy?
-    - 5 The Kernel of Good Strategy
-- Part II. Sources of Power
-    - 6 Using Leverage
-    - 7 Proximate Objectives
-    - 8 Chain-Link Systems
-    - 9 Using Design
-    - 10 Focus
-    - 11 Growth
-    - 12 Using Advantage
-    - 13 Using Dynamics
-    - 14 Inertia and Entropy
-    - 15 Putting It Together
-- Part III. Thinking Like a Strategist
-    - 16 The Science of Strategy
-    - 17 Using Your Head
-    - 18 Keeping Your Head
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](07-good-strategy-bad-strategy.md#5-contents)。
+
+- 引言：压倒性的障碍
+- 第一部分 好战略与坏战略
+    - 1 好战略出人意料
+    - 2 发现力量
+    - 3 坏战略
+    - 4 为什么坏战略这么多？
+    - 5 好战略的内核
+- 第二部分 力量的来源
+    - 6 运用杠杆
+    - 7 近在眼前的目标
+    - 8 链式系统
+    - 9 运用设计
+    - 10 聚焦
+    - 11 增长
+    - 12 运用优势
+    - 13 运用动态变化
+    - 14 惯性与熵
+    - 15 综合运用
+- 第三部分 像战略家一样思考
+    - 16 战略的科学
+    - 17 动用头脑
+    - 18 保持头脑清醒
 
 
 ## 6. 笔记

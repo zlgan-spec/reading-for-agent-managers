@@ -52,20 +52,22 @@ Collins 在写管理书之前曾在 Stanford 任教。Good to Great（HarperBusi
 
 英文版（HarperCollins，2001），依据 Google Books 目录。页码已略去。
 
-- Good Is the Enemy of Great
-- Level 5 Leadership
-- First Who Then What
-- Confront the Brutal Facts
-- The Hedgehog Concept
-- A Culture of Discipline
-- Technology Accelerators
-- The Flywheel and the Doom Loop
-- From Good to Great to Built to Last
-- Frequently Asked Questions
-- Research Appendices
-- Notes
-- Index
-- Copyright
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](22-good-to-great.md#5-contents)。
+
+- 优秀是卓越的敌人
+- 第五级领导力
+- 先人后事
+- 直面残酷的事实
+- 刺猬理念
+- 纪律的文化
+- 技术加速器
+- 飞轮与厄运循环
+- 从优秀到卓越，再到基业长青
+- 常见问题
+- 研究附录
+- 注释
+- 索引
+- 版权页
 
 
 ## 6. 笔记

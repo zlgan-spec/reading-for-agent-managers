@@ -53,25 +53,27 @@ Dethmer 和 Chapman 共同创办了 Conscious Leadership Group，为领导者和
 
 依据作者网站所列；正文前材料的顺序尚未确认。
 
-- Leading from Above the Line
-- Commitments
-    - 1 Taking Radical Responsibility
-    - 2 Learning Through Curiosity
-    - 3 Feeling All Feelings
-    - 4 Speaking Candidly
-    - 5 Eliminating Gossip
-    - 6 Practicing Integrity
-    - 7 Generating Appreciation
-    - 8 Excelling in Your Zone of Genius
-    - 9 Living a Life of Play and Rest
-    - 10 Exploring the Opposite
-    - 11 Sourcing Approval, Control, and Security
-    - 12 Having Enough of Everything
-    - 13 Experiencing the World as an Ally
-    - 14 Creating Win-for-All Solutions
-    - 15 Being the Resolution
-- The Change Formula
-- Next Steps
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](11-the-15-commitments-of-conscious-leadership.md#5-contents)。
+
+- 在线上领导
+- 各项承诺
+    - 1 承担彻底的责任
+    - 2 带着好奇去学习
+    - 3 感受所有的感受
+    - 4 坦诚地说话
+    - 5 杜绝流言
+    - 6 践行正直
+    - 7 表达欣赏
+    - 8 在自己的天才区里发光
+    - 9 过一种有玩乐和休息的生活
+    - 10 探索相反的一面
+    - 11 从自身寻得认可、掌控和安全感
+    - 12 觉得一切都足够
+    - 13 把世界当作盟友
+    - 14 创造人人都赢的解法
+    - 15 成为那个解决之道
+- 改变公式
+- 下一步
 
 
 ## 6. 笔记

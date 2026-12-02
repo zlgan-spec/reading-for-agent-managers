@@ -51,13 +51,15 @@ Norman 是认知科学家，曾在 UC San Diego 任教，做过 Apple 副总裁�
 
 英文修订扩充版，只到章这一级，依据作者网站。
 
-- 1 Psychopathology of Everyday Things
-- 2 The Psychology of Everyday Actions
-- 3 Knowledge in the Head and in the World
-- 4 Knowing What to Do: Constraints, Discoverability, and Feedback
-- 5 Human Error? No, Bad Design
-- 6 Design Thinking
-- 7 Design in the World of Business
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](12-the-design-of-everyday-things.md#5-contents)。
+
+- 1 日用品的心理病理学
+- 2 日常行动的心理学
+- 3 头脑中的知识与外界的知识
+- 4 知道该做什么：约束、可发现性与反馈
+- 5 人为差错？不，是糟糕的设计
+- 6 设计思维
+- 7 商业世界里的设计
 
 
 ## 6. 笔记

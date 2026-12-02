@@ -49,13 +49,15 @@ Duke 曾在世界扑克系列赛获胜，后来做商业顾问。Portfolio 于 2
 
 英文版（Portfolio/Penguin，2018），依据 Open Library 记录。只到章这一级。
 
-- Introduction: Why This Isn't a Poker Book
-- 1 Life Is Poker, Not Chess
-- 2 Wanna Bet?
-- 3 Bet to Learn: Fielding the Unfolding Future
-- 4 The Buddy System
-- 5 Dissent to Win
-- 6 Adventures in Mental Time Travel
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](30-thinking-in-bets.md#5-contents)。
+
+- 引言：为什么这不是一本讲扑克的书
+- 1 人生是扑克，不是国际象棋
+- 2 想赌一把吗？
+- 3 为学习而下注：应对正在展开的未来
+- 4 伙伴制
+- 5 用异议来赢
+- 6 心理时间旅行的冒险
 
 
 ## 6. 笔记

@@ -51,31 +51,33 @@ Knapp 在 Google 创造了这套五天冲刺，后来与 Kowitz 和 Zeratsky 在
 
 英文版（Simon & Schuster，2016），依据 Internet Archive 的目录记录。该记录列出五天各节和 Liftoff，没有列出前后附文。
 
-- Set the stage
-    - Challenge
-    - Team
-    - Time and space
-- Monday
-    - Start at the end
-    - Map
-    - Ask the experts
-    - Target
-- Tuesday
-    - Remix and improve
-    - Sketch
-- Wednesday
-    - Decide
-    - Rumble
-    - Storyboard
-- Thursday
-    - Fake it
-    - Prototype
-- Friday
-    - Small data
-    - Interview
-    - Learn
-- Liftoff
-- Checklists
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](39-sprint.md#5-contents)。
+
+- 搭好舞台
+    - 挑战
+    - 团队
+    - 时间和空间
+- 周一
+    - 从终点开始
+    - 画地图
+    - 请教专家
+    - 定目标
+- 周二
+    - 重组与改进
+    - 画草图
+- 周三
+    - 做决定
+    - 对决
+    - 故事板
+- 周四
+    - 以假乱真
+    - 做原型
+- 周五
+    - 小数据
+    - 访谈
+    - 学习
+- 起飞
+- 检查清单
 
 
 ## 6. 笔记

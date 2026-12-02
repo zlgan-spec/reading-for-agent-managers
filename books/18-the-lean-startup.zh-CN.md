@@ -53,24 +53,26 @@ Ries 联合创办了 IMVU，这套方法就是在那里成形的。
 
 英文版，依据 Open Library 记录。
 
-- Introduction
-- Part One. Vision
-    - 1 Start
-    - 2 Define
-    - 3 Learn
-    - 4 Experiment
-- Part Two. Steer
-    - 5 Leap
-    - 6 Test
-    - 7 Measure
-    - 8 Pivot (or Persevere)
-- Part Three. Accelerate
-    - 9 Batch
-    - 10 Grow
-    - 11 Adapt
-    - 12 Innovate
-    - 13 Epilogue: Waste Not
-    - 14 Join the Movement
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](18-the-lean-startup.md#5-contents)。
+
+- 引言
+- 第一部分 愿景
+    - 1 开始
+    - 2 定义
+    - 3 学习
+    - 4 实验
+- 第二部分 驾驭
+    - 5 跃进
+    - 6 测试
+    - 7 衡量
+    - 8 转型（还是坚持）
+- 第三部分 加速
+    - 9 批量
+    - 10 增长
+    - 11 适应
+    - 12 创新
+    - 13 尾声：不浪费
+    - 14 加入这场运动
 
 
 ## 6. 笔记

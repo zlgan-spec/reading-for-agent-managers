@@ -54,22 +54,24 @@ Scott 曾在 Google 带团队（AdSense、YouTube、DoubleClick），并参与�
 
 英文修订版，依据一家零售商和 Internet Archive 的记录。
 
-- Preface to the Revised Edition
-- Introduction
-- How to Use This Book
-- Part I. A New Management Philosophy
-    - 1 Build Radically Candid Relationships
-    - 2 Get, Give, and Encourage Guidance
-    - 3 Understand What Motivates Each Person on Your Team
-    - 4 Drive Results Collaboratively
-- Part II. Tools & Techniques
-    - 5 Relationships
-    - 6 Guidance
-    - 7 Team
-    - 8 Results
-- Getting Started
-- Afterword to the Revised Edition: Rolling Out Radical Candor
-- Bonus Chapter: A Radically Candid Performance Review
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](03-radical-candor.md#5-contents)。
+
+- 修订版前言
+- 引言
+- 如何使用这本书
+- 第一部分 一种新的管理哲学
+    - 1 建立绝对坦率的关系
+    - 2 征求、给出并鼓励指导意见
+    - 3 了解团队里每个人的动力
+    - 4 协作推动结果
+- 第二部分 工具与技巧
+    - 5 关系
+    - 6 指导
+    - 7 团队
+    - 8 结果
+- 开始行动
+- 修订版后记：推行绝对坦率
+- 加映一章：一次绝对坦率的绩效评估
 
 
 ## 6. 笔记

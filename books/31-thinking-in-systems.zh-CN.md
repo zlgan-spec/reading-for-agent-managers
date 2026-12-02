@@ -51,24 +51,26 @@ Meadows 是 The Limits to Growth（1972）的第一作者。她从 1993 年起�
 
 英文版（Earthscan，2009），依据 Open Library 记录；记录列出标题，但没有部或章的编号。
 
-- Introduction: The Systems Lens
-- System Structures and Behavior
-    - The Basics
-    - A Brief Visit to the Systems Zoo
-- Systems and Us
-    - Why Systems Work So Well
-    - Why Systems Surprise Us
-    - Systems Traps… and Opportunities
-- Creating Change—in Systems and in Our Philosophy
-    - Leverage Points—Places to Intervene in a System
-    - Living in a World of Systems
-- Appendix
-    - System Definitions: A Glossary
-    - Summary of Systems Principles
-    - Springing the System Trap
-    - Places to Intervene in a System
-    - Guidelines for Living in a World of Systems
-    - Model Equations
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](31-thinking-in-systems.md#5-contents)。
+
+- 引言：系统的视角
+- 系统的结构与行为
+    - 基础
+    - 系统动物园一游
+- 系统与我们
+    - 系统为什么运转得这么好
+    - 系统为什么让我们意外
+    - 系统的陷阱……与机会
+- 创造改变：在系统中，也在我们的观念中
+    - 杠杆点：介入系统的位置
+    - 在系统的世界里生活
+- 附录
+    - 系统的定义：术语表
+    - 系统原理小结
+    - 跳出系统陷阱
+    - 介入系统的位置
+    - 在系统的世界里生活的准则
+    - 模型方程
 
 
 分组按照该记录的顺序。

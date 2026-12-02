@@ -54,17 +54,19 @@ Moore 是顾问，也是 Chasm Group 的创始人。这本书 1991 年出版，1
 
 英文修订版，依据 Open Library 记录。只到章这一级。
 
-- Part I. Discovering the Chasm
-    - 1 If Bill Gates Can Be a Billionaire
-    - 2 High-Tech Marketing Illusion
-    - 3 High-Tech Marketing Enlightenment
-- Part II. Crossing the Chasm
-    - 4 The D-Day Analogy
-    - 5 Target the Point of Attack
-    - 6 Assemble the Invasion Force
-    - 7 Define the Battle
-    - 8 Launch the Invasion
-- Conclusion: Getting Beyond the Chasm
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](05-crossing-the-chasm.md#5-contents)。
+
+- 第一部分 发现鸿沟
+    - 1 如果 Bill Gates 能成为亿万富翁
+    - 2 高科技营销的幻象
+    - 3 高科技营销的启蒙
+- 第二部分 跨越鸿沟
+    - 4 诺曼底登陆的类比
+    - 5 瞄准攻击点
+    - 6 集结进攻部队
+    - 7 界定战场
+    - 8 发起进攻
+- 结语：走出鸿沟之后
 
 
 2014 年第三版尚未核对。

@@ -50,20 +50,22 @@ Ramanujam 自己的两期不计。
 
 英文版（Wiley，2016），章标题依据 Open Library 所列：
 
-- How innovators leave billions on the table: a tale of two cars
-- Feature shocks, minivations, hidden gems and undeads: the four flavors of monetizing innovation failure
-- Why good people get it wrong
-- Have the "willingness-to-pay" talk early: you can't prioritize without it
-- Don't default to a one-size-fits-all solution: like it or not, your customers are different
-- When designing products, configuration and bundling is more science than art
-- Go beyond the price point: five powerful monetization models
-- Price low for market share or high for premium branding? Pick the winning pricing strategy
-- From hoping to knowing: build an outside-in business case
-- The innovation won't speak for itself: you must communicate the value
-- Use behavioral pricing tactics to persuade and sell: sometimes your customers will behave irrationally
-- Maintain your price integrity: avoid knee-jerk repricing
-- Learning from the best: successful innovations designed around the price
-- Implementing the "designing the product around the price" innovation process
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](37-monetizing-innovation.md#5-contents)。
+
+- 创新者怎样把数十亿留在桌上：两辆车的故事
+- feature shock、minivation、hidden gem 和 undead：创新变现失败的四种样子
+- 为什么好人也会做错
+- 尽早谈愿意付多少：不谈就没法排优先级
+- 不要默认一刀切：不管你喜不喜欢，客户各不相同
+- 设计产品时，配置和捆绑更像科学而不是艺术
+- 不止一个价格点：五种有力的变现模式
+- 低价换份额，还是高价做高端品牌？选出制胜的定价策略
+- 从希望到知道：建立由外向内的商业论证
+- 创新不会自己说话：你必须把价值讲出来
+- 用行为定价的手法去说服和销售：客户有时并不理性
+- 守住价格：避免条件反射式的调价
+- 向最好的学：围绕价格设计出来的成功创新
+- 落实围绕价格设计产品的创新流程
 
 
 ## 6. 笔记

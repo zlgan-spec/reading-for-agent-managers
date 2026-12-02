@@ -51,147 +51,149 @@ Singer 曾在 37signals（Basecamp）工作，并于 2019 年根据那里的产�
 
 英文版，依据官方网站（Basecamp，2019）：
 
-- Foreword (Jason Fried)
-- 1 Introduction
-    - Growing pains
-    - Six-week cycles
-    - Shaping the work
-    - Making teams responsible
-    - Targeting risk
-    - How this book is organized
-- Part 1. Shaping
-    - 2 Principles of Shaping
-        - Wireframes are too concrete
-        - Words are too abstract
-        - Case study: The Dot Grid Calendar
-        - Property 1: It's rough
-        - Property 2: It's solved
-        - Property 3: It's bounded
-        - Who shapes
-        - Two tracks
-        - Steps to shaping
-    - 3 Set Boundaries
-        - Setting the appetite
-        - Fixed time, variable scope
-        - "Good" is relative
-        - Responding to raw ideas
-        - Narrow down the problem
-        - Case study: Defining "calendar"
-        - Watch out for grab-bags
-        - Boundaries in place
-    - 4 Find the Elements
-        - Move at the right speed
-        - Breadboarding
-        - Fat marker sketches
-        - Elements are the output
-        - Room for designers
-        - Not deliverable yet
-        - No conveyor belt
-    - 5 Risks and Rabbit Holes
-        - Different categories of risk
-        - Look for rabbit holes
-        - Case study: Patching a hole
-        - Declare out of bounds
-        - Cut back
-        - Present to technical experts
-        - De-risked and ready to write up
-    - 6 Write the Pitch
-        - Ingredient 1. Problem
-        - Ingredient 2. Appetite
-        - Ingredient 3. Solution
-        - Help them see it
-        - Embedded sketches
-        - Annotated fat marker sketches
-        - Ingredient 4. Rabbit Holes
-        - Ingredient 5. No Gos
-        - Examples
-        - Ready to present
-        - How we do it in Basecamp
-- Part 2. Betting
-    - 7 Bets, Not Backlogs
-        - No backlogs
-        - A few potential bets
-        - Decentralized lists
-        - Important ideas come back
-    - 8 The Betting Table
-        - Six-week cycles
-        - Cool-down
-        - Team and project size
-        - The betting table
-        - The meaning of a bet
-        - Uninterrupted time
-        - The circuit breaker
-        - What about bugs?
-        - Keep the slate clean
-    - 9 Place Your Bets
-        - Look where you are
-        - Existing products
-        - New products
-        - R&D mode
-        - Production mode
-        - Cleanup mode
-        - Examples
-        - Questions to ask
-        - Does the problem matter?
-        - Is the appetite right?
-        - Is the solution attractive?
-        - Is this the right time?
-        - Are the right people available?
-        - Post the kick-off message
-- Part 3. Building
-    - 10 Hand Over Responsibility
-        - Assign projects, not tasks
-        - Done means deployed
-        - Getting oriented
-        - Imagined vs discovered tasks
-    - 11 Get One Piece Done
-        - Integrate one slice
-        - Case study: Clients in projects
-        - Programmers don't need to wait
-        - Affordances before pixel-perfect screens
-        - Program just enough for the next step
-        - Start in the middle
-    - 12 Map the Scopes
-        - Organize by structure, not by person
-        - The scope map
-        - The language of the project
-        - Case study: Message drafts
-        - Discovering scopes
-        - How to know if the scopes are right
-        - Layer cakes
-        - Icebergs
-        - Chowder
-        - Mark nice-to-haves with ~
-    - 13 Show Progress
-        - The tasks that aren't there
-        - Estimates don't show uncertainty
-        - Work is like a hill
-        - Scopes on the hill
-        - Status without asking
-        - Nobody says "I don't know"
-        - Prompts to refactor the scopes
-        - Build your way uphill
-        - Solve in the right sequence
-    - 14 Decide When to Stop
-        - Compare to baseline
-        - Limits motivate trade-offs
-        - Scope grows like grass
-        - Cutting scope isn't lowering quality
-        - Scope hammering
-        - QA is for the edges
-        - When to extend a project
-    - 15 Move On
-        - Let the storm pass
-        - Stay debt-free
-        - Feedback needs to be shaped
-- Conclusion
-    - Key concepts
-    - Get in touch
-- Appendices
-    - How to Implement Shape Up in Basecamp
-    - Adjust to Your Size
-    - How to Begin to Shape Up
-    - Glossary
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](38-shape-up.md#5-contents)。
+
+- 序言（Jason Fried）
+- 1 引言
+    - 成长的烦恼
+    - 六周周期
+    - 给工作塑形
+    - 让团队负起责任
+    - 瞄准风险
+    - 这本书的结构
+- 第一部分 塑形
+    - 2 塑形的原则
+        - 线框图太具体
+        - 文字太抽象
+        - 案例研究：点阵日历
+        - 特性一：它是粗略的
+        - 特性二：它是想通了的
+        - 特性三：它是有边界的
+        - 谁来塑形
+        - 两条轨道
+        - 塑形的步骤
+    - 3 设定边界
+        - 定下投入预算
+        - 时间固定，范围可变
+        - “好”是相对的
+        - 回应未经打磨的想法
+        - 把问题收窄
+        - 案例研究：定义“日历”
+        - 当心大杂烩
+        - 边界就位
+    - 4 找出要素
+        - 用合适的速度推进
+        - 面包板草图
+        - 粗笔草图
+        - 要素就是产出
+        - 给设计师留出空间
+        - 还不能交付
+        - 没有传送带
+    - 5 风险与兔子洞
+        - 不同类别的风险
+        - 寻找兔子洞
+        - 案例研究：补上一个洞
+        - 声明哪些不在范围内
+        - 往回砍
+        - 拿给技术专家看
+        - 去掉了风险，可以写成文了
+    - 6 写提案
+        - 要素一：问题
+        - 要素二：投入预算
+        - 要素三：解法
+        - 帮他们看见
+        - 内嵌草图
+        - 带标注的粗笔草图
+        - 要素四：兔子洞
+        - 要素五：不做的事
+        - 例子
+        - 可以拿去讲了
+        - 我们在 Basecamp 里怎么做
+- 第二部分 下注
+    - 7 下注，而不是待办清单
+        - 不留待办清单
+        - 少数几个可能的赌注
+        - 分散的清单
+        - 重要的想法会回来
+    - 8 下注桌
+        - 六周周期
+        - 冷却期
+        - 团队和项目的规模
+        - 下注桌
+        - 一个赌注的含义
+        - 不被打断的时间
+        - 断路器
+        - 缺陷怎么办？
+        - 保持清零
+    - 9 下注
+        - 看清你在哪里
+        - 现有产品
+        - 新产品
+        - 研发模式
+        - 生产模式
+        - 清理模式
+        - 例子
+        - 要问的问题
+        - 这个问题重要吗？
+        - 投入预算合适吗？
+        - 解法有吸引力吗？
+        - 现在是合适的时机吗？
+        - 合适的人有空吗？
+        - 发出启动消息
+- 第三部分 构建
+    - 10 交出责任
+        - 分派项目，而不是任务
+        - 做完是指已经上线
+        - 摸清方向
+        - 想象出来的任务与发现出来的任务
+    - 11 先做完一块
+        - 整合出一个切片
+        - 案例研究：项目里的客户
+        - 程序员不需要等
+        - 先有可操作性，再追求像素级的界面
+        - 代码只写到够下一步用
+        - 从中间开始
+    - 12 画出范围
+        - 按结构组织，不按人组织
+        - 范围图
+        - 项目的语言
+        - 案例研究：消息草稿
+        - 发现范围
+        - 怎么知道范围划对了
+        - 千层蛋糕
+        - 冰山
+        - 杂烩汤
+        - 用 ~ 标出锦上添花的事
+    - 13 展示进度
+        - 还没出现的任务
+        - 估算显示不出不确定性
+        - 工作像一座山
+        - 山上的范围
+        - 不用问就知道的状态
+        - 没有人说“我不知道”
+        - 提示该重划范围的信号
+        - 一路往上坡做
+        - 按正确的顺序解决
+    - 14 决定什么时候停
+        - 和基线比
+        - 限制促成取舍
+        - 范围像草一样长
+        - 砍范围不是降质量
+        - 敲定范围
+        - 质检针对的是边缘
+        - 什么时候延长项目
+    - 15 往前走
+        - 让风暴过去
+        - 不欠债
+        - 反馈需要塑形
+- 结语
+    - 关键概念
+    - 联系我们
+- 附录
+    - 怎样在 Basecamp 里实施 Shape Up
+    - 按你的规模调整
+    - 怎样开始 Shape Up
+    - 术语表
 
 
 先看第 3 章，讲胃口，以及固定时间、可变范围。

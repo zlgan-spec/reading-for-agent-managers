@@ -49,20 +49,22 @@ Hubbard 是测量和决策分析顾问。2007 年首版。
 
 英文版（Wiley，2010，第二版），章标题依据 Open Library 所列：
 
-- Intangibles and the challenge
-- An intuitive measurement habit: Eratosthenes, Enrico, and Emily
-- The illusion of intangibles: why immeasurables aren't
-- Clarifying the measurement problem
-- Calibrated estimates: how much do you know now?
-- Measuring risk through modeling
-- Measuring the value of information
-- The transition: from what to measure to how to measure
-- Sampling reality: how observing some things tells us about all things
-- Bayes: adding to what you know now
-- Preference and attitudes: the softer side of measurement
-- The ultimate measurement instrument: human judges
-- New measurement instruments for management
-- A universal measurement method: applied information economics
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](34-how-to-measure-anything.md#5-contents)。
+
+- 无形之物与挑战
+- 凭直觉测量的习惯：Eratosthenes、Enrico 与 Emily
+- 无形之物的错觉：为什么说没法测量的其实能测量
+- 把测量问题说清楚
+- 校准估计：你现在知道多少？
+- 用建模来测量风险
+- 测量信息的价值
+- 过渡：从测量什么到怎样测量
+- 对现实抽样：观察一部分怎样告诉我们全部
+- 贝叶斯：在已知的基础上再加一点
+- 偏好与态度：测量柔软的一面
+- 终极的测量工具：人的判断
+- 给管理用的新测量工具
+- 一种通用的测量方法：应用信息经济学
 
 
 ## 6. 笔记

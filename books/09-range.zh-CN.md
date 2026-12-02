@@ -52,20 +52,22 @@ Epstein 是记者，曾在 Sports Illustrated 和 ProPublica 任职，也是 The
 
 英文英国平装本，依据一家书商的目录列表。
 
-- Introduction: Roger vs. Tiger
-- 1 The Cult of the Head Start
-- 2 How the Wicked World Was Made
-- 3 When Less of the Same Is More
-- 4 Learning, Fast and Slow
-- 5 Thinking Outside Experience
-- 6 Finding Your Match
-- 7 Flirting with Your Possible Selves
-- 8 The Outsider Advantage
-- 9 Lateral Thinking with Withered Technology
-- 10 Fooled by Experience
-- 11 Learning to Drop Your Familiar Tools
-- 12 Deliberate Amateurs
-- Conclusion: Expanding Your Range
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](09-range.md#5-contents)。
+
+- 引言：Roger 对 Tiger
+- 1 对抢跑的迷信
+- 2 不友善的世界是怎样形成的
+- 3 同样的东西少一点反而更好
+- 4 学习，快与慢
+- 5 跳出经验去思考
+- 6 找到适合自己的位置
+- 7 试探各种可能的自己
+- 8 外行的优势
+- 9 用成熟技术做横向思考
+- 10 被经验愚弄
+- 11 学会放下熟悉的工具
+- 12 刻意的业余者
+- 结语：拓宽你的广度
 
 
 ## 6. 笔记

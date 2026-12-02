@@ -54,53 +54,55 @@ Kahneman 是心理学家，因与 Amos Tversky 的研究获得 2002 年诺贝尔
 
 英文版，依据 Open Library 记录。
 
-- Introduction
-- Part I. Two Systems
-    - 1 The Characters of the Story
-    - 2 Attention and Effort
-    - 3 The Lazy Controller
-    - 4 The Associative Machine
-    - 5 Cognitive Ease
-    - 6 Norms, Surprises, and Causes
-    - 7 A Machine for Jumping to Conclusions
-    - 8 How Judgments Happen
-    - 9 Answering an Easier Question
-- Part II. Heuristics and Biases
-    - 10 The Law of Small Numbers
-    - 11 Anchors
-    - 12 The Science of Availability
-    - 13 Availability, Emotion, and Risk
-    - 14 Tom W's Specialty
-    - 15 Linda: Less Is More
-    - 16 Causes Trump Statistics
-    - 17 Regression to the Mean
-    - 18 Taming Intuitive Predictions
-- Part III. Overconfidence
-    - 19 The Illusion of Understanding
-    - 20 The Illusion of Validity
-    - 21 Intuitions vs. Formulas
-    - 22 Expert Intuition: When Can We Trust It?
-    - 23 The Outside View
-    - 24 The Engine of Capitalism
-- Part IV. Choices
-    - 25 Bernoulli's Errors
-    - 26 Prospect Theory
-    - 27 The Endowment Effect
-    - 28 Bad Events
-    - 29 The Fourfold Pattern
-    - 30 Rare Events
-    - 31 Risk Policies
-    - 32 Keeping Score
-    - 33 Reversals
-    - 34 Frames and Reality
-- Part V. Two Selves
-    - 35 Two Selves
-    - 36 Life as a Story
-    - 37 Experienced Well-Being
-    - 38 Thinking About Life
-- Conclusions
-- Appendix A: Judgment Under Uncertainty
-- Appendix B: Choices, Values, and Frames
+章名由本仓库按英文版翻译，和中文版的章名不一定一致。英文原文见[英文页](20-thinking-fast-and-slow.md#5-contents)。
+
+- 引言
+- 第一部分 两个系统
+    - 1 故事里的角色
+    - 2 注意力与努力
+    - 3 懒惰的掌控者
+    - 4 联想的机器
+    - 5 认知放松
+    - 6 常态、意外与原因
+    - 7 一台急于下结论的机器
+    - 8 判断是怎样发生的
+    - 9 回答一个更容易的问题
+- 第二部分 启发法与偏差
+    - 10 小数定律
+    - 11 锚定
+    - 12 可得性的科学
+    - 13 可得性、情绪与风险
+    - 14 Tom W 的专业
+    - 15 Linda：少即是多
+    - 16 因果胜过统计
+    - 17 回归均值
+    - 18 驯服直觉性的预测
+- 第三部分 过度自信
+    - 19 理解的错觉
+    - 20 有效性的错觉
+    - 21 直觉与公式
+    - 22 专家的直觉：什么时候可以信？
+    - 23 外部视角
+    - 24 资本主义的引擎
+- 第四部分 选择
+    - 25 伯努利的错误
+    - 26 前景理论
+    - 27 禀赋效应
+    - 28 坏事件
+    - 29 四重模式
+    - 30 罕见事件
+    - 31 风险政策
+    - 32 记分
+    - 33 逆转
+    - 34 框架与现实
+- 第五部分 两个自我
+    - 35 两个自我
+    - 36 人生如故事
+    - 37 体验到的幸福
+    - 38 思考人生
+- 结论
+- 附录 A：不确定状况下的判断
+- 附录 B：选择、价值与框架
 
 
 ## 6. 笔记

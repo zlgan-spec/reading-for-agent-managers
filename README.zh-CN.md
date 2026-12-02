@@ -53,14 +53,16 @@ AI agent 越来越能干，人的工作就越来越像带团队：把事情交�
 
 | # | 小节 | 回答什么 |
 |---|---|---|
-| 1 | 概览 | 讲什么、适合谁 |
-| 2 | 为什么读 | 为什么值得花时间 |
-| 3 | 谁推荐，为什么 | 哪位嘉宾、哪期节目、几分几秒、原话 |
-| 4 | 作者与背景 | 谁写的 |
-| 5 | 目录 | 全书结构 |
-| 6 | 笔记 | 关键词和要点 |
-| 7 | 给管理 agent 的人 | 哪些能搬到带 agent 上 |
-| 8 | 来源 | 去哪核对，中英文版本 |
+| 1 | [概览](books/03-radical-candor.zh-CN.md#1-概览) | 讲什么、适合谁 |
+| 2 | [为什么读](books/03-radical-candor.zh-CN.md#2-为什么读) | 为什么值得花时间 |
+| 3 | [谁推荐，为什么](books/03-radical-candor.zh-CN.md#3-谁推荐为什么) | 哪位嘉宾、哪期节目、几分几秒、原话 |
+| 4 | [作者与背景](books/03-radical-candor.zh-CN.md#4-作者与背景) | 谁写的 |
+| 5 | [目录](books/03-radical-candor.zh-CN.md#5-目录) | 全书结构 |
+| 6 | [笔记](books/03-radical-candor.zh-CN.md#6-笔记) | 关键词和要点 |
+| 7 | [给管理 agent 的人](books/03-radical-candor.zh-CN.md#7-给管理-agent-的人) | 哪些能搬到带 agent 上 |
+| 8 | [来源](books/03-radical-candor.zh-CN.md#8-来源) | 去哪核对，中英文版本 |
+
+点小节名可以直接看 Radical Candor 页里对应的那一节。
 
 ## 📚 按主题找书
 
