@@ -25,11 +25,15 @@ AI agent 越来越能干，人的工作就越来越像带团队：把事情交�
 
 ## ⚡ 30 秒试一下
 
-把这个仓库的链接发给你的 AI，加一句：
+把下面这段整段复制给你的 AI，把最后的方括号换成你的问题：
 
 ```text
-读这个仓库的 AGENTS.md，然后帮我看这个问题：[你的问题]
+先读这个文件：https://raw.githubusercontent.com/zlgan-spec/reading-for-agent-managers/main/AGENTS.md
+它是 Agent 管理者的阅读书架这个仓库（https://github.com/zlgan-spec/reading-for-agent-managers）的使用说明。
+按它的指引去读相关页面，然后用中文帮我看这个问题：[你的问题]
 ```
+
+不用下载仓库，网址已经写在里面了。
 
 比如：*“我的 agent 总说做完了，其实没做好，我一天都在检查它们的活。”*
 
@@ -100,12 +104,13 @@ AI agent 越来越能干，人的工作就越来越像带团队：把事情交�
 
 三种用法，从轻到重。
 
-**1. 问一次。** 就是页面开头那一句。
+**1. 问一次。** 就是页面开头那一段。
 
 **2. 让它自己想起来查。** 把下面这段加进你自己项目的 `CLAUDE.md` 或 `AGENTS.md`，之后遇到这类情况，AI 会自己来查：
 
 ```text
-遇到下面这些情况，先查 reading-for-agent-managers 的 scenarios/INDEX.md，再回答：
+遇到下面这些情况，先读 https://raw.githubusercontent.com/zlgan-spec/reading-for-agent-managers/main/scenarios/INDEX.zh-CN.md
+（Agent 管理者的阅读书架的问题索引），找到对应的问题页读完，再回答：
 - 任务交出去后跑偏，或者说做完了但不达标
 - 改了很多轮还收不了尾
 - 换个会话就要从头讲一遍
@@ -115,6 +120,8 @@ AI agent 越来越能干，人的工作就越来越像带团队：把事情交�
 ```
 
 **3. 自己翻。** 从上面的主题或问题列表进去读。
+
+如果你把仓库下载到了本地，把上面两段里的网址换成本地路径就行。
 
 [AGENTS.md](AGENTS.md) 写了 AI 进仓库之后怎么读：先找到对应的问题页，再到具体那本书的笔记和第 7 节，最后带着出处回答你。不用装任何东西。
 
