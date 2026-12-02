@@ -1,2 +1,3 @@
 # Count the Markdown pages in the GitHub language bar.
-*.md linguist-detectable
+*.md linguist-detectable=true
+*.md linguist-documentation=false
