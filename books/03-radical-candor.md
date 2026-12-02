@@ -100,3 +100,4 @@ Related: [The same mistake keeps coming back](../scenarios/s06-repeated-mistakes
 3. English edition listings: [Internet Archive](https://archive.org/details/radicalcandorbek0000scot) (original edition chapters) and [Schweitzer](https://www.schweitzer-online.de/ebook/Scott/Radical-Candor-Fully-Revised-und-Updated-Edition/9781250235381/A49879369/) (revised edition contents) for 5. Not compared with print.
 4. [Wikipedia](https://en.wikipedia.org/wiki/Radical_Candor): background in 1, 2 and 4.
 5. Chinese edition: [Douban](https://book.douban.com/subject/34442779/).
+6. [Kim Scott on Lenny's Podcast](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/kim-scott/transcript.md): the notes in 6, at about 00:01:24, 00:04:04 and 00:14:31. The archive's header for this file names a different episode; the transcript body is Scott's.

@@ -97,3 +97,4 @@ Related: [Several models agree, and I still cannot tell if it is right](../scena
 3. English edition record: [Open Library](https://openlibrary.org/books/OL3179378M): contents in 5. Not compared with print.
 4. [Wikipedia](https://en.wikipedia.org/wiki/Influence:_Science_and_Practice): background in 1, 2 and 4.
 5. Chinese edition: [Douban](https://book.douban.com/subject/35637771/).
+6. [Cialdini's own summary of the principles](https://www.influenceatwork.com/7-principles-of-persuasion/): the notes in 6, including the restaurant mint and hotel towel studies.

@@ -9,7 +9,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 34-how-to-measure-anything.md
-source_sha256: ed2020ddd3db7066c876180f7f59dafa8b234513ba8bb1f76104dd87d01e48d2
+source_sha256: a5dc6e45a694e21f9b37299c091bccab513a37d44f86304ce91e316d61667f8a
 ---
 
 # How to Measure Anything
@@ -102,3 +102,4 @@ Hubbard 是测量和决策分析顾问。2007 年首版。
 3. 英文版记录：[Open Library](https://openlibrary.org/books/OL24521394M)：第 5 节的目录。未与纸质书核对。
 4. [Wiley 书页，第 3 版](https://www.wiley.com/en-us/How+to+Measure+Anything%3A+Finding+the+Value+of+Intangibles+in+Business%2C+3rd+Edition-p-9781118539279)：第 4 节的作者背景。初版年份：[维基百科](https://en.wikipedia.org/wiki/Douglas_W._Hubbard)。
 5. 中文版：[豆瓣](https://book.douban.com/subject/36077485/)。
+6. 第 6 节的笔记：anything can be measured 在 [Wiley 的第 1 章节选](https://catalogimages.wiley.com/images/db/pdf/9781118539279.excerpt.pdf)里；measurement inversion 出现在[作者网站](https://hubbardresearch.com/)上。clarification chain、测量的定义、信息的价值、Rule of Five 这几条，在这一页打开过的来源里都没有找到，未核实。

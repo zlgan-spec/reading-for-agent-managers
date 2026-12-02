@@ -1,8 +1,17 @@
+---
+id: S02
+kind: scenario
+title: "Many rounds of revision and it still is not finished"
+playbook: P04
+books: [B38, B07]
+status: untested
+---
+
 # Many rounds of revision and it still is not finished
 
 **English** · [中文](s02-review-loops.zh-CN.md)
 
-[All problems](INDEX.md)
+[All problems](INDEX.md) · Tool for this problem: [Stop Criteria](../playbooks/p04-stop-criteria.md)
 
 Agents produce quickly, so checking and revising become the main load. Sometimes a serious problem slips through. Sometimes every round brings new small comments and the task never ends.
 
@@ -42,10 +51,15 @@ This example is made up for illustration.
 
 A comparison table. The title could look better: optional improvement, and it should not block delivery. One product's price is wrong: a defect, and it cannot ship even though the last round is over. After reading the table you think of adding a column for after-sales policy: a new request, noted down and decided separately.
 
-## Where this comes from
+## Sources and status
 
-- [Shape Up](../books/38-shape-up.md): chapter 14 on when to stop, comparing against baseline to see what is core, and making trade-offs on added scope. The official online edition is free.
-- [Good Strategy Bad Strategy](../books/07-good-strategy-bad-strategy.md): diagnosis, guiding policy and actions should fit together. Take a long list of individually sensible changes back to whether they deal with the diagnosed problem.
+| What this page uses | Source | Kind of source | Checked against the source |
+|---|---|---|---|
+| No extension by default when the budget runs out | [Shape Up](../books/38-shape-up.md): [chapter 8, The Betting Table, the circuit breaker](https://basecamp.com/shapeup/2.2-chapter-08) | Book text, official free edition | Found on the page, 2026-12-02 |
+| Compare to baseline; sort core from peripheral; when to extend | [Shape Up](../books/38-shape-up.md): [chapter 14, Decide When to Stop](https://basecamp.com/shapeup/3.5-chapter-14) | Book text, official free edition | Found on the page, 2026-12-02 |
+| Changes should serve the diagnosed problem | [Good Strategy Bad Strategy](../books/07-good-strategy-bad-strategy.md): [introduction, the kernel](https://www.richardrumelt.com/books_excerpts/GSBS_excerpt.pdf) | Book text, author's excerpt | Found on the page, 2026-12-02 |
+
+What is under "What you can do", and the templates, are this repository's application of these sources to agents. They are not the authors' claims and have not been tested in controlled runs.
 
 ## How to tell if it is better
 

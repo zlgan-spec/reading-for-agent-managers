@@ -9,7 +9,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 03-radical-candor.md
-source_sha256: 6184f2607a6833ca966f06316e526a074659469da3f01987e823b680be488711
+source_sha256: ba22dfaf7b9ab93d791c6717e2f51ae47310972a7effa4244fc81c968ef83264
 ---
 
 # Radical Candor
@@ -105,3 +105,4 @@ Scott 说多数人的错出在 ruinous empathy：怕伤感情，该说的话没�
 3. 英文版记录：[Internet Archive](https://archive.org/details/radicalcandorbek0000scot)（初版各章）和 [Schweitzer](https://www.schweitzer-online.de/ebook/Scott/Radical-Candor-Fully-Revised-und-Updated-Edition/9781250235381/A49879369/)（修订版目录），用于第 5 节。未与纸质书核对。
 4. [维基百科](https://en.wikipedia.org/wiki/Radical_Candor)：第 1、2、4 节的背景。
 5. 中文版：[豆瓣](https://book.douban.com/subject/34442779/)。
+6. [Kim Scott 在 Lenny's Podcast](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/kim-scott/transcript.md)：第 6 节的笔记，大约在 00:01:24、00:04:04、00:14:31。档案里这个文件开头写的是另一期节目，正文是 Scott 这一期。

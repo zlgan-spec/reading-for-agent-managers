@@ -125,3 +125,4 @@ Related: [The same mistake keeps coming back](../scenarios/s06-repeated-mistakes
 - [Author’s chapter 1 excerpt: goals and systems](https://jamesclear.com/goals-systems): basis for section 7.
 
 - [Author’s article on identity-based habits](https://jamesclear.com/identity-based-habits): basis for section 7.
+6. [James Clear's summary of the book](https://jamesclear.com/atomic-habits-summary) and his [chapter 3 excerpt](https://jamesclear.com/three-steps-habit-change): the notes on 1% better, systems over goals, the habit loop and the four laws in 6.

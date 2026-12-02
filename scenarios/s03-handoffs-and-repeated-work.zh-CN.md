@@ -1,8 +1,18 @@
+---
+id: S03
+kind: scenario
+title: "换个会话就要从头讲一遍"
+playbook: P06
+books: [B10, B12, B32]
+status: untested
+lang: zh-CN
+---
+
 # 换个会话就要从头讲一遍
 
 [English](s03-handoffs-and-repeated-work.md) · **中文**
 
-[问题列表](INDEX.zh-CN.md)
+[问题列表](INDEX.zh-CN.md) · 配套工具：[交接单 Agent Handoff](../playbooks/p06-agent-handoff.zh-CN.md)
 
 一件事跨了几个会话，新接手的 agent 重新查一遍资料，把已经否掉的决定又搬出来，或者把以前检查过当成现在还通过。缺的不只是一份摘要：材料它读不读得到，状态是不是已经过期，记录能不能指到实际的东西。
 
@@ -37,11 +47,16 @@
 
 [LangChain 的多 agent 架构评测](https://www.langchain.com/blog/benchmarking-multi-agent-architectures)提到，负责汇总的 agent 转述子 agent 的回答时会带进错误，改成直接转发原话是他们的改进之一。[Anthropic 的多 agent 研究系统工程记录](https://www.anthropic.com/research/multi-agent-research-system)写了用检查点恢复长任务，以及协调和状态一致带来的成本。这些是各自系统里的观察，可以参考，不能直接当成通用结论。
 
-## 出自哪些书
+## 出处和核对状态
 
-- [Scaling People](../books/10-scaling-people.zh-CN.md)：第 1 章讲共同的工作结构。官方有第 1 章样章。
-- [The Design of Everyday Things](../books/12-the-design-of-everyday-things.zh-CN.md)：东西本身要让使用者看得出该怎么用。交接文件的读者是下一个 agent。
-- [Atomic Habits](../books/32-atomic-habits.zh-CN.md)：改变靠调整环境和降低阻力。
+| 这一页用到的说法 | 出处 | 来源类型 | 有没有对照出处核对 |
+|---|---|---|---|
+| 共同的运作系统让一个人跟得上很多团队 | [Scaling People](../books/10-scaling-people.zh-CN.md)：[第 1 章 Come back to your operating system](https://assets.ctfassets.net/fzn2n1nzq965/6Jmmhpe7UAdv5iunTOzeVz/26ca95ad6c5e44e41daf578fefe196a4/Scaling-People-Chapter-1.pdf) | 书的正文，官方样章 | 页面上找到了，2026-12-02 |
+| 东西要提示使用者怎么用 | [The Design of Everyday Things](../books/12-the-design-of-everyday-things.zh-CN.md)：[Norman 的修订版前言](https://jnd.org/preface-design-of-everyday-things-revised-edition/) | 作者网站 | 页面上找到了，2026-12-02 |
+| 调整提示、降低阻力 | [Atomic Habits](../books/32-atomic-habits.zh-CN.md)：[第 3 章节选](https://jamesclear.com/three-steps-habit-change) | 作者网站 | 页面上找到了，2026-12-02 |
+| agent 之间转述会带进错误；长任务用检查点 | 上文链接的 LangChain 和 Anthropic 文章 | 第三方工程记录 | 这一轮没核对 |
+
+“可以怎么做”和模板里的内容，是本仓库把这些来源用到 agent 上的做法，不是原作者的说法，也没有做过对照测试。
 
 ## 怎么知道有没有变好
 

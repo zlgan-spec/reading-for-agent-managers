@@ -1,8 +1,17 @@
+---
+id: S05
+kind: scenario
+title: "Should the agent decide, or ask me first"
+playbook: P02
+books: [B23, B38, B40]
+status: untested
+---
+
 # Should the agent decide, or ask me first
 
 **English** · [中文](s05-permissions-and-escalation.zh-CN.md)
 
-[All problems](INDEX.md)
+[All problems](INDEX.md) · Tool for this problem: [Permission Matrix](../playbooks/p02-permission-matrix.md)
 
 If the agent asks about everything, you are back to doing the work. If you let it decide everything, it may blur looking things up, making suggestions and actually acting, and make decisions for you that were not its to make.
 
@@ -46,11 +55,15 @@ The chapter of High Growth Handbook on the CEO managing yourself treats delegati
 
 The difference from managing people: an executive can be held responsible, and an agent cannot. Decisions with heavy consequences stay with you. Also, an agent may still do something the brief told it not to do. What truly must not happen has to be removed at the level of tool permissions. A sentence is not enough.
 
-## Where this comes from
+## Sources and status
 
-- [High Growth Handbook](../books/23-high-growth-handbook.md): the section on delegation in the managing-yourself chapter. The official online edition is free.
-- [Shape Up](../books/38-shape-up.md): chapter 3 on setting boundaries first.
-- [The Power Broker](../books/40-the-power-broker.md): power sits in structure and contracts, and much less in stated intentions.
+| What this page uses | Source | Kind of source | Checked against the source |
+|---|---|---|---|
+| Delegation goes wrong in two directions | [High Growth Handbook](../books/23-high-growth-handbook.md): [The role of the CEO: managing yourself](https://growth.eladgil.com/book/the-role-of-the-ceo/role-of-the-ceo-managing-yourself/) | Book text, official free edition | Found on the page, 2026-12-02 |
+| Set boundaries before handing over | [Shape Up](../books/38-shape-up.md): [chapter 3, Set Boundaries](https://basecamp.com/shapeup/1.2-chapter-03) | Book text, official free edition | Found on the page, 2026-12-02 |
+| Power sits in structure more than in stated intent | [The Power Broker](../books/40-the-power-broker.md): notes on the book page | Not itemized on the book page | Not checked this round |
+
+What is under "What you can do", and the templates, are this repository's application of these sources to agents. They are not the authors' claims and have not been tested in controlled runs.
 
 ## How to tell if it is better
 

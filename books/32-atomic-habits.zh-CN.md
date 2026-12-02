@@ -9,7 +9,7 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 32-atomic-habits.md
-source_sha256: 874759293a4f50504c59d6ac01527a0b90d31beb3d2b7c2250c0aa9339c2c6bf
+source_sha256: df0853bc74f70ccc924708a0e75df95d52265840e5b9d53ce53106394509d1c7
 ---
 
 # Atomic Habits
@@ -130,3 +130,4 @@ habit loop 里的渴求和奖赏，还有基于身份的习惯，讲的是人。
 - [作者提供的第 1 章节选：目标与系统](https://jamesclear.com/goals-systems)：第 7 节的依据。
 
 - [作者关于身份习惯的文章](https://jamesclear.com/identity-based-habits)：第 7 节的依据。
+6. [James Clear 对这本书的概述](https://jamesclear.com/atomic-habits-summary)和他的[第 3 章节选](https://jamesclear.com/three-steps-habit-change)：第 6 节里每天进步 1%、系统比目标重要、habit loop、四条定律这几条笔记。

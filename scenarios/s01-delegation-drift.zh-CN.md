@@ -1,8 +1,18 @@
+---
+id: S01
+kind: scenario
+title: "交出去的任务跑偏了"
+playbook: P01
+books: [B38, B04, B07, B06, B16]
+status: untested
+lang: zh-CN
+---
+
 # 交出去的任务跑偏了
 
 [English](s01-delegation-drift.md) · **中文**
 
-[问题列表](INDEX.zh-CN.md)
+[问题列表](INDEX.zh-CN.md) · 配套工具：[任务说明 Task Brief](../playbooks/p01-task-brief.zh-CN.md)
 
 任务交出去，agent 做了很多，但不是你要的。你重新解释目标，把范围拉回来，关键的判断最后还是自己做。agent 跑得越多，你验收和沟通的负担越重。
 
@@ -31,19 +41,26 @@
 
 ## 例子
 
+这个例子是为了说明编的，不是实际发生的案例。
+
 含糊的说法：根据这些材料，帮团队选一个合适的产品，做成比较表。
 
 清楚的说法：帮一个 5 人团队，在每月 30 美元以内，筛选支持 CSV 导出的产品。只用给的材料，材料里没有的标未知。做一张对照表，给出有条件的建议，不购买、不联系厂商。表怎么排你定。有会影响结论的未知信息，告诉我需要确认什么。
 
 两种说法给的材料完全一样，差别只在任务怎么讲。第二种说了给谁用、限制是什么、哪些事不做、不知道的怎么办。
 
-## 出自哪些书
+## 出处和核对状态
 
-- [Shape Up](../books/38-shape-up.zh-CN.md)：第 3 章讲先收窄问题、定下愿意投入多少，第 2 章讲交出去的工作要留有余地、也要有边界。官方在线版可以免费读。
-- [Working Backwards](../books/04-working-backwards.zh-CN.md)：先写新闻稿再做产品，逼自己先说清结果对谁有用。
-- [Good Strategy Bad Strategy](../books/07-good-strategy-bad-strategy.zh-CN.md)：把这份做到最好这类目标，没有诊断出问题在哪。
-- [Inspired](../books/06-inspired.zh-CN.md)：交给团队一个问题，和交给团队一张功能清单，是两回事。
-- [Never Split the Difference](../books/16-never-split-the-difference.zh-CN.md)：让对方复述、主动要一个 no，用来在开工前发现理解上的偏差。
+| 这一页用到的说法 | 出处 | 来源类型 | 有没有对照出处核对 |
+|---|---|---|---|
+| 交出去之前先把问题收窄、定下值得投入多少 | [Shape Up](../books/38-shape-up.zh-CN.md)：[第 3 章 Set Boundaries](https://basecamp.com/shapeup/1.2-chapter-03) | 书的正文，官方免费版 | 页面上找到了，2026-12-02 |
+| 交出去的工作要粗一点、有边界 | [Shape Up](../books/38-shape-up.zh-CN.md)：[第 2 章 Principles of Shaping](https://basecamp.com/shapeup/1.1-chapter-02) | 书的正文，官方免费版 | 页面上找到了，2026-12-02 |
+| 先把做完的结果描述出来 | [Working Backwards](../books/04-working-backwards.zh-CN.md)：[Concepts 页，PR/FAQ](https://workingbackwards.com/concepts/) | 作者网站 | 页面上找到了，2026-12-02 |
+| 宽泛的目标里没有诊断 | [Good Strategy Bad Strategy](../books/07-good-strategy-bad-strategy.zh-CN.md)：[引言，未校订的校样](https://www.richardrumelt.com/books_excerpts/GSBS_excerpt.pdf) | 书的正文，作者提供的节选 | 页面上找到了，2026-12-02 |
+| 交给对方问题，不是功能清单 | [Inspired](../books/06-inspired.zh-CN.md)：[Marty Cagan 在 Lenny's Podcast，00:00:31 起](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/marty-cagan/transcript.md) | 作者访谈，逐字稿 | 页面上找到了，2026-12-02 |
+| 问反不反对，让对方复述 | [Never Split the Difference](../books/16-never-split-the-difference.zh-CN.md)：[Evan LaPointe，01:02:49；Bob Moesta，00:27:37](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/evan-lapointe/transcript.md) | 嘉宾对这本书的转述，逐字稿 | 页面上找到了，2026-12-02 |
+
+“可以怎么做”和模板里的内容，是本仓库把这些来源用到 agent 上的做法，不是原作者的说法，也没有做过对照测试。
 
 ## 怎么知道有没有变好
 

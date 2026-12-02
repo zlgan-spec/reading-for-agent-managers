@@ -1,8 +1,17 @@
+---
+id: S04
+kind: scenario
+title: "Several models agree, and I still cannot tell if it is right"
+playbook: P05
+books: [B30, B20, B35, B18, B39]
+status: untested
+---
+
 # Several models agree, and I still cannot tell if it is right
 
 **English** · [中文](s04-decisions-and-evaluation.zh-CN.md)
 
-[All problems](INDEX.md)
+[All problems](INDEX.md) · Tool for this problem: [Evaluation Plan](../playbooks/p05-evaluation-plan.md)
 
 The agent did beautifully this time, and you want to roll the whole approach out. Or it failed once, and you want to drop it. Or you asked three models separately, they all said it was fine, and you are still uneasy.
 
@@ -43,13 +52,17 @@ When an agent says it is 90% confident, nobody has measured that number. Do not 
 
 [Anthropic's article on evaluating agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) describes keeping tasks, repeated runs, process records and actual outcomes separate. It is one company's engineering practice and a useful reference.
 
-## Where this comes from
+## Sources and status
 
-- [Thinking in Bets](../books/30-thinking-in-bets.md): judge the quality of a decision separately from the quality of the outcome.
-- [Thinking, Fast and Slow](../books/20-thinking-fast-and-slow.md): WYSIATI, anchoring, and swapping a hard question for an easier one.
-- [Influence](../books/35-influence.md): how authority and social proof get a yes.
-- [The Lean Startup](../books/18-the-lean-startup.md): one experiment settles nothing. Run a series.
-- [Sprint](../books/39-sprint.md): once it is built, test it with real people from outside the team.
+| What this page uses | Source | Kind of source | Checked against the source |
+|---|---|---|---|
+| Judge a decision separately from its outcome | [Thinking in Bets](../books/30-thinking-in-bets.md): [book excerpt, Redefining Wrong](https://behavioralscientist.org/annie-duke-redefining-wrong-poker-politics-decisions/) | Book text, author's excerpt | Found on the page, 2026-12-02 |
+| What you see is all there is; anchoring; answering an easier question | [Thinking, Fast and Slow](../books/20-thinking-fast-and-slow.md): [Wikipedia summary of the book](https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow) | Wikipedia, secondary | Found on the page, 2026-12-02 |
+| Authority and social proof get a yes | [Influence](../books/35-influence.md): [Cialdini's own summary of the principles](https://www.influenceatwork.com/7-principles-of-persuasion/) | Author's site | Found on the page, 2026-12-02 |
+| One experiment settles nothing | [The Lean Startup](../books/18-the-lean-startup.md): [Eric Ries on Lenny's Podcast, from 00:43:02](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/eric-ries/transcript.md) | Author interview, transcript | Found on the page, 2026-12-02 |
+| Test with real people from outside the team | [Sprint](../books/39-sprint.md): [the authors' Design Sprint guide](https://www.character.vc/guide/design-sprint) | Author's site | Found on the page, 2026-12-02 |
+
+What is under "What you can do", and the templates, are this repository's application of these sources to agents. They are not the authors' claims and have not been tested in controlled runs.
 
 ## How to tell if it is better
 

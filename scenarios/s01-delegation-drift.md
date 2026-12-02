@@ -1,8 +1,17 @@
+---
+id: S01
+kind: scenario
+title: "The task I handed off went off course"
+playbook: P01
+books: [B38, B04, B07, B06, B16]
+status: untested
+---
+
 # The task I handed off went off course
 
 **English** · [中文](s01-delegation-drift.zh-CN.md)
 
-[All problems](INDEX.md)
+[All problems](INDEX.md) · Tool for this problem: [Task Brief](../playbooks/p01-task-brief.md)
 
 You hand a task over. The agent does a lot, and it is not what you wanted. You explain the goal again, pull the scope back, and end up making the key calls yourself. The more the agent runs, the heavier your load of checking and explaining.
 
@@ -39,13 +48,18 @@ Clear: "Help a team of 5 shortlist products that support CSV export for under 30
 
 Both versions come with exactly the same materials. Only the wording of the task differs. The second says who it is for, what the limits are, what not to do, and what to do about unknowns.
 
-## Where this comes from
+## Sources and status
 
-- [Shape Up](../books/38-shape-up.md): chapter 3 on narrowing the problem and deciding how much it is worth, chapter 2 on handing over work that is rough and bounded. The official online edition is free.
-- [Working Backwards](../books/04-working-backwards.md): write the press release before building, which forces you to say who the result is for.
-- [Good Strategy Bad Strategy](../books/07-good-strategy-bad-strategy.md): a goal like "make this excellent" contains no diagnosis.
-- [Inspired](../books/06-inspired.md): giving a team a problem and giving it a feature list are different things.
-- [Never Split the Difference](../books/16-never-split-the-difference.md): have the other side play it back, and ask for a "no", to find misunderstandings before work starts.
+| What this page uses | Source | Kind of source | Checked against the source |
+|---|---|---|---|
+| Narrow the problem and decide what it is worth before handing it over | [Shape Up](../books/38-shape-up.md): [chapter 3, Set Boundaries](https://basecamp.com/shapeup/1.2-chapter-03) | Book text, official free edition | Found on the page, 2026-12-02 |
+| Hand over work that is rough and bounded | [Shape Up](../books/38-shape-up.md): [chapter 2, Principles of Shaping](https://basecamp.com/shapeup/1.1-chapter-02) | Book text, official free edition | Found on the page, 2026-12-02 |
+| Describe the finished result first | [Working Backwards](../books/04-working-backwards.md): [Concepts page, PR/FAQ](https://workingbackwards.com/concepts/) | Author's site | Found on the page, 2026-12-02 |
+| A broad goal is not a diagnosis | [Good Strategy Bad Strategy](../books/07-good-strategy-bad-strategy.md): [introduction, uncorrected proof](https://www.richardrumelt.com/books_excerpts/GSBS_excerpt.pdf) | Book text, author's excerpt | Found on the page, 2026-12-02 |
+| Give a problem, not a feature list | [Inspired](../books/06-inspired.md): [Marty Cagan on Lenny's Podcast, from 00:00:31](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/marty-cagan/transcript.md) | Author interview, transcript | Found on the page, 2026-12-02 |
+| Ask "are you opposed to", and have it played back | [Never Split the Difference](../books/16-never-split-the-difference.md): [Evan LaPointe, 01:02:49; Bob Moesta, 00:27:37](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/evan-lapointe/transcript.md) | Guest's account of the book, transcript | Found on the page, 2026-12-02 |
+
+What is under "What you can do", and the templates, are this repository's application of these sources to agents. They are not the authors' claims and have not been tested in controlled runs.
 
 ## How to tell if it is better
 

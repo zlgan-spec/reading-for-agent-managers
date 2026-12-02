@@ -1,8 +1,18 @@
+---
+id: S02
+kind: scenario
+title: "改了很多轮还收不了尾"
+playbook: P04
+books: [B38, B07]
+status: untested
+lang: zh-CN
+---
+
 # 改了很多轮还收不了尾
 
 [English](s02-review-loops.md) · **中文**
 
-[问题列表](INDEX.zh-CN.md)
+[问题列表](INDEX.zh-CN.md) · 配套工具：[停止条件 Stop Criteria](../playbooks/p04-stop-criteria.zh-CN.md)
 
 agent 出东西很快，检查和修改成了主要的负担。有时是严重的问题漏过去了；有时是每一轮都冒出新的小意见，任务永远结束不了。
 
@@ -36,12 +46,19 @@ Shape Up 的做法是先定这件事值得花多少，到点没做完默认不�
 
 ## 例子
 
+这个例子是为了说明编的，不是实际发生的案例。
+
 一份比较表：标题可以更好看，属于可选改善，不该挡住交付。表里某个产品的价格写错了，属于缺陷，最后一轮结束了也不能放行。你看完表想到应该再加一列售后政策，属于新增需求，记下来，另外决定。
 
-## 出自哪些书
+## 出处和核对状态
 
-- [Shape Up](../books/38-shape-up.zh-CN.md)：第 14 章讲什么时候停，对照现状判断哪些是核心，以及怎么对追加的范围做取舍。官方在线版可以免费读。
-- [Good Strategy Bad Strategy](../books/07-good-strategy-bad-strategy.zh-CN.md)：诊断、方针、行动要连贯。一长串各自有道理的修改，要回到它们解决的是不是那个诊断出来的问题。
+| 这一页用到的说法 | 出处 | 来源类型 | 有没有对照出处核对 |
+|---|---|---|---|
+| 预算用完默认不延期 | [Shape Up](../books/38-shape-up.zh-CN.md)：[第 8 章 The Betting Table，circuit breaker](https://basecamp.com/shapeup/2.2-chapter-08) | 书的正文，官方免费版 | 页面上找到了，2026-12-02 |
+| 和基线比；分清核心和边缘；什么时候延长 | [Shape Up](../books/38-shape-up.zh-CN.md)：[第 14 章 Decide When to Stop](https://basecamp.com/shapeup/3.5-chapter-14) | 书的正文，官方免费版 | 页面上找到了，2026-12-02 |
+| 修改要对着诊断出来的问题 | [Good Strategy Bad Strategy](../books/07-good-strategy-bad-strategy.zh-CN.md)：[引言，kernel](https://www.richardrumelt.com/books_excerpts/GSBS_excerpt.pdf) | 书的正文，作者提供的节选 | 页面上找到了，2026-12-02 |
+
+“可以怎么做”和模板里的内容，是本仓库把这些来源用到 agent 上的做法，不是原作者的说法，也没有做过对照测试。
 
 ## 怎么知道有没有变好
 

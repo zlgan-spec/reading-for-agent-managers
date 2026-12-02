@@ -1,8 +1,17 @@
+---
+id: S03
+kind: scenario
+title: "A new session means explaining everything again"
+playbook: P06
+books: [B10, B12, B32]
+status: untested
+---
+
 # A new session means explaining everything again
 
 **English** · [中文](s03-handoffs-and-repeated-work.zh-CN.md)
 
-[All problems](INDEX.md)
+[All problems](INDEX.md) · Tool for this problem: [Agent Handoff](../playbooks/p06-agent-handoff.md)
 
 A piece of work runs across several sessions. The agent picking it up looks everything up again, brings back decisions that were already rejected, or treats an old check as if it still passed. More than a summary is missing: whether it can read the material, whether the state is out of date, and whether the record points at the real thing.
 
@@ -38,11 +47,16 @@ When picking up, read the current files first and confirm that what the record s
 
 [LangChain's benchmark of multi-agent architectures](https://www.langchain.com/blog/benchmarking-multi-agent-architectures) reports that a supervisor agent introduced errors when paraphrasing sub-agents' answers, and that forwarding the original message was one of their improvements. [Anthropic's engineering write-up on its multi-agent research system](https://www.anthropic.com/research/multi-agent-research-system) describes using checkpoints to resume long tasks, and the cost of coordination and keeping state consistent. These are observations from their own systems. They are useful reference points and should not be read as general conclusions.
 
-## Where this comes from
+## Sources and status
 
-- [Scaling People](../books/10-scaling-people.md): chapter 1 on a shared operating structure. An official chapter 1 sample is available.
-- [The Design of Everyday Things](../books/12-the-design-of-everyday-things.md): a thing should show its user how to use it. The reader of a handoff file is the next agent.
-- [Atomic Habits](../books/32-atomic-habits.md): change comes from adjusting the environment and lowering friction.
+| What this page uses | Source | Kind of source | Checked against the source |
+|---|---|---|---|
+| A shared operating system lets one person follow many teams | [Scaling People](../books/10-scaling-people.md): [chapter 1, Come back to your operating system](https://assets.ctfassets.net/fzn2n1nzq965/6Jmmhpe7UAdv5iunTOzeVz/26ca95ad6c5e44e41daf578fefe196a4/Scaling-People-Chapter-1.pdf) | Book text, official sample | Found on the page, 2026-12-02 |
+| A thing should signal how to use it | [The Design of Everyday Things](../books/12-the-design-of-everyday-things.md): [Norman's preface to the revised edition](https://jnd.org/preface-design-of-everyday-things-revised-edition/) | Author's site | Found on the page, 2026-12-02 |
+| Change the cue and lower the friction | [Atomic Habits](../books/32-atomic-habits.md): [chapter 3 excerpt](https://jamesclear.com/three-steps-habit-change) | Author's site | Found on the page, 2026-12-02 |
+| Paraphrasing between agents adds errors; checkpoints for long tasks | LangChain and Anthropic write-ups linked above | Engineering write-up, third party | Not checked this round |
+
+What is under "What you can do", and the templates, are this repository's application of these sources to agents. They are not the authors' claims and have not been tested in controlled runs.
 
 ## How to tell if it is better
 

@@ -203,7 +203,7 @@ Keywords: appetite, shaping, circuit breaker
 
 - Shaping. In the official introduction, a small senior group shapes the work before the team is asked to bet six weeks on it. They narrow the problem and outline a solution at the right level of abstraction: concrete enough that the team knows what to do, abstract enough that the team can work out the interesting details. The team is not handed a project that still has open rabbit holes. Raw ideas get a soft no until that work is done.
 
-- Circuit breaker. In official chapter 14, the six-week bet has a circuit breaker: if the work does not get done, by default the project does not get an extension. Compare the work down to baseline, the current reality for customers, not up to a perfect ideal. Cutting scope is not lowering quality; it is deciding what is core and what is peripheral. An extension is considered only in rare cases, when the leftover work is all must-haves and all downhill, with no unsolved problems.
+- Circuit breaker. In official chapters 8 and 14, the six-week bet has a circuit breaker: if the work does not get done, by default the project does not get an extension. Compare the work down to baseline, the current reality for customers, not up to a perfect ideal. Cutting scope is not lowering quality; it is deciding what is core and what is peripheral. An extension is considered only in rare cases, when the leftover work is all must-haves and all downhill, with no unsolved problems.
 
 ## 7. For agent managers
 

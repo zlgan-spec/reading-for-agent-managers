@@ -1,8 +1,18 @@
+---
+id: S06
+kind: scenario
+title: "同样的错误反复出现"
+playbook: P07
+books: [B32, B03, B28, B31, B12]
+status: untested
+lang: zh-CN
+---
+
 # 同样的错误反复出现
 
 [English](s06-repeated-mistakes.md) · **中文**
 
-[问题列表](INDEX.zh-CN.md)
+[问题列表](INDEX.zh-CN.md) · 配套工具：[纠错循环 Feedback Loop](../playbooks/p07-feedback-loop.zh-CN.md)
 
 你指出它没给来源、漏了测试、用了旧文件。agent 每次都说下次注意，下次还是一样。它的承诺没有说明下一次运行时会读到什么、会做什么。
 
@@ -42,13 +52,18 @@ Switch 把这叫修路：把环境安排好，让对的做法成为最好走的�
 
 检查通过只说明那一项通过了。这个仓库用哈希比对来发现中文页有没有跟上英文页的改动，哈希一致只说明版本对上了，说明不了翻译得对不对。
 
-## 出自哪些书
+## 出处和核对状态
 
-- [Atomic Habits](../books/32-atomic-habits.zh-CN.md)：系统比目标重要；让对的做法显而易见、简便易行。作者网站有第 3 章节选。
-- [Radical Candor](../books/03-radical-candor.zh-CN.md)：直接指出问题；先征求批评。
-- [Switch](../books/28-switch.zh-CN.md)：指挥骑象人、打动大象、修路。
-- [Thinking in Systems](../books/31-thinking-in-systems.zh-CN.md)：看整个系统，看改动之后的下一层效果。
-- [The Design of Everyday Things](../books/12-the-design-of-everyday-things.zh-CN.md)：出错多半是设计没有提示对的做法。
+| 这一页用到的说法 | 出处 | 来源类型 | 有没有对照出处核对 |
+|---|---|---|---|
+| 人会落到系统的水平 | [Atomic Habits](../books/32-atomic-habits.zh-CN.md)：[James Clear 对这本书的概述](https://jamesclear.com/atomic-habits-summary) | 作者网站 | 页面上找到了，2026-12-02 |
+| 让对的做法显而易见、简便易行 | [Atomic Habits](../books/32-atomic-habits.zh-CN.md)：[第 3 章节选](https://jamesclear.com/three-steps-habit-change) | 作者网站 | 页面上找到了，2026-12-02 |
+| ruinous empathy；先征求批评 | [Radical Candor](../books/03-radical-candor.zh-CN.md)：[Kim Scott 在 Lenny's Podcast，00:01:24 和 00:14:31](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/kim-scott/transcript.md) | 作者访谈，逐字稿 | 页面上找到了，2026-12-02 |
+| 指挥骑象人、打动大象、修路 | [Switch](../books/28-switch.zh-CN.md)：[Shishir Mehrotra 在 Lenny's Podcast，00:42:24 起](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/shishir-mehrotra/transcript.md) | 嘉宾对这本书的转述，逐字稿 | 页面上找到了，2026-12-02 |
+| 改之前先看系统怎么运转；看二阶效应 | [Thinking in Systems](../books/31-thinking-in-systems.zh-CN.md)：[书中节选 Dancing With Systems](https://donellameadows.org/dancing-with-systems/) | 书的正文，作者提供的节选 | 页面上找到了，2026-12-02 |
+| 出错往往是设计没给提示 | [The Design of Everyday Things](../books/12-the-design-of-everyday-things.zh-CN.md)：[Norman 的修订版前言](https://jnd.org/preface-design-of-everyday-things-revised-edition/) | 作者网站 | 页面上找到了，2026-12-02 |
+
+“可以怎么做”和模板里的内容，是本仓库把这些来源用到 agent 上的做法，不是原作者的说法，也没有做过对照测试。
 
 ## 怎么知道有没有变好
 

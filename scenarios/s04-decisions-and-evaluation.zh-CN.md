@@ -1,8 +1,18 @@
+---
+id: S04
+kind: scenario
+title: "几个模型都说对，但不知道到底对不对"
+playbook: P05
+books: [B30, B20, B35, B18, B39]
+status: untested
+lang: zh-CN
+---
+
 # 几个模型都说对，但不知道到底对不对
 
 [English](s04-decisions-and-evaluation.md) · **中文**
 
-[问题列表](INDEX.zh-CN.md)
+[问题列表](INDEX.zh-CN.md) · 配套工具：[评估计划 Evaluation Plan](../playbooks/p05-evaluation-plan.zh-CN.md)
 
 agent 这次做得很漂亮，你想把整套做法推广开。或者它做砸了一次，你想全盘放弃。又或者你让三个模型分别看，它们都说没问题，可你心里还是没底。
 
@@ -42,13 +52,17 @@ agent 说自己有 90% 的把握，这个数没人测量过，不能当概率用
 
 [Anthropic 关于 agent 评测的文章](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)讲了任务、重复运行、过程记录和实际结果要分开看。这是一家公司的工程做法，可以参考。
 
-## 出自哪些书
+## 出处和核对状态
 
-- [Thinking in Bets](../books/30-thinking-in-bets.zh-CN.md)：决定的好坏和结果的好坏分开看。
-- [Thinking, Fast and Slow](../books/20-thinking-fast-and-slow.zh-CN.md)：WYSIATI、锚定、把难问题偷换成容易的问题。
-- [Influence](../books/35-influence.zh-CN.md)：权威和社会认同怎样让人点头。
-- [The Lean Startup](../books/18-the-lean-startup.zh-CN.md)：一次实验下不了结论，要跑一串。
-- [Sprint](../books/39-sprint.zh-CN.md)：做出来以后找团队以外的真人来试。
+| 这一页用到的说法 | 出处 | 来源类型 | 有没有对照出处核对 |
+|---|---|---|---|
+| 决定的好坏和结果的好坏分开看 | [Thinking in Bets](../books/30-thinking-in-bets.zh-CN.md)：[书的节选 Redefining Wrong](https://behavioralscientist.org/annie-duke-redefining-wrong-poker-politics-decisions/) | 书的正文，作者提供的节选 | 页面上找到了，2026-12-02 |
+| 眼前看到的就是全部；锚定；换成更容易的问题 | [Thinking, Fast and Slow](../books/20-thinking-fast-and-slow.zh-CN.md)：[维基百科对这本书的概述](https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow) | 维基百科，二手来源 | 页面上找到了，2026-12-02 |
+| 权威和社会认同让人点头 | [Influence](../books/35-influence.zh-CN.md)：[Cialdini 自己对这些原则的概述](https://www.influenceatwork.com/7-principles-of-persuasion/) | 作者网站 | 页面上找到了，2026-12-02 |
+| 一次实验下不了结论 | [The Lean Startup](../books/18-the-lean-startup.zh-CN.md)：[Eric Ries 在 Lenny's Podcast，00:43:02 起](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/eric-ries/transcript.md) | 作者访谈，逐字稿 | 页面上找到了，2026-12-02 |
+| 找团队以外的真人来试 | [Sprint](../books/39-sprint.zh-CN.md)：[作者的 Design Sprint 指南](https://www.character.vc/guide/design-sprint) | 作者网站 | 页面上找到了，2026-12-02 |
+
+“可以怎么做”和模板里的内容，是本仓库把这些来源用到 agent 上的做法，不是原作者的说法，也没有做过对照测试。
 
 ## 怎么知道有没有变好
 

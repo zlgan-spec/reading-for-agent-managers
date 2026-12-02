@@ -1,8 +1,18 @@
+---
+id: S05
+kind: scenario
+title: "该让 agent 自己定，还是先来问我"
+playbook: P02
+books: [B23, B38, B40]
+status: untested
+lang: zh-CN
+---
+
 # 该让 agent 自己定，还是先来问我
 
 [English](s05-permissions-and-escalation.md) · **中文**
 
-[问题列表](INDEX.zh-CN.md)
+[问题列表](INDEX.zh-CN.md) · 配套工具：[授权表 Permission Matrix](../playbooks/p02-permission-matrix.zh-CN.md)
 
 agent 事事来问，你又变回了干活的人。全都放手让它定，它可能把调查、提建议和真正动手混在一起，替你做了不该它做的决定。
 
@@ -35,6 +45,8 @@ agent 事事来问，你又变回了干活的人。全都放手让它定，它�
 
 ## 例子
 
+这个例子是为了说明编的，不是实际发生的案例。
+
 让 agent 比较三个产品，表格怎么排可以它定，这不等于授权它去买。反过来，你已经明确让它修正本地文档里的错误，它就不该每改一句都再来确认。
 
 ## 两头都会错
@@ -43,11 +55,15 @@ High Growth Handbook 讲 CEO 怎么管自己的那一章，把委派看成两头
 
 和带人不一样的地方：高管可以被追责，agent 不行。后果重的决定留在你手里。还有，任务说明里写了不要做，agent 仍可能去做。真正不能发生的事，要从工具权限上拿掉，不能只靠一句话。
 
-## 出自哪些书
+## 出处和核对状态
 
-- [High Growth Handbook](../books/23-high-growth-handbook.zh-CN.md)：managing yourself 一章里讲委派的一节。官方在线版可以免费读。
-- [Shape Up](../books/38-shape-up.zh-CN.md)：第 3 章讲先定边界。
-- [The Power Broker](../books/40-the-power-broker.zh-CN.md)：权力落在结构和合同里，不在说出来的意图里。
+| 这一页用到的说法 | 出处 | 来源类型 | 有没有对照出处核对 |
+|---|---|---|---|
+| 委派两头都会出错 | [High Growth Handbook](../books/23-high-growth-handbook.zh-CN.md)：[The role of the CEO: managing yourself](https://growth.eladgil.com/book/the-role-of-the-ceo/role-of-the-ceo-managing-yourself/) | 书的正文，官方免费版 | 页面上找到了，2026-12-02 |
+| 交出去之前先定边界 | [Shape Up](../books/38-shape-up.zh-CN.md)：[第 3 章 Set Boundaries](https://basecamp.com/shapeup/1.2-chapter-03) | 书的正文，官方免费版 | 页面上找到了，2026-12-02 |
+| 权力更多落在结构里 | [The Power Broker](../books/40-the-power-broker.zh-CN.md)：书页上的笔记 | 书页上没有逐条写出处 | 这一轮没核对 |
+
+“可以怎么做”和模板里的内容，是本仓库把这些来源用到 agent 上的做法，不是原作者的说法，也没有做过对照测试。
 
 ## 怎么知道有没有变好
 

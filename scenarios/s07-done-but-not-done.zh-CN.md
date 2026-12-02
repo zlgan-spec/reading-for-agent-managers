@@ -1,8 +1,18 @@
+---
+id: S07
+kind: scenario
+title: "说做完了，但不达标"
+playbook: P03
+books: [B29, B34, B01, B04]
+status: untested
+lang: zh-CN
+---
+
 # 说做完了，但不达标
 
 [English](s07-done-but-not-done.md) · **中文**
 
-[问题列表](INDEX.zh-CN.md)
+[问题列表](INDEX.zh-CN.md) · 配套工具：[验收清单 Acceptance Checklist](../playbooks/p03-acceptance-checklist.zh-CN.md)
 
 你同时开着几个 agent，它们各自都说做完了。一验收，差不多一半不符合要求。一天的时间花在检查和返工上，比自己做还累。
 
@@ -54,12 +64,19 @@ The Goal 讲的是约束理论：一个系统的产出取决于最慢的那一�
 
 High Output Management 说，管理者的产出是团队的产出。你一天审了多少份不算数，算数的是最后有多少能用的东西。
 
-## 出自哪些书
+## 出处和核对状态
 
-- [The Goal](../books/29-the-goal.zh-CN.md)：找到约束，围绕约束安排其他环节。
-- [How to Measure Anything](../books/34-how-to-measure-anything.zh-CN.md)：先说清要量什么；小样本就能减少很多不确定；最容易量的往往最不重要。
-- [High Output Management](../books/01-high-output-management.zh-CN.md)：看产出，把精力放在杠杆高的事上。
-- [Working Backwards](../books/04-working-backwards.zh-CN.md)：盯住你能控制、又会带来好结果的那几项。
+| 这一页用到的说法 | 出处 | 来源类型 | 有没有对照出处核对 |
+|---|---|---|---|
+| 最慢的一步决定速度；去处理约束 | [The Goal](../books/29-the-goal.zh-CN.md)：[维基百科 Theory of constraints 条目](https://en.wikipedia.org/wiki/Theory_of_constraints) | 维基百科，二手来源 | 页面上找到了，2026-12-02 |
+| AI 写的代码暴露出新的瓶颈 | [The Goal](../books/29-the-goal.zh-CN.md)：[Mike Krieger 在 Lenny's Podcast，00:13:54](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/mike-krieger/transcript.md) | 嘉宾对这本书的转述，逐字稿 | 页面上找到了，2026-12-02 |
+| 先说清量的是什么 | [How to Measure Anything](../books/34-how-to-measure-anything.zh-CN.md)：[Wiley 的第 1 章节选](https://catalogimages.wiley.com/images/db/pdf/9781118539279.excerpt.pdf) | 书的正文，官方样章 | 页面上找到了，2026-12-02 |
+| 最好数的往往最不重要 | [How to Measure Anything](../books/34-how-to-measure-anything.zh-CN.md)：[作者网站上的 measurement inversion](https://hubbardresearch.com/) | 作者网站 | 页面上找到了，2026-12-02 |
+| 随机抽几份就能知道不少 | [How to Measure Anything](../books/34-how-to-measure-anything.zh-CN.md)：书页上 Rule of Five 那条笔记 | 书页上没有逐条写出处 | 打开过的来源里都没找到 |
+| 管理者的产出是团队的产出 | [High Output Management](../books/01-high-output-management.zh-CN.md)：引言，2015 年 Vintage 版 | 书的正文，引言 | 这一轮没核对 |
+| 盯住你管得了的投入 | [Working Backwards](../books/04-working-backwards.zh-CN.md)：[Concepts 页，input metrics](https://workingbackwards.com/concepts/) | 作者网站 | 页面上找到了，2026-12-02 |
+
+“可以怎么做”和模板里的内容，是本仓库把这些来源用到 agent 上的做法，不是原作者的说法，也没有做过对照测试。
 
 ## 怎么知道有没有变好
 

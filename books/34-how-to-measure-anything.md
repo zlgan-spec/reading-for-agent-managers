@@ -97,3 +97,4 @@ Related: [It says done, but it is not](../scenarios/s07-done-but-not-done.md)
 3. English edition record: [Open Library](https://openlibrary.org/books/OL24521394M): contents in 5. Not compared with print.
 4. [Wiley book page, 3rd edition](https://www.wiley.com/en-us/How+to+Measure+Anything%3A+Finding+the+Value+of+Intangibles+in+Business%2C+3rd+Edition-p-9781118539279): author background in 4. First edition year: [Wikipedia](https://en.wikipedia.org/wiki/Douglas_W._Hubbard).
 5. Chinese edition: [Douban](https://book.douban.com/subject/36077485/).
+6. Notes in 6: "anything can be measured" is in the [Wiley chapter 1 excerpt](https://catalogimages.wiley.com/images/db/pdf/9781118539279.excerpt.pdf), and measurement inversion appears on [the author's site](https://hubbardresearch.com/). The clarification chain, the definition of measurement, the value of information and the Rule of Five were not found in any source opened for this page and are unverified.

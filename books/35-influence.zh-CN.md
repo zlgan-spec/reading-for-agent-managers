@@ -9,7 +9,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 35-influence.md
-source_sha256: f8aa1e31cbb177e5b1216ba5937ad4d8c0dc18a574e77788a190e1ee8ed80710
+source_sha256: da937475c0289195077b7a3bf142fe4ede973b0220374853ee214c53cd53edb1
 ---
 
 # Influence
@@ -102,3 +102,4 @@ Social Proof：拿不准的时候，人会看别人怎么做。三个模型给�
 3. 英文版记录：[Open Library](https://openlibrary.org/books/OL3179378M)：第 5 节的目录。未与纸质书核对。
 4. [维基百科](https://en.wikipedia.org/wiki/Influence:_Science_and_Practice)：第 1、2、4 节的背景。
 5. 中文版：[豆瓣](https://book.douban.com/subject/35637771/)。
+6. [Cialdini 自己对这些原则的概述](https://www.influenceatwork.com/7-principles-of-persuasion/)：第 6 节的笔记，包括餐厅薄荷糖和酒店毛巾的研究。

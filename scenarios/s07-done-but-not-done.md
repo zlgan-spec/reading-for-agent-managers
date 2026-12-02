@@ -1,8 +1,17 @@
+---
+id: S07
+kind: scenario
+title: "It says done, but it is not"
+playbook: P03
+books: [B29, B34, B01, B04]
+status: untested
+---
+
 # It says done, but it is not
 
 **English** · [中文](s07-done-but-not-done.zh-CN.md)
 
-[All problems](INDEX.md)
+[All problems](INDEX.md) · Tool for this problem: [Acceptance Checklist](../playbooks/p03-acceptance-checklist.md)
 
 You have several agents running, and each says it is done. On checking, about half do not meet the requirements. Your day goes into checking and rework, and it is more tiring than doing it yourself.
 
@@ -54,12 +63,19 @@ Ways to work on the bottleneck:
 
 High Output Management says a manager's output is the team's output. How many pieces you reviewed in a day does not count. What counts is how much usable work came out at the end.
 
-## Where this comes from
+## Sources and status
 
-- [The Goal](../books/29-the-goal.md): find the constraint and arrange everything else around it.
-- [How to Measure Anything](../books/34-how-to-measure-anything.md): say what you are measuring first. A small sample removes a lot of uncertainty. What is easiest to measure often matters least.
-- [High Output Management](../books/01-high-output-management.md): look at output, and spend your effort where leverage is high.
-- [Working Backwards](../books/04-working-backwards.md): watch the few things you control that lead to a good result.
+| What this page uses | Source | Kind of source | Checked against the source |
+|---|---|---|---|
+| The slowest step sets the pace; work on the constraint | [The Goal](../books/29-the-goal.md): [Wikipedia, Theory of constraints](https://en.wikipedia.org/wiki/Theory_of_constraints) | Wikipedia, secondary | Found on the page, 2026-12-02 |
+| AI-written code exposes new bottlenecks | [The Goal](../books/29-the-goal.md): [Mike Krieger on Lenny's Podcast, 00:13:54](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/mike-krieger/transcript.md) | Guest's account of the book, transcript | Found on the page, 2026-12-02 |
+| Say what you are measuring first | [How to Measure Anything](../books/34-how-to-measure-anything.md): [chapter 1 excerpt from Wiley](https://catalogimages.wiley.com/images/db/pdf/9781118539279.excerpt.pdf) | Book text, official sample | Found on the page, 2026-12-02 |
+| What is easiest to count often matters least | [How to Measure Anything](../books/34-how-to-measure-anything.md): [measurement inversion, on the author's site](https://hubbardresearch.com/) | Author's site | Found on the page, 2026-12-02 |
+| A small random sample already tells you a lot | [How to Measure Anything](../books/34-how-to-measure-anything.md): the Rule of Five note on the book page | Not itemized on the book page | Not found in any source opened |
+| A manager's output is the team's output | [High Output Management](../books/01-high-output-management.md): introduction, 2015 Vintage edition | Book text, introduction | Not checked this round |
+| Watch the inputs you control | [Working Backwards](../books/04-working-backwards.md): [Concepts page, input metrics](https://workingbackwards.com/concepts/) | Author's site | Found on the page, 2026-12-02 |
+
+What is under "What you can do", and the templates, are this repository's application of these sources to agents. They are not the authors' claims and have not been tested in controlled runs.
 
 ## How to tell if it is better
 
