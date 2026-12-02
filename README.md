@@ -1,183 +1,142 @@
-# Agent 管理者的阅读书架
+<div align="center">
 
-**中文** · [English](README.en.md)
+# Reading for Agent Managers
 
-**42 本书，写给带 agent 干活的人。**
+**42 books on leading, building and deciding, organized for people who work with AI agents.**
 
-AI agent 越来越能干，人的工作就越来越像带团队：把事情交代清楚，判断交回来的结果，决定下一步怎么走。带一个 agent 还是带一群，练的都是领导力。关于怎么带人、怎么做事，人类已经写了很多年的书。
+<sub>Read it yourself, or hand it to Claude, ChatGPT, Codex or any agent that can read a repository.</sub>
 
-这个仓库整理了 [Lenny Rachitsky 列出的 42 本书](https://x.com/lennysan/status/2127506882172731486)，都是 Lenny's Podcast 的嘉宾在节目里提到过的。你可以自己读，也可以把仓库交给你的 AI，让它带着你的问题来查。
+![42 books](https://img.shields.io/badge/books-42-2f6feb?style=flat-square)
+![7 problem pages](https://img.shields.io/badge/problem_pages-7-e36209?style=flat-square)
+![English and Chinese](https://img.shields.io/badge/languages-English_·_中文-2da44e?style=flat-square)
+![MIT License](https://img.shields.io/badge/license-MIT-8b949e?style=flat-square)
 
-![仓库导览：三个入口是按主题挑书、从问题页进、把仓库交给你的 AI；仓库里有 42 本书和 7 个问题页；你带走读哪本、一个可以试的做法、每句话的出处。](assets/overview.svg)
+**English** · [中文](README.zh-CN.md)
 
-## 从哪里开始
+[Try it in 30 seconds](#-try-it-in-30-seconds) · [Find a book](#-find-a-book-by-theme) · [Fix a problem](#-fix-a-problem-with-your-agents) · [Use it with your AI](#-use-it-with-your-ai)
 
-| 你的情况 | 从这里进 |
-|---|---|
-| 想挑几本书读 | [按主题找书](#按主题找书)：42 本分成 7 组 |
-| 带 agent 时遇到了具体的麻烦 | [7 个问题页](#带-agent-时遇到具体问题)：找最像你处境的那一个 |
-| 想让自己的 AI 带着问题来查 | [让你的 AI 用上这个仓库](#让你的-ai-用上这个仓库)：一句话就能用 |
+</div>
 
-## 仓库里有什么
+![Repository map. Three ways in: pick books by theme, start from a problem page, or hand the repository to your AI. Inside: 42 books and 7 problem pages. You leave with what to read, something to try, and a source for every claim.](assets/overview.en.svg)
 
-| 内容 | 有多少 | 在哪 |
+As AI agents get more capable, your job looks more and more like leading a team: explain the task clearly, judge what comes back, decide what happens next. Whether you work with one agent or many, the skill you are building is leadership. People have been writing books about that for a long time.
+
+This repository organizes [the 42 books Lenny Rachitsky listed](https://x.com/lennysan/status/2127506882172731486) from his podcast guests' recommendations. For each book you get who recommended it and in what words, the contents, key notes, and what carries over from leading people to working with agents.
+
+## ⚡ Try it in 30 seconds
+
+Send this repository's link to your AI and add one line:
+
+```text
+Read AGENTS.md in this repository, then help me with this problem: [your problem]
+```
+
+For example: *"My agents keep saying a task is done when it is not, and I spend my day checking their work."*
+
+## 📦 What is inside
+
+| | What | Where |
 |---|---|---|
-| 书页 | 42 本，每本中文、英文各一页 | [`books/`](books/INDEX.md) |
-| 问题页 | 7 个带 agent 时常见的问题 | [`scenarios/`](scenarios/INDEX.md) |
-| 给 AI 的读法 | 1 份 | [`AGENTS.md`](AGENTS.md) |
-| 来源、版权、怎么贡献 | 各 1 份 | [`SOURCE.md`](SOURCE.md)、[`RIGHTS.md`](RIGHTS.md)、[`CONTRIBUTING.md`](CONTRIBUTING.md) |
+| 📚 | **42 book pages**, each in English and Chinese, all with the same eight sections | [`books/`](books/INDEX.md) |
+| 🧭 | **7 problem pages** for common trouble when working with agents (in Chinese) | [`scenarios/`](scenarios/INDEX.md) |
+| 🤖 | **A reading guide for your AI**, so it finds the right page and cites it | [`AGENTS.md`](AGENTS.md) |
 
-每本书页都是同样的八节：
+## 👀 A taste
 
-| 想知道 | 看哪一节 |
+From the [Radical Candor](books/03-radical-candor.md) page:
+
+> **Who recommends it.** Claire Butler gives it to new managers: *"the first two I start with, because they're so good."* (Lenny's Podcast, 2023-09-07, 01:25:44)
+>
+> **For agent managers.** Models lean toward agreeing with the person in front of them. Your plan is good, your draft is great, and when you are wrong the agent follows you there. On Scott's two-by-two that is care without challenge. So ask for the challenge yourself: what is the biggest problem with this plan?
+
+Every book page has the same eight sections:
+
+| # | Section | Answers |
+|---|---|---|
+| 1 | Overview | What it is about and who it is for |
+| 2 | Why read it | Why it is worth the time |
+| 3 | Who recommends it, and why | Guest, episode, timestamp, their words |
+| 4 | Author and context | Who wrote it |
+| 5 | Contents | How the book is organized |
+| 6 | Notes | Keywords and key points |
+| 7 | For agent managers | What carries over to working with agents |
+| 8 | Sources | Where to check, English and Chinese editions |
+
+## 📚 Find a book by theme
+
+You do not need to read all 42. Look at which kind of thing you are stuck on.
+
+| Theme | Helps you think through | Books |
+|---|---|---|
+| **Leading a team** | How to explain a task, give feedback, and how far to let go | [High Output Management](books/01-high-output-management.md) · [The Hard Thing About Hard Things](books/02-the-hard-thing-about-hard-things.md) · [Radical Candor](books/03-radical-candor.md) · [Scaling People](books/10-scaling-people.md) · [The 15 Commitments of Conscious Leadership](books/11-the-15-commitments-of-conscious-leadership.md) · [High Growth Handbook](books/23-high-growth-handbook.md) |
+| **Building products** | What to build, for whom, and where to stop | [Working Backwards](books/04-working-backwards.md) · [Crossing the Chasm](books/05-crossing-the-chasm.md) · [Inspired](books/06-inspired.md) · [The Design of Everyday Things](books/12-the-design-of-everyday-things.md) · [The Lean Startup](books/18-the-lean-startup.md) · [Hooked](books/24-hooked.md) · [Obviously Awesome](books/27-obviously-awesome.md) · [Competing Against Luck](books/33-competing-against-luck.md) · [Monetizing Innovation](books/37-monetizing-innovation.md) · [Shape Up](books/38-shape-up.md) · [Sprint](books/39-sprint.md) |
+| **Strategy** | Where to go and what to leave out | [Good Strategy Bad Strategy](books/07-good-strategy-bad-strategy.md) · [Playing to Win](books/08-playing-to-win.md) · [The Innovator's Dilemma](books/13-the-innovator-s-dilemma.md) · [7 Powers](books/14-7-powers.md) · [Good to Great](books/22-good-to-great.md) · [Zero to One](books/41-zero-to-one.md) |
+| **Judgment** | Whether a result is right, and how to decide | [Thinking, Fast and Slow](books/20-thinking-fast-and-slow.md) · [The Goal](books/29-the-goal.md) · [Thinking in Bets](books/30-thinking-in-bets.md) · [Thinking in Systems](books/31-thinking-in-systems.md) · [How to Measure Anything](books/34-how-to-measure-anything.md) |
+| **Communication** | Saying things clearly and getting others on board | [Never Split the Difference](books/16-never-split-the-difference.md) · [How to Win Friends and Influence People](books/25-how-to-win-friends-and-influence-people.md) · [Switch](books/28-switch.md) · [Influence](books/35-influence.md) |
+| **Personal growth** | How to grow and keep at it | [Range](books/09-range.md) · [Build](books/15-build.md) · [Shoe Dog](books/17-shoe-dog.md) · [Atomic Habits](books/32-atomic-habits.md) · [Mindset](books/36-mindset.md) |
+| **A change of pace** | Novels and biography, nothing to do with work | [The Three-Body Problem](books/19-the-three-body-problem.md) · [Anna Karenina](books/21-anna-karenina.md) · [Man's Search for Meaning](books/26-man-s-search-for-meaning.md) · [The Power Broker](books/40-the-power-broker.md) · [Pachinko](books/42-pachinko.md) |
+
+The [full list](books/INDEX.md) has guest mention counts, Chinese edition titles and keywords for every book.
+
+## 🧭 Fix a problem with your agents
+
+Came with a particular headache? Start from the row closest to yours. These pages are in Chinese; your AI can read them and answer in your language.
+
+| What is happening | Problem page |
 |---|---|
-| 讲什么、适合谁 | 1. 概览 |
-| 为什么值得花时间 | 2. 为什么读 |
-| 谁提过它，哪期节目，原话怎么说 | 3. 谁推荐，为什么 |
-| 作者是谁 | 4. 作者与背景 |
-| 全书结构，先读哪里 | 5. 目录 |
-| 关键词和要点 | 6. 笔记 |
-| 对带 agent 的人有什么用 | 7. 给管理 agent 的人 |
-| 出处，中英文版本 | 8. 来源 |
+| A task you handed off drifts, and you keep pulling it back | [The task I handed off went off course](scenarios/s01-delegation-drift.md) |
+| Round after round of review, and there is always one more comment | [Many rounds of revision and it still is not finished](scenarios/s02-review-loops.md) |
+| A new session or a new agent means repeating everything | [A new session means explaining everything again](scenarios/s03-handoffs-and-repeated-work.md) |
+| The result looks good and several models agree, and you are still unsure | [Several models agree, and I still cannot tell if it is right](scenarios/s04-decisions-and-evaluation.md) |
+| The agent either asks about everything or decides things it should not | [Should the agent decide, or ask me first](scenarios/s05-permissions-and-escalation.md) |
+| A mistake you pointed out comes back next time | [The same mistake keeps coming back](scenarios/s06-repeated-mistakes.md) |
+| It says done, it fails your check, and your time goes into rework | [It says done, but it is not](scenarios/s07-done-but-not-done.md) |
 
-可以先看一页找找感觉：[Radical Candor《绝对坦率》](books/03-radical-candor.zh-CN.md)。
+Each page covers how to tell the causes apart, what you can try, and which part of which book it comes from.
 
-## 按主题找书
+## 🤖 Use it with your AI
 
-42 本不用从头读。先看你现在卡在哪一类事上。
+Three ways, from light to heavy.
 
-| 主题 | 帮你想清楚什么 | 本数 |
-|---|---|---:|
-| [带团队](#带团队怎么交代事情带好一个团队) | 怎么交代事情、给反馈、放手到什么程度 | 6 |
-| [做产品](#做产品想清楚到底要做什么做到哪里停) | 到底要做什么、给谁做、做到哪里停 | 11 |
-| [定战略](#定战略定方向做取舍) | 往哪走、不做什么 | 6 |
-| [做判断](#做判断结果对不对怎么做决定) | 结果对不对、怎么做决定 | 5 |
-| [沟通](#沟通把话说清楚让别人愿意配合) | 把话说清楚、让别人愿意配合 | 4 |
-| [个人成长](#个人成长自己怎么成长怎么坚持) | 自己怎么成长、怎么坚持 | 5 |
-| [换个脑子](#换个脑子小说和传记) | 小说和传记，和工作无关 | 5 |
+**1. Ask once.** The one-liner at the top of this page.
 
-### 带团队：怎么交代事情、带好一个团队
-
-- [High Output Management](books/01-high-output-management.zh-CN.md)《格鲁夫给经理人的第一课》
-- [The Hard Thing About Hard Things](books/02-the-hard-thing-about-hard-things.zh-CN.md)《创业维艰》
-- [Radical Candor](books/03-radical-candor.zh-CN.md)《绝对坦率》
-- [Scaling People](books/10-scaling-people.zh-CN.md)
-- [The 15 Commitments of Conscious Leadership](books/11-the-15-commitments-of-conscious-leadership.zh-CN.md)《正念领导力》
-- [High Growth Handbook](books/23-high-growth-handbook.zh-CN.md)《高增长手册》
-
-### 做产品：想清楚到底要做什么、做到哪里停
-
-- [Working Backwards](books/04-working-backwards.zh-CN.md)《亚马逊逆向工作法》
-- [Crossing the Chasm](books/05-crossing-the-chasm.zh-CN.md)《跨越鸿沟》
-- [Inspired](books/06-inspired.zh-CN.md)《启示录》
-- [The Design of Everyday Things](books/12-the-design-of-everyday-things.zh-CN.md)《设计心理学 1》
-- [The Lean Startup](books/18-the-lean-startup.zh-CN.md)《精益创业》
-- [Hooked](books/24-hooked.zh-CN.md)《上瘾》
-- [Obviously Awesome](books/27-obviously-awesome.zh-CN.md)《定位十步法》
-- [Competing Against Luck](books/33-competing-against-luck.zh-CN.md)《与运气竞争》
-- [Monetizing Innovation](books/37-monetizing-innovation.zh-CN.md)
-- [Shape Up](books/38-shape-up.zh-CN.md)
-- [Sprint](books/39-sprint.zh-CN.md)《设计冲刺》
-
-### 定战略：定方向、做取舍
-
-- [Good Strategy Bad Strategy](books/07-good-strategy-bad-strategy.zh-CN.md)《好战略，坏战略》
-- [Playing to Win](books/08-playing-to-win.zh-CN.md)《宝洁制胜战略》
-- [The Innovator's Dilemma](books/13-the-innovator-s-dilemma.zh-CN.md)《创新者的窘境》
-- [7 Powers](books/14-7-powers.zh-CN.md)《战略 7 力》
-- [Good to Great](books/22-good-to-great.zh-CN.md)《从优秀到卓越》
-- [Zero to One](books/41-zero-to-one.zh-CN.md)《从 0 到 1》
-
-### 做判断：结果对不对、怎么做决定
-
-- [Thinking, Fast and Slow](books/20-thinking-fast-and-slow.zh-CN.md)《思考，快与慢》
-- [The Goal](books/29-the-goal.zh-CN.md)《目标》
-- [Thinking in Bets](books/30-thinking-in-bets.zh-CN.md)《对赌》
-- [Thinking in Systems](books/31-thinking-in-systems.zh-CN.md)《系统之美》
-- [How to Measure Anything](books/34-how-to-measure-anything.zh-CN.md)《数据化决策》
-
-### 沟通：把话说清楚、让别人愿意配合
-
-- [Never Split the Difference](books/16-never-split-the-difference.zh-CN.md)《掌控谈话》
-- [How to Win Friends and Influence People](books/25-how-to-win-friends-and-influence-people.zh-CN.md)《人性的弱点》
-- [Switch](books/28-switch.zh-CN.md)《瞬变》
-- [Influence](books/35-influence.zh-CN.md)《影响力》
-
-### 个人成长：自己怎么成长、怎么坚持
-
-- [Range](books/09-range.zh-CN.md)《成长的边界》
-- [Build](books/15-build.zh-CN.md)《创造》
-- [Shoe Dog](books/17-shoe-dog.zh-CN.md)《鞋狗》
-- [Atomic Habits](books/32-atomic-habits.zh-CN.md)《掌控习惯》
-- [Mindset](books/36-mindset.zh-CN.md)《终身成长》
-
-### 换个脑子：小说和传记
-
-- [The Three-Body Problem](books/19-the-three-body-problem.zh-CN.md)《三体》
-- [Anna Karenina](books/21-anna-karenina.zh-CN.md)《安娜·卡列尼娜》
-- [Man's Search for Meaning](books/26-man-s-search-for-meaning.zh-CN.md)《活出生命的意义》
-- [The Power Broker](books/40-the-power-broker.zh-CN.md)
-- [Pachinko](books/42-pachinko.zh-CN.md)《柏青哥》
-
-想按概念找（反馈、授权、瓶颈、测量），看[完整书单](books/INDEX.md)里每本书的关键词。
-
-## 带 agent 时遇到具体问题
-
-带着一个具体的麻烦来的，从这里进：
-
-| 你遇到的情况 | 问题页 |
-|---|---|
-| 任务交出去以后跑偏，要不断把它拉回来 | [交出去的任务跑偏了](scenarios/s01-delegation-drift.md) |
-| 审了一轮又一轮，总有新意见 | [改了很多轮还收不了尾](scenarios/s02-review-loops.md) |
-| 换一个会话或换一个 agent，之前的事要重讲 | [换个会话就要从头讲一遍](scenarios/s03-handoffs-and-repeated-work.md) |
-| 结果看着不错，几个模型也同意，但心里没底 | [几个模型都说对，但不知道到底对不对](scenarios/s04-decisions-and-evaluation.md) |
-| agent 要么事事来问，要么自己把不该定的事定了 | [该让 agent 自己定，还是先来问我](scenarios/s05-permissions-and-escalation.md) |
-| 指出过的错，下次又出现 | [同样的错误反复出现](scenarios/s06-repeated-mistakes.md) |
-| 说做完了，一验收不达标，时间都花在返工上 | [说做完了，但不达标](scenarios/s07-done-but-not-done.md) |
-
-每个问题页写了先怎么分辨原因、可以怎么做、出自哪本书的哪一部分。
-
-## 让你的 AI 用上这个仓库
-
-三种用法，从轻到重。
-
-**问一次。** 把仓库链接发给你的 AI，加一句：
+**2. Have it remember to check.** Add this block to the `CLAUDE.md` or `AGENTS.md` of your own project. After that, your AI looks here when these situations come up:
 
 ```text
-读这个仓库的 AGENTS.md，然后帮我看这个问题：[你的问题]
+In the situations below, check scenarios/INDEX.md in reading-for-agent-managers before answering:
+- A handed-off task went off course, or was reported done but is not up to standard
+- Many rounds of revision and it still is not finished
+- A new session means explaining everything again
+- The same mistake keeps coming back
+- Unsure whether the agent should decide or ask me first
+- Several models agree, and I still cannot tell if it is right
 ```
 
-**让它自己想起来查。** 在你自己项目的 CLAUDE.md 或 AGENTS.md 里加一段，之后遇到这类情况，AI 会自己来查：
+**3. Browse it yourself.** Start from the themes or the problem list above.
 
-```text
-遇到下面这些情况，先查 reading-for-agent-managers 的 scenarios/INDEX.md，再回答：
-- 任务交出去后跑偏，或者说做完了但不达标
-- 改了很多轮还收不了尾
-- 换个会话就要从头讲一遍
-- 同样的错误反复出现
-- 拿不准该让 agent 自己定，还是先来问我
-- 几个模型都说对，但不知道到底对不对
-```
+[AGENTS.md](AGENTS.md) tells an AI how to read the repository: find the matching problem page, go to the notes and section 7 of the specific book, and answer with sources. There is nothing to install.
 
-**自己翻。** 从上面的主题分组或问题列表进去读。
+## 💡 One thing to know before you read
 
-AI 进了仓库之后的读法写在 [AGENTS.md](AGENTS.md) 里：先找到对应的问题页，再到具体那本书的笔记和第 7 节，最后带着出处回答你。不用装任何东西。
+These books are about leading people. A good share of each one deals with human nature: people get tired, get scared, drift, and each has their own mind. Agents are much simpler in this respect. It is easier to get them to work the way you want through division of work, process and structure.
 
-## 读之前要知道的一点
+So you can sort what you read. The parts about setting goals, dividing work, checking results and making trade-offs mostly carry over as they are. The parts about motivation, emotion and trust lose something when moved to agents, and still apply to you and the people around you. Section 7 of each book page says which is which.
 
-这些书讲的都是带人。其中不少篇幅在对付人性：人会累、会怕、有惰性，各有各的心思。agent 在这方面简单得多，更容易靠分工、流程和结构的设计，让它按你要的方式干活。
+## 🔍 How reliable this is
 
-所以读的时候可以这样分。讲怎么定目标、怎么分工、怎么检查结果、怎么做取舍的部分，大多能直接搬过来。讲激励、情绪、信任的部分，搬到 agent 上要打折，但对你自己和你身边的人照样有用。每本书页的第 7 节会具体说哪些能搬、哪些不能。
+- **Who recommended a book and what they said**: checked line by line against the public [episode transcripts](https://github.com/ChatPRD/lennys-podcast-transcripts), with episode and timestamp. The archive runs through 2026-01-11. Quotes were not checked against audio.
+- **Notes**: drawn from public material such as author interviews, publisher samples and official free chapters. Section 1 of each page says what was used. Most books were not read in full, and the notes are no substitute for the book.
+- **Section 7 and the problem pages**: this repository's own view of what happens when methods for leading people are moved to agents. No controlled experiments were run. Treat them as things to try.
+- **Mention counts**: taken from Lenny's chart. They show where the list comes from. They are not a ranking.
 
-## 这些内容有多可靠
+## 🤝 Contributing and rights
 
-- **谁推荐、原话是什么**：对照公开的[节目逐字稿](https://github.com/ChatPRD/lennys-podcast-transcripts)逐条查过，标了节目和时间点。逐字稿截至 2026-01-11，没有对照音频。
-- **笔记**：来自作者访谈、出版社样章、官方免费章节等公开材料，每页第 1 节写了用到哪些。大多数书没有通读全书，笔记不能代替读原书。
-- **第 7 节和问题页**：是这个仓库自己的看法，把书里讲人的方法搬到 agent 上会怎样。没有做过模型对照实验，请当作可以试的做法，不当作结论。
-- **提及次数**：来自 Lenny 的配图，只说明书单从哪来，不是排名。
+Corrections, sources and counterexamples are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). How things were checked is in [SOURCE.md](SOURCE.md).
 
-## 版权和贡献
+No book's full text is here. Officially free editions are linked directly, and everything else links to legitimate sources. Rights in the books, translations and guest quotations belong to their owners; see [RIGHTS.md](RIGHTS.md). The repository's own writing is under the [MIT License](LICENSE). The map is editable in Excalidraw: [assets/overview.en.excalidraw](assets/overview.en.excalidraw).
 
-这里不放任何书的全文。官方免费公开的版本直接给链接，其余给正版入口。书、译本和嘉宾原话的权利归各自的权利人，见 [RIGHTS.md](RIGHTS.md)。仓库自己写的内容按 [MIT 许可](LICENSE)使用。
+<div align="center">
 
-发现错误、想补充来源或反例，看 [CONTRIBUTING.md](CONTRIBUTING.md)。核对方法见 [SOURCE.md](SOURCE.md)。导览图的可编辑源文件是 [assets/overview.excalidraw](assets/overview.excalidraw)。
+If this saved you some reading, a ⭐ helps other people find it.
+
+</div>

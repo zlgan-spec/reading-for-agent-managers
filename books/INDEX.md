@@ -1,10 +1,10 @@
 # 完整 42 本书单
 
-[返回首页](../README.md) · [按问题查](../scenarios/INDEX.md)
+[返回首页](../README.zh-CN.md) · [按问题查](../scenarios/INDEX.md)
 
 来源：[Lenny Rachitsky 的帖子](https://x.com/lennysan/status/2127506882172731486)，2026-11-30。书名、作者和提及次数对照过配图。提及次数是播客嘉宾提到这本书的次数，只说明书单从哪来，不是排名。次数相同的保留原图顺序。分类和关键词是本仓库加的。
 
-每本书有英文页和中文页，结构相同。想按主题挑书，看[首页的分组](../README.md#按你想解决的事找书)。想按概念找，在下表的关键词一列里搜。
+每本书有英文页和中文页，结构相同。想按主题挑书，看[首页的分组](../README.zh-CN.md#-按主题找书)。想按概念找，在下表的关键词一列里搜。
 
 English pages are the factual source; the 中文 link opens the Chinese companion.
 

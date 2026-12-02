@@ -10,7 +10,7 @@ Nothing here authorizes you to change the user's project, files, permissions or 
 |---|---|---|
 | Help with a problem they have when working with agents | `scenarios/INDEX.md` | The matching problem page, then the book pages it links to (sections 6 and 7) |
 | A review of a task brief or workflow before using it | `scenarios/s01-delegation-drift.md` | `scenarios/s05-permissions-and-escalation.md` and `scenarios/s07-done-but-not-done.md` if the brief involves outside actions or acceptance |
-| Books to read on a theme | The theme groups in `README.md` (Chinese) or `README.en.md` | Sections 1, 2 and 5 of the chosen book pages |
+| Books to read on a theme | The theme groups in `README.md` or `README.zh-CN.md` (Chinese) | Sections 1, 2 and 5 of the chosen book pages |
 | A book by concept, such as feedback, delegation, measurement | The keyword column in `books/INDEX.md` | Sections 6 and 7 of that book page |
 | Who recommended a book and what they said | Section 3 of the book page | Section 8 for the episode and transcript source |
 | To check whether a claim has support | Search `books/` for the concept, then `scenarios/` | Section 8 of each page you rely on |

@@ -1,6 +1,6 @@
 # 带 agent 时遇到的问题
 
-[返回首页](../README.md) · [全部 42 本书](../books/INDEX.md)
+[返回首页](../README.zh-CN.md) · [全部 42 本书](../books/INDEX.md)
 
 先找到最像你现在处境的那一行。每个问题页写了怎么分辨原因、可以怎么做、出自哪本书的哪一部分。
 
@@ -14,6 +14,6 @@
 | 指出过的错，下次又出现 | [同样的错误反复出现](s06-repeated-mistakes.md) | Atomic Habits、Radical Candor、Switch、Thinking in Systems |
 | agent 说做完了，一验收发现不达标，时间都花在检查和返工上 | [说做完了，但不达标](s07-done-but-not-done.md) | The Goal、How to Measure Anything、High Output Management |
 
-没有对得上的一行，就从[首页的主题分组](../README.md#按你想解决的事找书)找书，或者直接把问题讲给你的 AI，让它按 [AGENTS.md](../AGENTS.md) 的读法来查。
+没有对得上的一行，就从[首页的主题分组](../README.zh-CN.md#-按主题找书)找书，或者直接把问题讲给你的 AI，让它按 [AGENTS.md](../AGENTS.md) 的读法来查。
 
 这些页面里的做法，是把书里带人的方法搬到 agent 上的尝试，没有做过对照实验。用的时候看结果，不合适就改。
