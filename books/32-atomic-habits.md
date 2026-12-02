@@ -1,0 +1,122 @@
+---
+id: B32
+kind: book
+title: "Atomic Habits"
+topics: ["habit"]
+guest_mentions: 4
+body_status: sections_read
+checked: 2026-12-02
+---
+
+# Atomic Habits
+
+James Clear · Habit · 4 guest mentions · Chinese edition: 《掌控习惯》
+
+## 1. Overview
+
+Clear argues that small habits compound: get 1% better each day. Every habit runs on cue, craving, response and reward, so the book gives four laws: make it obvious, attractive, easy and satisfying.
+
+For anyone trying to build a habit or break one.
+
+Based on: the table of contents, the author's chapter 3 excerpt, and guest transcripts.
+
+## 2. Why read it
+
+It answers how to change behavior without relying on willpower, by designing the environment and the system around a habit. Limits: a Guardian critic called it pseudoscientific.
+
+## 3. Who recommends it, and why
+
+4 guests mention it in transcripts: 2 in the lightning round, answering which books they recommend most; 2 mid-episode.
+
+| Guest | Episode, time | Context | Reason given |
+|---|---|---|---|
+| Uri Levine | A founder’s guide to crisis management, 2025-02-16, 01:15:58 | Lightning round, after a founder story | "Getting habits and improving them, measuring and improving, is really, really important." |
+| Laura Schaffer | Career frameworks, A/B testing…, 2023-03-09, 01:12:18 | Lightning round, added after her list | "this guy will give you a framework to change it. Guaranteed." |
+| Claire Butler | An inside look at Figma’s unique GTM…, 2023-09-07, 01:27:53 | Mid-episode, asked for a personal motto | Ties it to her motto, "consistent pressure over time" |
+| Molly Graham | “I like being scared”: Molly Graham’s…, 2026-01-04, 00:53:10 | Mid-episode, on goal setting | Quotes Clear: "winners and losers have the same goal"; no recommendation |
+
+Quotes checked against transcripts, not audio.
+
+## 4. Author and context
+
+Clear is a writer on habits. The book (2018) had sold nearly 20 million copies by February 2024.
+
+## 5. Contents
+
+English edition (Random House Business, 2018), from the Open Library record.
+
+- Introduction: My Story
+- The Fundamentals: Why Tiny Changes Make a Big Difference
+    - 1 The Surprising Power of Atomic Habits
+    - 2 How Your Habits Shape Your Identity (and Vice Versa)
+    - 3 How to Build Better Habits in 4 Simple Steps
+- The 1st Law: Make It Obvious
+    - 4 The Man Who Didn't Look Right
+    - 5 The Best Way to Start a New Habit
+    - 6 Motivation Is Overrated; Environment Often Matters More
+    - 7 The Secret to Self-Control
+- The 2nd Law: Make It Attractive
+    - 8 How to Make a Habit Irresistible
+    - 9 The Role of Family and Friends in Shaping Your Habits
+    - 10 How to Find and Fix the Causes of Your Bad Habits
+- The 3rd Law: Make It Easy
+    - 11 Walk Slowly, but Never Backward
+    - 12 The Law of Least Effort
+    - 13 How to Stop Procrastinating by Using the Two-Minute Rule
+    - 14 How to Make Good Habits Inevitable and Bad Habits Impossible
+- The 4th Law: Make It Satisfying
+    - 15 The Cardinal Rule of Behavior Change
+    - 16 How to Stick with Good Habits Every Day
+    - 17 How an Accountability Partner Can Change Everything
+- Advanced Tactics: How to Go from Being Merely Good to Being Truly Great
+    - 18 The Truth About Talent (When Genes Matter and When They Don't)
+    - 19 The Goldilocks Rule: How to Stay Motivated in Life and Work
+    - 20 The Downside of Creating Good Habits
+- Conclusion: The Secret to Results That Last
+- Appendix
+    - What Should You Read Next?
+    - Little Lessons from the Four Laws
+    - How to Apply These Ideas to Business
+    - How to Apply These Ideas to Parenting
+
+Start with chapter 3 for the four laws.
+
+## 6. Notes
+
+Keywords: 1% better, systems over goals, identity-based habits, habit loop, Four Laws of Behavior Change
+
+- 1% better. It is easy to overestimate one defining moment and underestimate small daily improvements. Get 1 percent better each day for a year and you end up thirty-seven times better. Get 1 percent worse each day and you decline nearly to zero. A small win or setback accumulates into something much more. Where you are now matters less than whether your habits are putting you on the path toward success.
+
+- Systems over goals. Goals are the results you want. Systems are the processes that lead to them. If you struggle to change a habit, the problem is the system, not you: bad habits repeat because you have the wrong system for change. "You do not rise to the level of your goals. You fall to the level of your systems."
+
+- Identity-based habits. Your behavior reflects the type of person you believe you are, so lasting change starts with believing new things about yourself. Two steps: decide the type of person you want to be, then prove it to yourself with small wins. Every action is a vote for that identity.
+
+- Habit loop. Every habit runs through four steps in the same order: cue, craving, response, reward. The cue is a bit of information that predicts a reward, and it triggers a craving. What you crave is not the habit but the change in state it delivers: you do not crave a cigarette, you crave relief. The response is the habit itself, and it happens only if you are motivated enough, the friction is low enough, and you are able to do it. The reward satisfies the craving and teaches your brain which actions are worth remembering. Without the first three steps a behavior will not occur. Without all four it will not be repeated.
+
+- Four Laws of Behavior Change. Each step of the loop becomes a law for building a good habit: Make It Obvious (cue), Make It Attractive (craving), Make It Easy (response), Make It Satisfying (reward). Invert them to break a bad habit: make it invisible, unattractive, difficult, unsatisfying. When you want to change a behavior, ask how to make it obvious, attractive, easy and satisfying. Clear calls each law a lever, and says the four laws are not an exhaustive framework but he thinks they are close.
+
+## 7. For agent managers
+
+Clear's line is that you do not rise to the level of your goals, you fall to the level of your systems. If a habit will not change, look at the system around it.
+
+When an agent keeps making the same mistake, the usual response is a goal: "be more careful", "always check the dates". It agrees, and the mistake returns. The system version asks where the check lives. Three of his four laws describe it. Make it obvious: the rule sits in the file the agent reads at the start, where it cannot miss it. Make it easy: the check is one command. Make it satisfying has no equivalent, so swap it for making it required: the task cannot be handed back until the check has run.
+
+1% better each day works the same way. One correction written into the agent's instructions is small. A year of them is a different agent.
+
+The craving and reward steps of the habit loop, and identity-based habits, describe people. They are for your own habits, including the habit of reviewing before you accept. An agent has no cravings, and it does not form a habit from one good conversation.
+
+Related: [The same mistake keeps coming back](../scenarios/s06-repeated-mistakes.md)
+
+## 8. Sources
+
+1. [Lenny's 42-book post](https://x.com/lennysan/status/2127506882172731486): 4 guest mentions.
+2. [Transcript archive](https://github.com/ChatPRD/lennys-podcast-transcripts), through 2026-01-11: quotes and times in 3.
+3. English edition record: [Open Library](https://openlibrary.org/books/OL27918581M): contents in 5. Not compared with print.
+4. [Wikipedia](https://en.wikipedia.org/wiki/Atomic_Habits): background and criticism in 1, 2 and 4.
+5. Chinese edition: [Douban](https://book.douban.com/subject/36607425/).
+
+- [Author’s chapter 3 excerpt](https://jamesclear.com/three-steps-habit-change): basis for section 7.
+
+- [Author’s chapter 1 excerpt: goals and systems](https://jamesclear.com/goals-systems): basis for section 7.
+
+- [Author’s article on identity-based habits](https://jamesclear.com/identity-based-habits): basis for section 7.
