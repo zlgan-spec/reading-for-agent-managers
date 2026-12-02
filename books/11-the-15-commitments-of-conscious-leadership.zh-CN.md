@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 11-the-15-commitments-of-conscious-leadership.md
-source_sha256: 4b79b59cb438b3512ce7227cb43a4d979cf94222de0d733607967ed86e578569
+source_sha256: b42f01d01feecb4fc1acf18c892fa03114b1bb1c8066f174e6cfc8bcba6023bd
 ---
 
 # The 15 Commitments of Conscious Leadership
@@ -16,6 +16,8 @@ source_sha256: 4b79b59cb438b3512ce7227cb43a4d979cf94222de0d733607967ed86e578569
 [English](11-the-15-commitments-of-conscious-leadership.md) · **中文**
 
 Jim Dethmer, Diana Chapman & Kaley Warner Klemp · 管理 · 7 位嘉宾提及 · 中文版：《正念领导力》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/35493623/) · [英文版，Penguin UK](https://www.penguin.co.uk/books/476151/the-15-commitments-of-conscious-leadership-by-kemp-diana-chapman-jim-dethmer-and-kaley-warner/9781804963074)
 
 ## 1. 概览
 

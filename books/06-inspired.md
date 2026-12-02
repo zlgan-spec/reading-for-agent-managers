@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Marty Cagan · Product · 8 guest mentions · Chinese edition: 《启示录》
 
+Get the book: [English edition, Wiley](https://www.wiley.com/en-us/inspired-how-to-create-tech-products-customers-love-2nd-edition-p-9781119387503) · [Chinese edition, Douban](https://book.douban.com/subject/5914587/)
+
 ## 1. Overview
 
 Cagan's handbook on product discovery: find a product that is valuable, usable, feasible and viable before engineering builds it.

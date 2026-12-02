@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Ryan Singer · Product · 4 guest mentions
 
+Get the book: read free at the [official online edition](https://basecamp.com/shapeup)
+
 ## 1. Overview
 
 Basecamp's product method: shape the work before committing, bet on it for a fixed six-week cycle, and let a small team own the scope.

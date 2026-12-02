@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 14-7-powers.md
-source_sha256: ba3f0aad5ae1a79d4240e58ee92d664b94702a994678cbadd440923a3684bfd3
+source_sha256: 02adcb0ea4152ae396aac867bdf27b02ee137a792d21b0373114a6f9101de43e
 ---
 
 # 7 Powers
@@ -16,6 +16,8 @@ source_sha256: ba3f0aad5ae1a79d4240e58ee92d664b94702a994678cbadd440923a3684bfd3
 [English](14-7-powers.md) · **中文**
 
 Hamilton Helmer · 战略 · 6 位嘉宾提及 · 中文版：《战略7力》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/36341883/)
 
 ## 1. 概览
 

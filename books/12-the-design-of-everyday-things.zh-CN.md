@@ -8,7 +8,7 @@ body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 12-the-design-of-everyday-things.md
-source_sha256: 2ece92048922930b5e978a04af4d39d22cfdbcb1fc632339e6600b73825c16a6
+source_sha256: 381c2a2c52d5f95ec2bf530d2f27c13e23e686372bd85113086815a89c2f4d79
 ---
 
 # The Design of Everyday Things
@@ -16,6 +16,8 @@ source_sha256: 2ece92048922930b5e978a04af4d39d22cfdbcb1fc632339e6600b73825c16a6
 [English](12-the-design-of-everyday-things.md) · **中文**
 
 Don Norman · 设计 · 7 位嘉宾提及 · 中文版：《设计心理学1》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/26102860/)
 
 ## 1. 概览
 

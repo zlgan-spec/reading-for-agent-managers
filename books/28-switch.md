@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Chip Heath & Dan Heath · Management · 5 guest mentions · Chinese edition: 《瞬变》
 
+Get the book: [English edition, Open Library](https://openlibrary.org/books/OL24234233M) · [Chinese edition, Douban](https://book.douban.com/subject/25828158/)
+
 ## 1. Overview
 
 Why change is hard even when people agree with it, and how to make it happen. Guests describe its frame as a rider on an elephant on a path.

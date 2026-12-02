@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 25-how-to-win-friends-and-influence-people.md
-source_sha256: 7fffd30b4e743f4bd9db7e3f6d5153d27fde4a5f9a545f80c5489eca8b841a2c
+source_sha256: c09eb0c0371e2715a05e8c5f8443eef4a6416b0ea0b83d9c20a955dc1172d0cd
 ---
 
 # How to Win Friends and Influence People
@@ -16,6 +16,8 @@ source_sha256: 7fffd30b4e743f4bd9db7e3f6d5153d27fde4a5f9a545f80c5489eca8b841a2c
 [English](25-how-to-win-friends-and-influence-people.md) · **中文**
 
 Dale Carnegie · 沟通 · 5 位嘉宾提及 · 中文版：《人性的弱点》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/26954744/) · [英文版，Open Library](https://openlibrary.org/books/OL31981288M)
 
 ## 1. 概览
 

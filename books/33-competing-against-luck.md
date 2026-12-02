@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Clayton M. Christensen, Taddy Hall, Karen Dillon & David S. Duncan · Product · 4 guest mentions · Chinese edition: 《与运气竞争》
 
+Get the book: [English edition, Christensen Institute](https://www.christenseninstitute.org/books/competing-against-luck/) · [Chinese edition, Douban](https://book.douban.com/subject/30203403/)
+
 ## 1. Overview
 
 Christensen's Jobs to be Done theory: customers "hire" a product to do a job, so innovation should start from the job, not the customer's profile or the product's features.

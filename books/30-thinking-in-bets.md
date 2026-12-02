@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Annie Duke · Thinking · 5 guest mentions · Chinese edition: 《对赌》
 
+Get the book: [English edition, Penguin Random House](https://www.penguinrandomhouse.com/books/552885/thinking-in-bets-by-annie-duke/9780735216358/) · [Chinese edition, Douban](https://book.douban.com/subject/30347596/)
+
 ## 1. Overview
 
 Duke, a former poker champion, argues that decisions should be judged by the odds when they were made, not by how they turned out. Good decisions can lose; bad ones can win.

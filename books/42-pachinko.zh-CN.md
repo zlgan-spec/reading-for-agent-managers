@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 42-pachinko.md
-source_sha256: 1a5498c584a13bf8cd6ad82746210bd940a8b86f1302099c8005c3fb61bf653b
+source_sha256: 7362768acb5ba1a7546d8b83efc650da235ceb0014135c8b0904aa4daa3b109b
 ---
 
 # Pachinko
@@ -16,6 +16,8 @@ source_sha256: 1a5498c584a13bf8cd6ad82746210bd940a8b86f1302099c8005c3fb61bf653b
 [English](42-pachinko.md) · **中文**
 
 Min Jin Lee · 小说 · 4 位嘉宾提及 · 中文版：《柏青哥》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/30424101/)
 
 ## 1. 概览
 

@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Eric Ries · Startup · 6 guest mentions · Chinese edition: 《精益创业》
 
+Get the book: [English edition, Open Library](https://openlibrary.org/books/OL27876905M) · [Chinese edition, Douban](https://book.douban.com/subject/10945606/)
+
 ## 1. Overview
 
 Startups fail because they build something nobody wants. Ries's answer is build-measure-learn: ship a minimum viable product, measure, then pivot or persevere.

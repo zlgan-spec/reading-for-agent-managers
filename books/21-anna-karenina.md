@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Leo Tolstoy · Novel · 5 guest mentions · Chinese edition: 《安娜·卡列尼娜》
 
+Get the book: read free at the [Project Gutenberg](https://www.gutenberg.org/ebooks/1399) · [Chinese edition, Douban](https://book.douban.com/subject/2253380/)
+
 ## 1. Overview
 
 Tolstoy's novel follows Anna's affair and its cost, alongside Levin's search for meaning on his country estate.

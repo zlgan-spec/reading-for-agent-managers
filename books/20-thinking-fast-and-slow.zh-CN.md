@@ -8,7 +8,7 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 20-thinking-fast-and-slow.md
-source_sha256: 7a6a284ca83ca6f6be81d846d19c7d9335415fa31227cb602e7311b609b76b00
+source_sha256: 3f87eb017cdc898440813560f54bbd92948ab693597f5905d9056719911d2e15
 ---
 
 # Thinking, Fast and Slow
@@ -16,6 +16,8 @@ source_sha256: 7a6a284ca83ca6f6be81d846d19c7d9335415fa31227cb602e7311b609b76b00
 [English](20-thinking-fast-and-slow.md) · **中文**
 
 Daniel Kahneman · 思考 · 6 位嘉宾提及 · 中文版：《思考，快与慢》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/10785583/) · [英文版，Open Library](https://openlibrary.org/books/OL26208390M)
 
 ## 1. 概览
 

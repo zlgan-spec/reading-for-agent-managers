@@ -8,7 +8,7 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 32-atomic-habits.md
-source_sha256: b91eff5119423e366c04e3985331fbe8180f6597508ef1ae1642012848855f10
+source_sha256: a5d0da7dcf39f0fe9af35df60f5dfc3858e57aa149e4d4db0bff9d20a2ca9b3f
 ---
 
 # Atomic Habits
@@ -16,6 +16,8 @@ source_sha256: b91eff5119423e366c04e3985331fbe8180f6597508ef1ae1642012848855f10
 [English](32-atomic-habits.md) · **中文**
 
 James Clear · 习惯 · 4 位嘉宾提及 · 中文版：《掌控习惯》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/36607425/) · [英文版，Open Library](https://openlibrary.org/books/OL27918581M)
 
 ## 1. 概览
 

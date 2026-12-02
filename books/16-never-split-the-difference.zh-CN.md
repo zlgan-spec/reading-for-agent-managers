@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 16-never-split-the-difference.md
-source_sha256: 63ca3876bba4262adf0ee701e850086c29f7509523978adaa0e7549c2dc76b90
+source_sha256: 34e44afe2acea07b5204dcd0152f5465ce4d2c2f539a85c4ad5cf9b1fa294600
 ---
 
 # Never Split the Difference
@@ -16,6 +16,8 @@ source_sha256: 63ca3876bba4262adf0ee701e850086c29f7509523978adaa0e7549c2dc76b90
 [English](16-never-split-the-difference.md) · **中文**
 
 Chris Voss & Tahl Raz · 沟通 · 6 位嘉宾提及 · 中文版：《掌控谈话》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/30358753/) · [英文版，Open Library](https://openlibrary.org/books/OL26706016M)
 
 ## 1. 概览
 

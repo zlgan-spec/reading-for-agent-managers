@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Colin Bryar & Bill Carr · Startup · 9 guest mentions · Chinese edition: 《亚马逊逆向工作法》
 
+Get the book: [English edition, Macmillan](https://us.macmillan.com/books/9781250267603/workingbackwards/) · [Chinese edition, Douban](https://book.douban.com/subject/35771946/)
+
 ## 1. Overview
 
 Two long-time Amazon executives describe how Amazon works: written narratives instead of slides, PR/FAQs that start from the customer, input metrics, and single-threaded teams.

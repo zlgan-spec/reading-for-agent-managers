@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Chris Voss & Tahl Raz · Communication · 6 guest mentions · Chinese edition: 《掌控谈话》
 
+Get the book: [English edition, Open Library](https://openlibrary.org/books/OL26706016M) · [Chinese edition, Douban](https://book.douban.com/subject/30358753/)
+
 ## 1. Overview
 
 Negotiation techniques from hostage negotiation: mirroring, labelling emotions, calibrated questions and getting to "that's right".

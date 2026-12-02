@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 19-the-three-body-problem.md
-source_sha256: 2a58d2b88a753df7106217e3268aaf1d53e1543b99f84e0f8a048691bfc0dcd6
+source_sha256: ca460c74638f3b704694d7ffcc0eb68ef640b1844e8052b3dd4f544778e0c1e7
 ---
 
 # The Three-Body Problem
@@ -16,6 +16,8 @@ source_sha256: 2a58d2b88a753df7106217e3268aaf1d53e1543b99f84e0f8a048691bfc0dcd6
 [English](19-the-three-body-problem.md) · **中文**
 
 Liu Cixin · 小说 · 6 位嘉宾提及 · 中文版：《三体》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/2567698/)
 
 ## 1. 概览
 

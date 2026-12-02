@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 James Clear · Habit · 4 guest mentions · Chinese edition: 《掌控习惯》
 
+Get the book: [English edition, Open Library](https://openlibrary.org/books/OL27918581M) · [Chinese edition, Douban](https://book.douban.com/subject/36607425/)
+
 ## 1. Overview
 
 Clear argues that small habits compound: get 1% better each day. Every habit runs on cue, craving, response and reward, so the book gives four laws: make it obvious, attractive, easy and satisfying.

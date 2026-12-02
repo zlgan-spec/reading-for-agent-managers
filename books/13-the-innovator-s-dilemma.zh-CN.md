@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 13-the-innovator-s-dilemma.md
-source_sha256: fd513e47c0d5009041a943478c5baa65220aee3921cc02ebfd570820547f502c
+source_sha256: 1e4b00e8cd67a7425f907a7b491eab691ff379c4c1c5fcb6b65779770a5dd2a1
 ---
 
 # The Innovator’s Dilemma
@@ -16,6 +16,8 @@ source_sha256: fd513e47c0d5009041a943478c5baa65220aee3921cc02ebfd570820547f502c
 [English](13-the-innovator-s-dilemma.md) · **中文**
 
 Clayton M. Christensen · 战略 · 7 位嘉宾提及 · 中文版：《创新者的窘境》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/35148452/) · [英文版，Open Library](https://openlibrary.org/books/OL973965M)
 
 ## 1. 概览
 

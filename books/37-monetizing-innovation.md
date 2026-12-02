@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Madhavan Ramanujam & Georg Tacke · Product · 4 guest mentions
 
+Get the book: [English edition, Wiley](https://www.wiley.com/en-us/Monetizing+Innovation%3A+How+Smart+Companies+Design+the+Product+Around+the+Price-p-9781119240860)
+
 ## 1. Overview
 
 Two authors from the pricing consultancy Simon-Kucher argue that innovations fail to make money because pricing comes last. Their fix: design the product around the price.

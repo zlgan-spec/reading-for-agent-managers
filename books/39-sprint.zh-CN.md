@@ -8,7 +8,7 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 39-sprint.md
-source_sha256: 4224c1adf2003266066bde67224f56d2c7f67136f6748ba7a00e4dcf0b0552bd
+source_sha256: 6519e641bc1ab6bb1775492e2bca38696ad33b129b023021954074d6762cc323
 ---
 
 # Sprint
@@ -16,6 +16,8 @@ source_sha256: 4224c1adf2003266066bde67224f56d2c7f67136f6748ba7a00e4dcf0b0552bd
 [English](39-sprint.md) · **中文**
 
 Jake Knapp, John Zeratsky & Braden Kowitz · 产品 · 4 位嘉宾提及 · 中文版：《设计冲刺》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/26837959/) · [英文版，作者网站](https://www.character.vc/sprint)
 
 ## 1. 概览
 

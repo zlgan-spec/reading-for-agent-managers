@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Douglas W. Hubbard · Thinking · 4 guest mentions · Chinese edition: 《数据化决策》
 
+Get the book: [English edition, Wiley](https://www.wiley.com/en-us/How+to+Measure+Anything%3A+Finding+the+Value+of+Intangibles+in+Business%2C+3rd+Edition-p-9781118539279) · [Chinese edition, Douban](https://book.douban.com/subject/36077485/)
+
 ## 1. Overview
 
 Hubbard argues that anything a decision depends on can be measured, because measurement means reducing uncertainty, not reaching certainty.

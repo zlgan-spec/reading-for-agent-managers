@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 David Epstein · Thinking · 7 guest mentions · Chinese edition: 《成长的边界》
 
+Get the book: [English edition, author's site](https://davidepstein.com/range/) · [Chinese edition, Douban](https://book.douban.com/subject/35410754/)
+
 ## 1. Overview
 
 Epstein argues against early specialisation: in "wicked" fields where rules are unclear, people with broad experience often do better than specialists.

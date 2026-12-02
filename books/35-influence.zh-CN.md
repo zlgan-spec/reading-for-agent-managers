@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 35-influence.md
-source_sha256: ef004ba433c28d19925c40a7c209463ca4b0e0ce413a09c70151b5d3171b7854
+source_sha256: efc285cb17e820c72b44e0361862ca5439805c9698a0d1bc9f454fd42a378b28
 ---
 
 # Influence
@@ -16,6 +16,8 @@ source_sha256: ef004ba433c28d19925c40a7c209463ca4b0e0ce413a09c70151b5d3171b7854
 [English](35-influence.md) · **中文**
 
 Robert B. Cialdini · 沟通 · 4 位嘉宾提及 · 中文版：《影响力》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/35637771/) · [英文版，Open Library](https://openlibrary.org/books/OL3179378M)
 
 ## 1. 概览
 

@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Dale Carnegie · Communication · 5 guest mentions · Chinese edition: 《人性的弱点》
 
+Get the book: [English edition, Open Library](https://openlibrary.org/books/OL31981288M) · [Chinese edition, Douban](https://book.douban.com/subject/26954744/)
+
 ## 1. Overview
 
 Carnegie's rules for dealing with people: don't criticize, show real interest in others, let them feel important, and win agreement without arguing.

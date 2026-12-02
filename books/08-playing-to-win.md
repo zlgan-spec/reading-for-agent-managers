@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 A.G. Lafley & Roger L. Martin · Strategy · 7 guest mentions · Chinese edition: 《宝洁制胜战略》
 
+Get the book: [English edition, Open Library](https://openlibrary.org/books/OL27143899M) · [Chinese edition, Douban](https://book.douban.com/subject/26578034/)
+
 ## 1. Overview
 
 Strategy as five linked choices: a winning aspiration, where to play, how to win, the capabilities needed and the management systems that support them. Drawn from Procter & Gamble.

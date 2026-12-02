@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 05-crossing-the-chasm.md
-source_sha256: 9b7f834ac44d2dc4e4d040b34bab7bfe3de5e70613c6a32d3f343cc5e15b33c4
+source_sha256: bcd9951aef2da6f96cde63537e9d765896e906cbdfb7c022e668ef4e11acfd24
 ---
 
 # Crossing the Chasm
@@ -16,6 +16,8 @@ source_sha256: 9b7f834ac44d2dc4e4d040b34bab7bfe3de5e70613c6a32d3f343cc5e15b33c4
 [English](05-crossing-the-chasm.md) · **中文**
 
 Geoffrey A. Moore · 产品 · 8 位嘉宾提及 · 中文版：《跨越鸿沟》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/36206088/) · [英文版，Open Library](https://openlibrary.org/books/OL24938793M)
 
 ## 1. 概览
 

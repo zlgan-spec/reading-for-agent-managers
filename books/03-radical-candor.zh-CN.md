@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 03-radical-candor.md
-source_sha256: f3e1e35e6c175fed63222ad8dc4c84f07c958d3c335ba561e27ba286c8347eb8
+source_sha256: 92ac24083b758533d37a8dffe9d6df5ec2e0e7826a6e35e3ddde12cd98ddc487
 ---
 
 # Radical Candor
@@ -16,6 +16,8 @@ source_sha256: f3e1e35e6c175fed63222ad8dc4c84f07c958d3c335ba561e27ba286c8347eb8
 [English](03-radical-candor.md) · **中文**
 
 Kim Scott · 管理 · 10 位嘉宾提及 · 中文版：《绝对坦率》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/34442779/) · [英文版，Internet Archive](https://archive.org/details/radicalcandorbek0000scot)
 
 ## 1. 概览
 

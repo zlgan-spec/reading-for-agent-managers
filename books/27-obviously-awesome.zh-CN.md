@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 27-obviously-awesome.md
-source_sha256: e8a710ca46c70c8058840625d34aa1aecd60ba1b5286c28662c57dcf356fc2d1
+source_sha256: 6301f7833100f08aad36c93e1e58f1aad37c4a8b97ace04c8447b0ab8626f7d6
 ---
 
 # Obviously Awesome
@@ -16,6 +16,8 @@ source_sha256: e8a710ca46c70c8058840625d34aa1aecd60ba1b5286c28662c57dcf356fc2d1
 [English](27-obviously-awesome.md) · **中文**
 
 April Dunford · 产品 · 5 位嘉宾提及 · 中文版：《定位十步法》
+
+读这本书：[英文版，作者网站](https://www.aprildunford.com/obviously-awesome)
 
 ## 1. 概览
 

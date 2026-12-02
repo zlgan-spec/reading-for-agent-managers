@@ -8,7 +8,7 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 09-range.md
-source_sha256: 771a5b50c9442e67968ad98241b22664d9c142c91f7ef4421c97227ff862b274
+source_sha256: 088e66896364e9397cdc0e268cbfd53fb704778479c69bca4ec14e8ab1e9ae1c
 ---
 
 # Range
@@ -16,6 +16,8 @@ source_sha256: 771a5b50c9442e67968ad98241b22664d9c142c91f7ef4421c97227ff862b274
 [English](09-range.md) · **中文**
 
 David Epstein · 思考 · 7 位嘉宾提及 · 中文版：《成长的边界》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/35410754/) · [英文版，作者网站](https://davidepstein.com/range/)
 
 ## 1. 概览
 

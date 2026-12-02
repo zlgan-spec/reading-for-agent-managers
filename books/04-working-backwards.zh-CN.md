@@ -8,7 +8,7 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 04-working-backwards.md
-source_sha256: e9949f87072e757e218cdfe4b91f40a5a1d71861a75f5af0a406c2fbe77a6113
+source_sha256: 08d7fc4a6373dd25695fd6e26fd6fd8ed36ae01f7f6ad73490f203558f4d87ad
 ---
 
 # Working Backwards
@@ -16,6 +16,8 @@ source_sha256: e9949f87072e757e218cdfe4b91f40a5a1d71861a75f5af0a406c2fbe77a6113
 [English](04-working-backwards.md) · **中文**
 
 Colin Bryar & Bill Carr · 创业 · 9 位嘉宾提及 · 中文版：《亚马逊逆向工作法》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/35771946/) · [英文版，Macmillan](https://us.macmillan.com/books/9781250267603/workingbackwards/)
 
 ## 1. 概览
 
