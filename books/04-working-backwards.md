@@ -32,11 +32,11 @@ It answers how Amazon turns customer obsession into repeatable processes, from h
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Ravi Mehta | How to build your product strategy stack, 2023-01-19, 01:15:42 | Lightning round, second after Hooked | "a really detailed window" into how Amazon builds product |
-| Anuj Rathi | The full-stack PM, 2023-12-07, 01:05:12 | Lightning round, first; also discussed mid-episode | "We covered that" |
-| Alisa Cohn | Scripts for navigating difficult…, 2025-01-05, 01:17:33 | Lightning round, second after Radical Candor | "Super geeky and tactical. I love it. I slurp it up like Harry Potter." |
-| Lane Shackleton | What sets great teams apart, 2023-10-01, 01:14:35 | Mid-episode, on Amazon's six-pager ritual | "It's a really good book." |
-| Tamar Yehoshua | Lessons in product leadership and AI…, 2024-09-26, 00:26:37 | Mid-episode, on learning from Bezos | Read it, with Bezos's shareholder letters |
+| Ravi Mehta | [How to build your product strategy stack](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ravi-mehta/transcript.md), 2023-01-19, 01:15:42 | Lightning round, second after Hooked | "a really detailed window" into how Amazon builds product |
+| Anuj Rathi | [The full-stack PM](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/anuj-rathi/transcript.md), 2023-12-07, 01:05:12 | Lightning round, first; also discussed mid-episode | "We covered that" |
+| Alisa Cohn | [Scripts for navigating difficult…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/alisa-cohn/transcript.md), 2025-01-05, 01:17:33 | Lightning round, second after Radical Candor | "Super geeky and tactical. I love it. I slurp it up like Harry Potter." |
+| Lane Shackleton | [What sets great teams apart](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/lane-shackleton/transcript.md), 2023-10-01, 01:14:35 | Mid-episode, on Amazon's six-pager ritual | "It's a really good book." |
+| Tamar Yehoshua | [Lessons in product leadership and AI…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tamar-yehoshua/transcript.md), 2024-09-26, 00:26:37 | Mid-episode, on learning from Bezos | Read it, with Bezos's shareholder letters |
 | Ethan Evans | Taking control of your career, 2024-01-14, 00:29:13 | Mid-episode, about his former boss Bill Carr | Says Carr wishes he had called it "The Invention Machine" |
 
 Bill Carr's own episode (2023-11-02) is not counted.

@@ -32,10 +32,10 @@ It answers how to position a product so customers "get it, buy it, love it" (the
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Camille Ricketts | How Notion leveraged community to build a…, 2022-12-11, 01:01:57 | Lightning round, first | "If you're looking to position your company"; "it is a step-by-step guide"; "like 100 pages long" |
-| Gia Laudi | Customer-led growth, 2022-09-29, 00:59:58 | Lightning round, marketing books, first | "It's kind of required reading, I would say, especially for founders" |
-| Emily Kramer | How to build a powerful marketing machine, 2022-09-11, 01:00:41 | Lightning round, after older marketing classics | "becoming one of those books that every marketer should have read on positioning" |
-| Krithika Shankarraman | Growth tactics from OpenAI and Stripe’s…, 2025-05-25, 01:08:57 | Lightning round, her professional pick | "how to position a product from scratch if you've never had to do that" |
+| Camille Ricketts | [How Notion leveraged community to build a…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/camille-ricketts/transcript.md), 2022-12-11, 01:01:57 | Lightning round, first | "If you're looking to position your company"; "it is a step-by-step guide"; "like 100 pages long" |
+| Gia Laudi | [Customer-led growth](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/gia-laudi/transcript.md), 2022-09-29, 00:59:58 | Lightning round, marketing books, first | "It's kind of required reading, I would say, especially for founders" |
+| Emily Kramer | [How to build a powerful marketing machine](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/emily-kramer/transcript.md), 2022-09-11, 01:00:41 | Lightning round, after older marketing classics | "becoming one of those books that every marketer should have read on positioning" |
+| Krithika Shankarraman | [Growth tactics from OpenAI and Stripe’s…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/krithika-shankarraman/transcript.md), 2025-05-25, 01:08:57 | Lightning round, her professional pick | "how to position a product from scratch if you've never had to do that" |
 
 April Dunford's own episodes are not counted. Quotes checked against transcripts, not audio.
 

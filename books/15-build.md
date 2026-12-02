@@ -32,11 +32,11 @@ It answers practical questions about building products and teams, written as sho
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Scott Belsky | Lessons on product sense, AI, the first…, 2023-05-18, 00:55:19 | Lightning round, first | "chock-full of wisdom" |
-| David Singleton | Building a culture of excellence, 2023-05-04, 01:22:17 | Lightning round, second after High Output Management | On "being meticulous in our craft" |
-| Dmitry Zlokazov | How Revolut trains world-class PMs: The…, 2025-05-15, 01:04:15 | Lightning round, second | "it's not easy to build hardware" |
-| Marty Cagan | Product management theater, 2024-03-10, 01:18:15 | Lightning round | "he's describing the product model, but for hardware devices" |
-| Noam Lovinsky | The happiness and pain of product…, 2024-03-17, 01:04:06 | Lightning round, his only pick; his wife co-wrote it | "how many times he met failure before he made discoveries" |
+| Scott Belsky | [Lessons on product sense, AI, the first…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/scott-belsky/transcript.md), 2023-05-18, 00:55:19 | Lightning round, first | "chock-full of wisdom" |
+| David Singleton | [Building a culture of excellence](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/david-singleton/transcript.md), 2023-05-04, 01:22:17 | Lightning round, second after High Output Management | On "being meticulous in our craft" |
+| Dmitry Zlokazov | [How Revolut trains world-class PMs: The…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/dmitry-zlokazov/transcript.md), 2025-05-15, 01:04:15 | Lightning round, second | "it's not easy to build hardware" |
+| Marty Cagan | [Product management theater](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/marty-cagan/transcript.md), 2024-03-10, 01:18:15 | Lightning round | "he's describing the product model, but for hardware devices" |
+| Noam Lovinsky | [The happiness and pain of product…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/noam-lovinsky/transcript.md), 2024-03-17, 01:04:06 | Lightning round, his only pick; his wife co-wrote it | "how many times he met failure before he made discoveries" |
 | Oji and Ezinne Udezue | How AI is reshaping the product role | Show notes only; no quote found | Unknown |
 
 The archive has two identical Marty Cagan folders; the episode is identified by its intro, which mentions TRANSFORMED.

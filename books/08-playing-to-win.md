@@ -32,11 +32,11 @@ It answers "strategy is not complex, but it is hard" (publisher description), an
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Gokul Rajaram | Gokul Rajaram on designing your product…, 2022-01-01, 00:58:27 | Lightning round, the one book for product leaders | "Very good book." |
-| Annie Pearl | Behind the scenes of Calendly’s rapid…, 2023-02-26, 00:58:20 | Lightning round, first of three; also used mid-episode (00:32:16) | Product strategy as "an integrated set of choices" |
-| Richard Rumelt | Good Strategy, Bad Strategy, 2024-01-21, 01:34:15 | Lightning round; Rumelt himself | One of the few strategy books he recommends |
-| Drew Houston | Behind the founder, 2025-01-09, 00:22:19 | Mid-episode, on competing against commodity | "a great book" |
-| Chandra Janakiraman | An operator’s guide to product strategy, 2025-01-26, 00:11:11 | Mid-episode, listing sources for his strategy framework | One of the "excellent materials on strategy" |
+| Gokul Rajaram | [Gokul Rajaram on designing your product…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/gokul-rajaram/transcript.md), 2022-01-01, 00:58:27 | Lightning round, the one book for product leaders | "Very good book." |
+| Annie Pearl | [Behind the scenes of Calendly’s rapid…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/annie-pearl/transcript.md), 2023-02-26, 00:58:20 | Lightning round, first of three; also used mid-episode (00:32:16) | Product strategy as "an integrated set of choices" |
+| Richard Rumelt | [Good Strategy, Bad Strategy](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/richard-rumelt/transcript.md), 2024-01-21, 01:34:15 | Lightning round; Rumelt himself | One of the few strategy books he recommends |
+| Drew Houston | [Behind the founder](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/drew-houston/transcript.md), 2025-01-09, 00:22:19 | Mid-episode, on competing against commodity | "a great book" |
+| Chandra Janakiraman | [An operator’s guide to product strategy](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/chandra-janakiraman/transcript.md), 2025-01-26, 00:11:11 | Mid-episode, listing sources for his strategy framework | One of the "excellent materials on strategy" |
 
 Roger Martin's own episode is not counted. Jag Duggal mentions "Where to Play and How to Win from Roger Martin" (00:49:25); unclear if he means this book.
 

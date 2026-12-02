@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 25-how-to-win-friends-and-influence-people.md
-source_sha256: 7fffd30b4e743f4bd9db7e3f6d5153d27fde4a5f9a545f80c5489eca8b841a2c
+source_sha256: 497c1c1caec4b046a8d5600871027b41b355b6c60dccb1e9e807c1f4b81e11d3
 ---
 
 # How to Win Friends and Influence People
@@ -35,10 +35,10 @@ Carnegie 与人相处的规则：不要批评，对别人真正感兴趣，让�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Graham Weaver | How to break out of autopilot and create…, 2025-01-16, 01:04:08 | 闪电轮，他那本 "very, very practical book" | "There's a reason that people are still recommending it 100 years after it's written." |
-| Katie Dill | Building beautiful products with Stripe’s…, 2023-10-15, 01:23:30 | 闪电轮，第一本；读过四遍 | "people care first and foremost about themselves"；"as you think about leading teams" 时有用 |
-| Upasna Gautam | An inside look at how CNN builds product, 2023-02-23, 51:21 | 闪电轮，第二本 | "I have to attribute a lot of my communication skills"，大约 10 岁时读的 |
-| Carilu Dietrich | How to achieve hypergrowth in your…, 2023-04-30, 00:58:49 | 节目中间，在 Lenny 问过一本谈判书之后 | "People don't want to hear about you. They want you to be thinking about them." |
+| Graham Weaver | [How to break out of autopilot and create…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/graham-weaver/transcript.md), 2025-01-16, 01:04:08 | 闪电轮，他那本 "very, very practical book" | "There's a reason that people are still recommending it 100 years after it's written." |
+| Katie Dill | [Building beautiful products with Stripe’s…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/katie-dill/transcript.md), 2023-10-15, 01:23:30 | 闪电轮，第一本；读过四遍 | "people care first and foremost about themselves"；"as you think about leading teams" 时有用 |
+| Upasna Gautam | [An inside look at how CNN builds product](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/upasna-gautam/transcript.md), 2023-02-23, 51:21 | 闪电轮，第二本 | "I have to attribute a lot of my communication skills"，大约 10 岁时读的 |
+| Carilu Dietrich | [How to achieve hypergrowth in your…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/carilu-dietrich/transcript.md), 2023-04-30, 00:58:49 | 节目中间，在 Lenny 问过一本谈判书之后 | "People don't want to hear about you. They want you to be thinking about them." |
 
 Lenny 也在两期节目里点过它（Carilu Dietrich、Matt Abrahams）。不计。引文对照逐字稿核对，未对照音频。
 

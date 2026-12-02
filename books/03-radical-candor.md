@@ -32,12 +32,12 @@ It answers how to give praise and criticism without damaging the relationship, a
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Barbra Gago | Category creation and brand building, 2022-10-27, 51:41 | Lightning round, first of three | "really good for management and best practices around giving feedback" |
-| Claire Butler | An inside look at Figma’s unique GTM…, 2023-09-07, 01:25:44 | Lightning round, with Dare to Lead | First book she gives new managers: "the first two I start with, because they're so good" |
-| Noah Weiss | The 10 traits of great PMs, AI, and…, 2023-07-23, 01:17:47 | Lightning round, for people moving into management | "worth everyone reading"; also for PMs doing "soft influence" |
-| Alisa Cohn | Scripts for navigating difficult…, 2025-01-05, 01:17:33 | Lightning round, first of three | "one I recommend a lot to people"; no detail |
-| Kenneth Berger | Why not asking for what you want is…, 2024-05-19, 01:06:03 | Late in the episode, on asking for what you want | "challenging directly, but caring personally is very much aligned with what I'm talking about" |
-| Maya Prohovnik | Building Anchor, selling to Spotify…, 2023-09-28, 00:49:05 | Mid-episode, asked for frameworks for building teams | "The big one for me"; her team hears it "every day" |
+| Barbra Gago | [Category creation and brand building](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/barbra-gago/transcript.md), 2022-10-27, 51:41 | Lightning round, first of three | "really good for management and best practices around giving feedback" |
+| Claire Butler | [An inside look at Figma’s unique GTM…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/claire-butler/transcript.md), 2023-09-07, 01:25:44 | Lightning round, with Dare to Lead | First book she gives new managers: "the first two I start with, because they're so good" |
+| Noah Weiss | [The 10 traits of great PMs, AI, and…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/noah-weiss/transcript.md), 2023-07-23, 01:17:47 | Lightning round, for people moving into management | "worth everyone reading"; also for PMs doing "soft influence" |
+| Alisa Cohn | [Scripts for navigating difficult…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/alisa-cohn/transcript.md), 2025-01-05, 01:17:33 | Lightning round, first of three | "one I recommend a lot to people"; no detail |
+| Kenneth Berger | [Why not asking for what you want is…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/kenneth-berger/transcript.md), 2024-05-19, 01:06:03 | Late in the episode, on asking for what you want | "challenging directly, but caring personally is very much aligned with what I'm talking about" |
+| Maya Prohovnik | [Building Anchor, selling to Spotify…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/maya-prohovnik/transcript.md), 2023-09-28, 00:49:05 | Mid-episode, asked for frameworks for building teams | "The big one for me"; her team hears it "every day" |
 
 Lenny himself names the book in several episodes (Ada Chen Rekhi, Anneka Gupta, Shaun Clowes and others). Not counted. Kim Scott's own episode is not counted.
 

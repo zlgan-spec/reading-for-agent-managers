@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 02-the-hard-thing-about-hard-things.md
-source_sha256: ed3415fa1662ee0b4e1b610deab3495d97c4cb91ace26e0a4fbe78b23c76d697
+source_sha256: 4391101c242debdb0cc3839610808c85f7f98e07f0e989d2819a625f43d040a1
 ---
 
 # The Hard Thing About Hard Things
@@ -35,10 +35,10 @@ Horowitz 写的是没有公式的那些问题：裁员、解雇高管、降朋�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Anneka Gupta | Becoming more strategic, navigating…, 2024-10-17, 01:04:41 | 闪电轮，两本中的第一本 | "great again about mindset of how to approach hard things" |
-| Dmitry Zlokazov | How Revolut trains world-class PMs: The…, 2025-05-15, 01:04:15 | 闪电轮，两本中的第一本，在 Build 之前 | 他 "most often" 推荐给产品经理的书："to be a great product manager, someone needs to strive to being a great CEO" |
-| Garrett Lord | Inside the expert network training…, 2025-08-24, 01:04:11 | 闪电轮，排在 Zero to One 和 Shoe Dog 之后的第三本 | "obviously"；称这三本都是 "quite common books" |
-| Matt Mochary | Are your fears giving you terrible advice?, 2023-01-17, 00:15:55 | 节目中间，紧接 High Output Management | "Oh my God, there are even more answers." |
+| Anneka Gupta | [Becoming more strategic, navigating…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/anneka-gupta/transcript.md), 2024-10-17, 01:04:41 | 闪电轮，两本中的第一本 | "great again about mindset of how to approach hard things" |
+| Dmitry Zlokazov | [How Revolut trains world-class PMs: The…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/dmitry-zlokazov/transcript.md), 2025-05-15, 01:04:15 | 闪电轮，两本中的第一本，在 Build 之前 | 他 "most often" 推荐给产品经理的书："to be a great product manager, someone needs to strive to being a great CEO" |
+| Garrett Lord | [Inside the expert network training…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/garrett-lord/transcript.md), 2025-08-24, 01:04:11 | 闪电轮，排在 Zero to One 和 Shoe Dog 之后的第三本 | "obviously"；称这三本都是 "quite common books" |
+| Matt Mochary | [Are your fears giving you terrible advice?](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/matt-mochary/transcript.md), 2023-01-17, 00:15:55 | 节目中间，紧接 High Output Management | "Oh my God, there are even more answers." |
 | Jeetu Patel | AI is critical for humanity's survival | 仅节目简介；未找到引文 | 未知 |
 
 Ben Horowitz 自己的那一期（2025-09-11）只在 Lenny 的开场里提到这本书。不计。

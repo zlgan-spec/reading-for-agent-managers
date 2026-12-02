@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 34-how-to-measure-anything.md
-source_sha256: 29c8b3301301f2cc20227cc5689dbd163153cde612f4c8be56c3ea70bbb48f8a
+source_sha256: a645cc09a85c9ecf6c82511be90957cac6a9f0a28a6dd9a475b5b9d63d26fc90
 ---
 
 # How to Measure Anything
@@ -35,9 +35,9 @@ Hubbard 认为，决策所依赖的任何东西都可以测量，因为测量的
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Ben Williams | How Snyk built a product-led growth…, 2022-11-06, 01:25:34 | 闪电轮，三本中的第一本 | 给 "anyone with more than a passing interest in data" |
-| Ethan Smith | The ultimate guide to AEO: How to get…, 2025-09-14, 01:04:25 | 闪电轮，排在情商和说服类书之后的第三本 | "about measuring things that are not immediately obvious to measure" |
-| John Cutler | What differentiates the…, 2023-01-15, 01:32:11 | 闪电轮，第一本 | 回答 Amplitude 里的人问 "which metric to measure" |
+| Ben Williams | [How Snyk built a product-led growth…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ben-williams/transcript.md), 2022-11-06, 01:25:34 | 闪电轮，三本中的第一本 | 给 "anyone with more than a passing interest in data" |
+| Ethan Smith | [The ultimate guide to AEO: How to get…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ethan-smith/transcript.md), 2025-09-14, 01:04:25 | 闪电轮，排在情商和说服类书之后的第三本 | "about measuring things that are not immediately obvious to measure" |
+| John Cutler | [What differentiates the…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/john-cutler/transcript.md), 2023-01-15, 01:32:11 | 闪电轮，第一本 | 回答 Amplitude 里的人问 "which metric to measure" |
 
 引文对照逐字稿核对，未对照音频。
 

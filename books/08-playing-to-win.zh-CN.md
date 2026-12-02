@@ -8,7 +8,7 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 08-playing-to-win.md
-source_sha256: 9527052fee49005b6f28f2e78517801c4b8eb73f9538791ac392eccd48fb4500
+source_sha256: 2766e92e701a4b037d7aacbf1843cb82e7f6db4f4c2413166ff500ba6b1b7dcd
 ---
 
 # Playing to Win
@@ -35,11 +35,11 @@ A.G. Lafley & Roger L. Martin · 战略 · 7 位嘉宾提及 · 中文版：《�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Gokul Rajaram | Gokul Rajaram on designing your product…, 2022-01-01, 00:58:27 | 闪电轮，给产品负责人的那一本 | "Very good book." |
-| Annie Pearl | Behind the scenes of Calendly’s rapid…, 2023-02-26, 00:58:20 | 闪电轮，三本中的第一本；节目中间也用过（00:32:16） | 产品战略是 "an integrated set of choices" |
-| Richard Rumelt | Good Strategy, Bad Strategy, 2024-01-21, 01:34:15 | 闪电轮；Rumelt 本人 | 他少数会推荐的战略书之一 |
-| Drew Houston | Behind the founder, 2025-01-09, 00:22:19 | 节目中间，讲如何与同质化竞争 | "a great book" |
-| Chandra Janakiraman | An operator’s guide to product strategy, 2025-01-26, 00:11:11 | 节目中间，列举他战略框架的来源 | "excellent materials on strategy" 之一 |
+| Gokul Rajaram | [Gokul Rajaram on designing your product…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/gokul-rajaram/transcript.md), 2022-01-01, 00:58:27 | 闪电轮，给产品负责人的那一本 | "Very good book." |
+| Annie Pearl | [Behind the scenes of Calendly’s rapid…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/annie-pearl/transcript.md), 2023-02-26, 00:58:20 | 闪电轮，三本中的第一本；节目中间也用过（00:32:16） | 产品战略是 "an integrated set of choices" |
+| Richard Rumelt | [Good Strategy, Bad Strategy](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/richard-rumelt/transcript.md), 2024-01-21, 01:34:15 | 闪电轮；Rumelt 本人 | 他少数会推荐的战略书之一 |
+| Drew Houston | [Behind the founder](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/drew-houston/transcript.md), 2025-01-09, 00:22:19 | 节目中间，讲如何与同质化竞争 | "a great book" |
+| Chandra Janakiraman | [An operator’s guide to product strategy](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/chandra-janakiraman/transcript.md), 2025-01-26, 00:11:11 | 节目中间，列举他战略框架的来源 | "excellent materials on strategy" 之一 |
 
 Roger Martin 自己的那一期不计。Jag Duggal 提到 "Where to Play and How to Win from Roger Martin"（00:49:25）；不确定是不是指这本书。
 

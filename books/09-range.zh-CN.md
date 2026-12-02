@@ -8,7 +8,7 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 09-range.md
-source_sha256: 771a5b50c9442e67968ad98241b22664d9c142c91f7ef4421c97227ff862b274
+source_sha256: 65f2723de83c3ce00aa659712f4bec71852c205a21539ffce857e7511879bbd7
 ---
 
 # Range
@@ -35,12 +35,12 @@ Epstein 反对过早专精：在规则不清的“邪恶”领域里，经历更
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Benjamin Lauzier | How marketplaces win: Liquidity, growth…, 2024-09-29, 01:17:14 | 闪电轮，排在 Misbehaving 之后的第二本 | 它让他觉得自己 "decent at many things" |
-| Bangaly Kaba | Unorthodox frameworks for growing your…, 2024-05-26, 01:32:20 | 闪电轮，第一本 | 产品经理需要 "somewhat deep in a lot of different things" |
-| Farhan Thawar | How Shopify builds a high-intensity…, 2024-12-19, 01:08:10 | 节目中间，讲按好奇心招聘 | "one of the hardest books for me to read"；读到最后，"I realized that I'm a generalist" |
-| Keith Yandell | Leading with empathy, 2023-02-09, 14:03 | 节目中间，讲带领自己并不专精的职能 | 有人因冒名者综合征把这本书给他："generalists are better than specialists" |
+| Benjamin Lauzier | [How marketplaces win: Liquidity, growth…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/benjamin-lauzier/transcript.md), 2024-09-29, 01:17:14 | 闪电轮，排在 Misbehaving 之后的第二本 | 它让他觉得自己 "decent at many things" |
+| Bangaly Kaba | [Unorthodox frameworks for growing your…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bangaly-kaba/transcript.md), 2024-05-26, 01:32:20 | 闪电轮，第一本 | 产品经理需要 "somewhat deep in a lot of different things" |
+| Farhan Thawar | [How Shopify builds a high-intensity…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/farhan-thawar/transcript.md), 2024-12-19, 01:08:10 | 节目中间，讲按好奇心招聘 | "one of the hardest books for me to read"；读到最后，"I realized that I'm a generalist" |
+| Keith Yandell | [Leading with empathy](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/keith-yandell/transcript.md), 2023-02-09, 14:03 | 节目中间，讲带领自己并不专精的职能 | 有人因冒名者综合征把这本书给他："generalists are better than specialists" |
 | Chip Conley | Chip Conley episode, 00:35:39 | 节目中间，讲 AI 时代招聘通才 | "I think AI is just accelerating this." |
-| Anuj Rathi | The full-stack PM, 2023-12-07, 00:31:36 | 节目中间 | 点了书名；未给出理由 |
+| Anuj Rathi | [The full-stack PM](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/anuj-rathi/transcript.md), 2023-12-07, 00:31:36 | 节目中间 | 点了书名；未给出理由 |
 
 引文对照逐字稿核对，未对照音频。Chip Conley 那一期，档案里的标题和日期属于另一期；嘉宾按说话人标签和内容认定。
 

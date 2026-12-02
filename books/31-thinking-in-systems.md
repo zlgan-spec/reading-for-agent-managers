@@ -32,11 +32,11 @@ Its central claim is that behavior comes from the system's own structure, not ou
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Matt MacInnis | "I deliberately understaff every project", 2025-12-28, 01:30:01 | Lightning round, second | "It is the best generic framework for thinking about how systems work." |
-| Will Larson | The engineering mindset, 2024-01-07, 01:12:11 | Lightning round; also mid-episode (00:12:38, 00:25:26) on systems thinking and strategy | "Really phenomenal book."; strategy needs "being able to model the reality" |
-| Nickey Skarstad | Nickey Skarstad (Airbnb, Etsy, Shopify…, 2022-07-18, 00:56:53 | Lightning round, book for product managers; also mid-episode (00:41:56) on ecosystem decisions | Helps you "extrapolate what is the second order effect of the system" |
-| Hari Srinivasan | LinkedIn’s product evolution and the art…, 2023-07-16, 00:55:11 | Lightning round, first | "It's the one I give the team every now and then."; on "how people can intervene" |
-| Alex Komoroske | Thinking like a gardener, slime mold, the…, 2024-10-03, 01:16:33 | Lightning round, second; calls it "The Elements of Thinking in Systems" | "short, easy to read, very approachable"; on rereading, "I wasn't ready for that yet" |
+| Matt MacInnis | ["I deliberately understaff every project"](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/matt-macinnis/transcript.md), 2025-12-28, 01:30:01 | Lightning round, second | "It is the best generic framework for thinking about how systems work." |
+| Will Larson | [The engineering mindset](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/will-larson/transcript.md), 2024-01-07, 01:12:11 | Lightning round; also mid-episode (00:12:38, 00:25:26) on systems thinking and strategy | "Really phenomenal book."; strategy needs "being able to model the reality" |
+| Nickey Skarstad | [Nickey Skarstad (Airbnb, Etsy, Shopify…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nickey-skarstad/transcript.md), 2022-07-18, 00:56:53 | Lightning round, book for product managers; also mid-episode (00:41:56) on ecosystem decisions | Helps you "extrapolate what is the second order effect of the system" |
+| Hari Srinivasan | [LinkedIn’s product evolution and the art…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/hari-srinivasan/transcript.md), 2023-07-16, 00:55:11 | Lightning round, first | "It's the one I give the team every now and then."; on "how people can intervene" |
+| Alex Komoroske | [Thinking like a gardener, slime mold, the…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/alex-komoroske/transcript.md), 2024-10-03, 01:16:33 | Lightning round, second; calls it "The Elements of Thinking in Systems" | "short, easy to read, very approachable"; on rereading, "I wasn't ready for that yet" |
 
 Quotes checked against transcripts, not audio.
 

@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 40-the-power-broker.md
-source_sha256: aa7f3b1c3dff9bd55f87c1b07ffce071343507ae096d650f73f60ef5db151f13
+source_sha256: 4c952a369430470f64efa3f6ae0211490ac368f38cbc517eb4d96317db50684e
 ---
 
 # The Power Broker
@@ -35,7 +35,7 @@ Caro 为 Robert Moses 写的传记。Moses 从未赢得民选职位，却建成�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Tim Holley | Inside Etsy’s product, growth, and…, 2023-09-03, 01:05:45 | 闪电轮，第三本，"in a super different direction" | "so fascinating, especially living in New York" |
+| Tim Holley | [Inside Etsy’s product, growth, and…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tim-holley/transcript.md), 2023-09-03, 01:05:45 | 闪电轮，第三本，"in a super different direction" | "so fascinating, especially living in New York" |
 
 引文对照逐字稿核对，未对照音频。
 

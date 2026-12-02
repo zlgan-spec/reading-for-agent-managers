@@ -33,8 +33,8 @@ Guests offer it as fiction, not as a business book.
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
 | Shreya Shankar | Why AI evals are the hottest new skill…, 2025-09-25, 01:38:17 | Lightning round (Shreya Shankar); a fiction pick "because life is about more than evals" | "A really great book" |
-| Mihika Kapoor | Vision, conviction, and hype: How to…, 2024-04-21, 01:32:38 | Lightning round, fiction pick after Harry Potter | "to see a single story traverse so many generations was very fascinating" |
-| Sarah Tavel | The hierarchy of engagement, 2023-12-27, 01:45:22 | Lightning round, first | "one of the best fictional books I've read in a while" |
+| Mihika Kapoor | [Vision, conviction, and hype: How to…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/mihika-kapoor/transcript.md), 2024-04-21, 01:32:38 | Lightning round, fiction pick after Harry Potter | "to see a single story traverse so many generations was very fascinating" |
+| Sarah Tavel | [The hierarchy of engagement](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/sarah-tavel/transcript.md), 2023-12-27, 01:45:22 | Lightning round, first | "one of the best fictional books I've read in a while" |
 
 Lenny comments on it in Mihika Kapoor's episode. Not counted.
 

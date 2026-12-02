@@ -8,7 +8,7 @@ body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 12-the-design-of-everyday-things.md
-source_sha256: 2ece92048922930b5e978a04af4d39d22cfdbcb1fc632339e6600b73825c16a6
+source_sha256: cfee5bf484aabcf78a80be333c79495abe77e4a7a1f572d9316a939dddc23c7e
 ---
 
 # The Design of Everyday Things
@@ -35,11 +35,11 @@ Don Norman · 设计 · 7 位嘉宾提及 · 中文版：《设计心理学1》
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Nan Yu | Linear’s secret to building beloved B2B…, 2025-01-30, 01:14:29 | 闪电轮，他只选这一本 | 让他看到 "every door that you open" 都是 "a product that somebody designed" |
-| Nick Turley | Inside ChatGPT: The fastest growing…, 2025-08-09, 01:30:04 | 闪电轮，与 High Output Management 一起 | "extremely applicable in AI" |
+| Nan Yu | [Linear’s secret to building beloved B2B…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nan-yu/transcript.md), 2025-01-30, 01:14:29 | 闪电轮，他只选这一本 | 让他看到 "every door that you open" 都是 "a product that somebody designed" |
+| Nick Turley | [Inside ChatGPT: The fastest growing…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nick-turley/transcript.md), 2025-08-09, 01:30:04 | 闪电轮，与 High Output Management 一起 | "extremely applicable in AI" |
 | Peter Deng | Peter Deng episode, 01:46:32 | 闪电轮，排在 Sapiens 之后的第二本 | "This may seem outdated and old, but I promise you it's not." |
-| Robby Stein | Inside Google's AI turnaround: AI Mode…, 2025-10-10, 01:15:11 | 闪电轮；节目中间也讲到门那一章（00:54:54） | 讲那些看不出该推还是该拉的门的那一章 |
-| Brian Tolkin | Lessons from scaling Uber and Opendoor, 2024-08-04, 01:06:23 | 闪电轮，四本之一 | 未给出理由 |
+| Robby Stein | [Inside Google's AI turnaround: AI Mode…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/robby-stein/transcript.md), 2025-10-10, 01:15:11 | 闪电轮；节目中间也讲到门那一章（00:54:54） | 讲那些看不出该推还是该拉的门的那一章 |
+| Brian Tolkin | [Lessons from scaling Uber and Opendoor](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/brian-tolkin/transcript.md), 2024-08-04, 01:06:23 | 闪电轮，四本之一 | 未给出理由 |
 
 引文对照逐字稿核对，未对照音频。档案里 Peter Deng 那一期没有标题和日期。
 

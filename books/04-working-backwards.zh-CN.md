@@ -8,7 +8,7 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 04-working-backwards.md
-source_sha256: e9949f87072e757e218cdfe4b91f40a5a1d71861a75f5af0a406c2fbe77a6113
+source_sha256: 47f47841626c497ea19f2e649ce560fccb14e6b6d205392291aefb7a247d15d0
 ---
 
 # Working Backwards
@@ -35,11 +35,11 @@ Colin Bryar & Bill Carr · 创业 · 9 位嘉宾提及 · 中文版：《亚马�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Ravi Mehta | How to build your product strategy stack, 2023-01-19, 01:15:42 | 闪电轮，排在 Hooked 之后的第二本 | "a really detailed window"，看 Amazon 如何做产品 |
-| Anuj Rathi | The full-stack PM, 2023-12-07, 01:05:12 | 闪电轮，第一本；节目中间也讨论过 | "We covered that" |
-| Alisa Cohn | Scripts for navigating difficult…, 2025-01-05, 01:17:33 | 闪电轮，排在 Radical Candor 之后的第二本 | "Super geeky and tactical. I love it. I slurp it up like Harry Potter." |
-| Lane Shackleton | What sets great teams apart, 2023-10-01, 01:14:35 | 节目中间，讲 Amazon 的六页纸惯例 | "It's a really good book." |
-| Tamar Yehoshua | Lessons in product leadership and AI…, 2024-09-26, 00:26:37 | 节目中间，讲向 Bezos 学习 | 要读它，连同 Bezos 的股东信 |
+| Ravi Mehta | [How to build your product strategy stack](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ravi-mehta/transcript.md), 2023-01-19, 01:15:42 | 闪电轮，排在 Hooked 之后的第二本 | "a really detailed window"，看 Amazon 如何做产品 |
+| Anuj Rathi | [The full-stack PM](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/anuj-rathi/transcript.md), 2023-12-07, 01:05:12 | 闪电轮，第一本；节目中间也讨论过 | "We covered that" |
+| Alisa Cohn | [Scripts for navigating difficult…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/alisa-cohn/transcript.md), 2025-01-05, 01:17:33 | 闪电轮，排在 Radical Candor 之后的第二本 | "Super geeky and tactical. I love it. I slurp it up like Harry Potter." |
+| Lane Shackleton | [What sets great teams apart](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/lane-shackleton/transcript.md), 2023-10-01, 01:14:35 | 节目中间，讲 Amazon 的六页纸惯例 | "It's a really good book." |
+| Tamar Yehoshua | [Lessons in product leadership and AI…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tamar-yehoshua/transcript.md), 2024-09-26, 00:26:37 | 节目中间，讲向 Bezos 学习 | 要读它，连同 Bezos 的股东信 |
 | Ethan Evans | Taking control of your career, 2024-01-14, 00:29:13 | 节目中间，讲他从前的上司 Bill Carr | 说 Carr 希望书名改成 "The Invention Machine" |
 
 Bill Carr 自己的那一期（2023-11-02）不计。

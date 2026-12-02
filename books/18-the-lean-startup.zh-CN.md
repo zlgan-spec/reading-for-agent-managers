@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 18-the-lean-startup.md
-source_sha256: da4d96a4405e102018e6f4fc2634b4e17229f456d2b7c7dcc6014334dad5e8f0
+source_sha256: a0752cdf5d21df42340096372077936a06f5b92e27278007d30cadf4a8c5607a
 ---
 
 # The Lean Startup
@@ -35,10 +35,10 @@ Eric Ries · 创业 · 6 位嘉宾提及 · 中文版：《精益创业》
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Shaun Clowes | Why great AI products are all about the…, 2024-12-29, 01:14:23 | 闪电轮，第一本 | "particularly the cohort analysis bit" |
-| Itamar Gilad | Becoming evidence-guided, 2023-09-21, 01:07:13 | 闪电轮，作为 "the Lean series" | "there's gold in all these books" |
-| Pete Kazanjy | Founder-led sales, 2022-12-15, 00:09:37 | 节目中间，介绍他自己的书 | 把 Founding Sales 定位为它的续篇；不是推荐 |
-| Melanie Perkins | She turned 100+ rejections into a $42B…, 2025-11-02, 00:29:48 | 节目中间，讲融资被拒 | 反例："We were not the lean startup." |
+| Shaun Clowes | [Why great AI products are all about the…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/shaun-clowes/transcript.md), 2024-12-29, 01:14:23 | 闪电轮，第一本 | "particularly the cohort analysis bit" |
+| Itamar Gilad | [Becoming evidence-guided](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/itamar-gilad/transcript.md), 2023-09-21, 01:07:13 | 闪电轮，作为 "the Lean series" | "there's gold in all these books" |
+| Pete Kazanjy | [Founder-led sales](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/pete-kazanjy/transcript.md), 2022-12-15, 00:09:37 | 节目中间，介绍他自己的书 | 把 Founding Sales 定位为它的续篇；不是推荐 |
+| Melanie Perkins | [She turned 100+ rejections into a $42B…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/melanie-perkins/transcript.md), 2025-11-02, 00:29:48 | 节目中间，讲融资被拒 | 反例："We were not the lean startup." |
 | Cameron Adams | Inside Canva: Coaches not managers…, 2024-06-02, 00:30:59 | 节目中间，讲很晚才上线 | Canva 没有听从它 "get something out the door" 的建议 |
 
 Eric Ries 自己的那一期（2023-10-29）不计。五次逐字稿提及里，有两次是批评，不是推荐。

@@ -8,7 +8,7 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 23-high-growth-handbook.md
-source_sha256: 8b5f347cd484f56e4b5eaec0c29975884e67557a9d7b5828246dd715624d02cb
+source_sha256: 65297fc9cebd392723e96502af147a7d7b2b458b0873a070435a9b88abaa6de5
 ---
 
 # High Growth Handbook
@@ -35,10 +35,10 @@ Elad Gil · 创业 · 5 位嘉宾提及 · 中文版：《高增长手册》
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Tom Conrad | Billion dollar failures, and billion…, 2023-11-26, 01:30:17 | 闪电轮，第一本 | "super actionable if you're a leader in a young company" |
-| Claire Vo | Bending the universe in your favor, 2024-04-07, 01:19:46 | 闪电轮，第一本，与 Scaling People 一起 | "solid playbook answers to 80%, 90% of everyday leadership scaling people questions" |
+| Tom Conrad | [Billion dollar failures, and billion…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tom-conrad/transcript.md), 2023-11-26, 01:30:17 | 闪电轮，第一本 | "super actionable if you're a leader in a young company" |
+| Claire Vo | [Bending the universe in your favor](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/claire-vo/transcript.md), 2024-04-07, 01:19:46 | 闪电轮，第一本，与 Scaling People 一起 | "solid playbook answers to 80%, 90% of everyday leadership scaling people questions" |
 | Alex Hardiman | An inside look at how the New York Times…, 2022-11-13, 00:55:27 | 闪电轮，作为 Stripe Press 书籍的例子 | "evergreen in terms of their utility" |
-| Claire Hughes Johnson | Lessons from scaling Stripe, 2023-03-05, 00:09:23 | 节目中间；她为这本书写过一章 | "I also really do recommend"；她那一章有用，是因为 "it was very specific" |
+| Claire Hughes Johnson | [Lessons from scaling Stripe](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/claire-hughes-johnson/transcript.md), 2023-03-05, 00:09:23 | 节目中间；她为这本书写过一章 | "I also really do recommend"；她那一章有用，是因为 "it was very specific" |
 
 Claire Hughes Johnson 为这本书写过内容。引文对照逐字稿核对，未对照音频。
 

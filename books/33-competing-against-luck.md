@@ -32,10 +32,10 @@ It asks why customers choose one product over another, and answers with the job 
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Bret Taylor | He saved OpenAI, invented the “Like”…, 2025-07-31, 01:21:59 | Lightning round, his only pick; says most business books "should be like an article" | "a really good framework for thinking about delivering value with your products" |
-| Robby Stein | Inside Google's AI turnaround: AI Mode…, 2025-10-10, 01:15:11 | Lightning round, with The Design of Everyday Things; also mid-episode at 00:36:42 and 00:52:08 | Be "a student of causation"; think of users "as hiring you to do something for them" |
-| Ryan Singer | A better way to plan, build, and ship…, 2025-03-30, 01:41:15 | Mid-episode, asked for a Jobs to be Done book; his first pick is Demand-Side Sales 101 | "a really good intro" to "the general spirit of Jobs-to-be-Done" |
-| Bob Moesta | How to find work you love, 2025-02-23, 00:48:34 | Mid-episode, explaining how his approach differs from Christensen's | Not a recommendation: he helped write it; "Some of the clients in there are my clients" |
+| Bret Taylor | [He saved OpenAI, invented the “Like”…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bret-taylor/transcript.md), 2025-07-31, 01:21:59 | Lightning round, his only pick; says most business books "should be like an article" | "a really good framework for thinking about delivering value with your products" |
+| Robby Stein | [Inside Google's AI turnaround: AI Mode…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/robby-stein/transcript.md), 2025-10-10, 01:15:11 | Lightning round, with The Design of Everyday Things; also mid-episode at 00:36:42 and 00:52:08 | Be "a student of causation"; think of users "as hiring you to do something for them" |
+| Ryan Singer | [A better way to plan, build, and ship…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ryan-singer/transcript.md), 2025-03-30, 01:41:15 | Mid-episode, asked for a Jobs to be Done book; his first pick is Demand-Side Sales 101 | "a really good intro" to "the general spirit of Jobs-to-be-Done" |
+| Bob Moesta | [How to find work you love](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bob-moesta/transcript.md), 2025-02-23, 00:48:34 | Mid-episode, explaining how his approach differs from Christensen's | Not a recommendation: he helped write it; "Some of the clients in there are my clients" |
 
 Quotes checked against transcripts, not audio.
 

@@ -33,9 +33,9 @@ Guests read it as a mind-expander, not for business lessons. Kiriti Badam reads 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
 | Kiriti Badam | Why most AI products fail: Lessons from…, 2026-01-11, 01:16:55 | Lightning round; Kiriti Badam | "how much important or valuable abstract science is to human progress" |
-| Howie Liu | How we restructured Airtable's entire…, 2025-08-31, 01:30:09 | Lightning round, as fiction to reset the mind | "it's a mind-expanding book" |
-| Ayo Omojola | Frameworks for product differentiation…, 2023-05-14, 47:17 | Lightning round, first of three | None given |
-| Camille Hearst | Monetizing passions, scaling…, 2023-08-20, 00:56:46 | Lightning round, first of three | None given |
+| Howie Liu | [How we restructured Airtable's entire…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/howie-liu/transcript.md), 2025-08-31, 01:30:09 | Lightning round, as fiction to reset the mind | "it's a mind-expanding book" |
+| Ayo Omojola | [Frameworks for product differentiation…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ayo-omojola/transcript.md), 2023-05-14, 47:17 | Lightning round, first of three | None given |
+| Camille Hearst | [Monetizing passions, scaling…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/camille-hearst/transcript.md), 2023-08-20, 00:56:46 | Lightning round, first of three | None given |
 
 Lenny names it in several episodes (Hila Qu, Kayvon Beykpour, Tom Conrad and others). Not counted.
 

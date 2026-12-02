@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 42-pachinko.md
-source_sha256: 1a5498c584a13bf8cd6ad82746210bd940a8b86f1302099c8005c3fb61bf653b
+source_sha256: 719620f19da2e443d3b5e1c54bdf74c3fe23307672facba2e0d2ee3de1866131
 ---
 
 # Pachinko
@@ -36,8 +36,8 @@ Min Jin Lee · 小说 · 4 位嘉宾提及 · 中文版：《柏青哥》
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
 | Shreya Shankar | Why AI evals are the hottest new skill…, 2025-09-25, 01:38:17 | 闪电轮（Shreya Shankar）；一本小说，"because life is about more than evals" | "A really great book" |
-| Mihika Kapoor | Vision, conviction, and hype: How to…, 2024-04-21, 01:32:38 | 闪电轮，在 Harry Potter 之后的小说选择 | "to see a single story traverse so many generations was very fascinating" |
-| Sarah Tavel | The hierarchy of engagement, 2023-12-27, 01:45:22 | 闪电轮，第一本 | "one of the best fictional books I've read in a while" |
+| Mihika Kapoor | [Vision, conviction, and hype: How to…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/mihika-kapoor/transcript.md), 2024-04-21, 01:32:38 | 闪电轮，在 Harry Potter 之后的小说选择 | "to see a single story traverse so many generations was very fascinating" |
+| Sarah Tavel | [The hierarchy of engagement](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/sarah-tavel/transcript.md), 2023-12-27, 01:45:22 | 闪电轮，第一本 | "one of the best fictional books I've read in a while" |
 
 Lenny 在 Mihika Kapoor 那一期评论过它。不计。
 

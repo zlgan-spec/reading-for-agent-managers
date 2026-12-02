@@ -8,7 +8,7 @@ body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 37-monetizing-innovation.md
-source_sha256: 690be099c1051bf43020fa5cc81e10feac28c1f076ef09ca9e73d59e10188ff4
+source_sha256: 21564d7482975bf7f86a68d042613ac90eae939488d0cf544207f54535178d2e
 ---
 
 # Monetizing Innovation
@@ -35,8 +35,8 @@ Madhavan Ramanujam & Georg Tacke · 产品 · 4 位嘉宾提及
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Naomi Ionita | How to price your product, 2023-01-12, 49:56 | 闪电轮，第一本；作者是她的朋友 | "a lot of stories and practical tips"；她会把这本书送给创始人 |
-| Rahul Vohra | Superhuman's secret to success, 2025-03-23, 01:06:48 | 节目中间，讲 Superhuman 的定价 | 讲了 "a lot of ways to develop pricing"；Superhuman 用了 Van Westendorp 方法 |
+| Naomi Ionita | [How to price your product](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/naomi-ionita/transcript.md), 2023-01-12, 49:56 | 闪电轮，第一本；作者是她的朋友 | "a lot of stories and practical tips"；她会把这本书送给创始人 |
+| Rahul Vohra | [Superhuman's secret to success](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/rahul-vohra/transcript.md), 2025-03-23, 01:06:48 | 节目中间，讲 Superhuman 的定价 | 讲了 "a lot of ways to develop pricing"；Superhuman 用了 Van Westendorp 方法 |
 
 Ramanujam 自己的两期不计。
 

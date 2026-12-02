@@ -32,10 +32,10 @@ It answers how to learn what customers want before running out of money, with va
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Shaun Clowes | Why great AI products are all about the…, 2024-12-29, 01:14:23 | Lightning round, first | "particularly the cohort analysis bit" |
-| Itamar Gilad | Becoming evidence-guided, 2023-09-21, 01:07:13 | Lightning round, as "the Lean series" | "there's gold in all these books" |
-| Pete Kazanjy | Founder-led sales, 2022-12-15, 00:09:37 | Mid-episode, describing his own book | Positions Founding Sales as its sequel; not a recommendation |
-| Melanie Perkins | She turned 100+ rejections into a $42B…, 2025-11-02, 00:29:48 | Mid-episode, on fundraising rejections | Counter-example: "We were not the lean startup." |
+| Shaun Clowes | [Why great AI products are all about the…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/shaun-clowes/transcript.md), 2024-12-29, 01:14:23 | Lightning round, first | "particularly the cohort analysis bit" |
+| Itamar Gilad | [Becoming evidence-guided](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/itamar-gilad/transcript.md), 2023-09-21, 01:07:13 | Lightning round, as "the Lean series" | "there's gold in all these books" |
+| Pete Kazanjy | [Founder-led sales](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/pete-kazanjy/transcript.md), 2022-12-15, 00:09:37 | Mid-episode, describing his own book | Positions Founding Sales as its sequel; not a recommendation |
+| Melanie Perkins | [She turned 100+ rejections into a $42B…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/melanie-perkins/transcript.md), 2025-11-02, 00:29:48 | Mid-episode, on fundraising rejections | Counter-example: "We were not the lean startup." |
 | Cameron Adams | Inside Canva: Coaches not managers…, 2024-06-02, 00:30:59 | Mid-episode, on launching late | Canva ignored its "get something out the door" advice |
 
 Eric Ries's own episode (2023-10-29) is not counted. Two of the five transcript mentions are critical, not recommendations.

@@ -32,11 +32,11 @@ It answers why early traction does not carry into the mainstream market, and lay
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Nikhyl Singhal | Building a long and meaningful career, 2023-06-11, 01:12:30 | Lightning round, first of two business books | "how to get your first product on base"; the beachhead idea |
+| Nikhyl Singhal | [Building a long and meaningful career](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nikhyl-singhal/transcript.md), 2023-06-11, 01:12:30 | Lightning round, first of two business books | "how to get your first product on base"; the beachhead idea |
 | Shweta Shrivastava | Product lessons from Waymo, 2023-04-09, 36:58 | Lightning round, with The Innovator's Dilemma | "the two classics in product management" |
-| Emily Kramer | How to build a powerful marketing machine, 2022-09-11, 01:00:41 | Lightning round, among "classic marketing books" | "things that have stood the test of time" |
-| Adam Grenier | When to invest in new acquisition channels, 2022-09-15, 00:38:26 | Mid-episode, on when to invest in new channels | "a great place to start"; early adopters differ from the broad audience |
-| Janna Bastow | Building better roadmaps, 2022-10-16, 47:30 | Mid-episode, on product vision templates | Her vision template is the book's "elevator pitch template" |
+| Emily Kramer | [How to build a powerful marketing machine](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/emily-kramer/transcript.md), 2022-09-11, 01:00:41 | Lightning round, among "classic marketing books" | "things that have stood the test of time" |
+| Adam Grenier | [When to invest in new acquisition channels](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/adam-grenier/transcript.md), 2022-09-15, 00:38:26 | Mid-episode, on when to invest in new channels | "a great place to start"; early adopters differ from the broad audience |
+| Janna Bastow | [Building better roadmaps](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/janna-bastow/transcript.md), 2022-10-16, 47:30 | Mid-episode, on product vision templates | Her vision template is the book's "elevator pitch template" |
 | Jason Cohen | Why your product stopped growing | Show notes only; no quote found | Unknown |
 
 Geoffrey Moore's own episode (2024-01-25) is not counted.

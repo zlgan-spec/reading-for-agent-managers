@@ -32,10 +32,10 @@ It answers what triggers automatic compliance, with six principles: reciprocatio
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Ada Chen Rekhi | Feeling stuck? Here's how to know when…, 2023-04-21, 01:11:20 | Lightning round; calls it "Persuasion" | "a breakdown of what are the different strategies to get people to say yes" |
-| Ethan Smith | The ultimate guide to AEO: How to get…, 2025-09-14, 01:03:30 | Lightning round, second; calls it "Cialdini's Persuasion book" | "frameworks for how to persuade somebody to sign up, buy something" |
-| Kristen Berman | Using behavioral science to improve…, 2022-10-02, 52:17 | Lightning round, second after Predictably Irrational | "a great starter book" for behavioral science; "Many times you read Influence and you change Your Career" |
-| Luc Levesque | Leveraging growth advisors, mastering…, 2023-06-15, 01:11:33 | Lightning round, third | "a golden oldie"; read "many, many times", recommended "from a growth perspective" |
+| Ada Chen Rekhi | [Feeling stuck? Here's how to know when…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ada-chen-rekhi/transcript.md), 2023-04-21, 01:11:20 | Lightning round; calls it "Persuasion" | "a breakdown of what are the different strategies to get people to say yes" |
+| Ethan Smith | [The ultimate guide to AEO: How to get…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ethan-smith/transcript.md), 2025-09-14, 01:03:30 | Lightning round, second; calls it "Cialdini's Persuasion book" | "frameworks for how to persuade somebody to sign up, buy something" |
+| Kristen Berman | [Using behavioral science to improve…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/kristen-berman/transcript.md), 2022-10-02, 52:17 | Lightning round, second after Predictably Irrational | "a great starter book" for behavioral science; "Many times you read Influence and you change Your Career" |
+| Luc Levesque | [Leveraging growth advisors, mastering…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/luc-levesque/transcript.md), 2023-06-15, 01:11:33 | Lightning round, third | "a golden oldie"; read "many, many times", recommended "from a growth perspective" |
 
 Ada Chen Rekhi and Ethan Smith say "Persuasion"; the book is inferred from the author and their description; Pre-Suasion is also possible.
 

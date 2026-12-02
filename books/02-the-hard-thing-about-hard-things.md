@@ -32,10 +32,10 @@ It answers how a CEO keeps making decisions when things are going wrong. The fir
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Anneka Gupta | Becoming more strategic, navigating…, 2024-10-17, 01:04:41 | Lightning round, first of two | "great again about mindset of how to approach hard things" |
-| Dmitry Zlokazov | How Revolut trains world-class PMs: The…, 2025-05-15, 01:04:15 | Lightning round, first of two, before Build | The book he recommends to PMs "most often": "to be a great product manager, someone needs to strive to being a great CEO" |
-| Garrett Lord | Inside the expert network training…, 2025-08-24, 01:04:11 | Lightning round, third after Zero to One and Shoe Dog | "obviously"; calls all three "quite common books" |
-| Matt Mochary | Are your fears giving you terrible advice?, 2023-01-17, 00:15:55 | Mid-episode, right after High Output Management | "Oh my God, there are even more answers." |
+| Anneka Gupta | [Becoming more strategic, navigating…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/anneka-gupta/transcript.md), 2024-10-17, 01:04:41 | Lightning round, first of two | "great again about mindset of how to approach hard things" |
+| Dmitry Zlokazov | [How Revolut trains world-class PMs: The…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/dmitry-zlokazov/transcript.md), 2025-05-15, 01:04:15 | Lightning round, first of two, before Build | The book he recommends to PMs "most often": "to be a great product manager, someone needs to strive to being a great CEO" |
+| Garrett Lord | [Inside the expert network training…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/garrett-lord/transcript.md), 2025-08-24, 01:04:11 | Lightning round, third after Zero to One and Shoe Dog | "obviously"; calls all three "quite common books" |
+| Matt Mochary | [Are your fears giving you terrible advice?](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/matt-mochary/transcript.md), 2023-01-17, 00:15:55 | Mid-episode, right after High Output Management | "Oh my God, there are even more answers." |
 | Jeetu Patel | AI is critical for humanity's survival | Show notes only; no quote found | Unknown |
 
 Ben Horowitz's own episode (2025-09-11) mentions the book only in Lenny's introduction. Not counted.

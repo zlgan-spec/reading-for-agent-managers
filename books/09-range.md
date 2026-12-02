@@ -32,12 +32,12 @@ It answers whether you should specialise early, using research on athletes, scie
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Benjamin Lauzier | How marketplaces win: Liquidity, growth…, 2024-09-29, 01:17:14 | Lightning round, second after Misbehaving | It made him feel "decent at many things" |
-| Bangaly Kaba | Unorthodox frameworks for growing your…, 2024-05-26, 01:32:20 | Lightning round, first | PMs need to be "somewhat deep in a lot of different things" |
-| Farhan Thawar | How Shopify builds a high-intensity…, 2024-12-19, 01:08:10 | Mid-episode, on hiring for curiosity | "one of the hardest books for me to read"; by the end, "I realized that I'm a generalist" |
-| Keith Yandell | Leading with empathy, 2023-02-09, 14:03 | Mid-episode, on leading functions he was not expert in | Given to him for imposter syndrome: "generalists are better than specialists" |
+| Benjamin Lauzier | [How marketplaces win: Liquidity, growth…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/benjamin-lauzier/transcript.md), 2024-09-29, 01:17:14 | Lightning round, second after Misbehaving | It made him feel "decent at many things" |
+| Bangaly Kaba | [Unorthodox frameworks for growing your…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bangaly-kaba/transcript.md), 2024-05-26, 01:32:20 | Lightning round, first | PMs need to be "somewhat deep in a lot of different things" |
+| Farhan Thawar | [How Shopify builds a high-intensity…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/farhan-thawar/transcript.md), 2024-12-19, 01:08:10 | Mid-episode, on hiring for curiosity | "one of the hardest books for me to read"; by the end, "I realized that I'm a generalist" |
+| Keith Yandell | [Leading with empathy](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/keith-yandell/transcript.md), 2023-02-09, 14:03 | Mid-episode, on leading functions he was not expert in | Given to him for imposter syndrome: "generalists are better than specialists" |
 | Chip Conley | Chip Conley episode, 00:35:39 | Mid-episode, on hiring generalists in the AI era | "I think AI is just accelerating this." |
-| Anuj Rathi | The full-stack PM, 2023-12-07, 00:31:36 | Mid-episode | Names it; no reason |
+| Anuj Rathi | [The full-stack PM](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/anuj-rathi/transcript.md), 2023-12-07, 00:31:36 | Mid-episode | Names it; no reason |
 
 Quotes checked against transcripts, not audio. For Chip Conley, the archive's title and date belong to another episode; the guest is identified by speaker label and content.
 

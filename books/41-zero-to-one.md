@@ -32,10 +32,10 @@ It asks how to build something new, and answers with secrets, monopoly over comp
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Brendan Foody | Why experts writing AI evals is…, 2025-09-18, 01:03:31 | Lightning round, second after High Output Management | "of course is a classic"; no reason |
-| Garrett Lord | Inside the expert network training…, 2025-08-24, 01:04:11 | Lightning round, first | Read it when he started the company |
+| Brendan Foody | [Why experts writing AI evals is…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/brendan-foody/transcript.md), 2025-09-18, 01:03:31 | Lightning round, second after High Output Management | "of course is a classic"; no reason |
+| Garrett Lord | [Inside the expert network training…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/garrett-lord/transcript.md), 2025-08-24, 01:04:11 | Lightning round, first | Read it when he started the company |
 | Gibson Biddle | Gibson Biddle episode, 09:05 | Mid-episode, on customer delight | The entrepreneur's job is "to find out something that's 10X better" |
-| Nabeel S. Qureshi | How Palantir built the ultimate founder…, 2025-05-11, 00:16:29 | Mid-episode, on why Palantir avoided titles | Not a recommendation: cites its argument on titles |
+| Nabeel S. Qureshi | [How Palantir built the ultimate founder…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nabeel-s-qureshi/transcript.md), 2025-05-11, 00:16:29 | Mid-episode, on why Palantir avoided titles | Not a recommendation: cites its argument on titles |
 
 Quotes checked against transcripts, not audio. For Gibson Biddle, the archive's title and date belong to another episode; he is identified by speaker label and content.
 

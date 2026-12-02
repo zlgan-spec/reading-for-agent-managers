@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 29-the-goal.md
-source_sha256: 64fac524475f637ebdb4e7f07423d9a15ef0aaa5503ed578f17373690c82aafa
+source_sha256: 2c4484ec36ffa34917d6fe030d7c6f380caceb118fecf4ba479402877c36f5fa
 ---
 
 # The Goal
@@ -35,11 +35,11 @@ Eliyahu M. Goldratt & Jeff Cox · 小说 · 5 位嘉宾提及 · 中文版：《
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Casey Winters | How to sell your ideas and rise within…, 2022-07-21, 01:13:23 | 闪电轮，第一本；后来一期节目中间也提过（2023-04-14, 37:36） | "explains how my brain works, pretty well" |
-| Pete Kazanjy | Founder-led sales, 2022-12-15, 00:55:33 | 闪电轮，第一本；启发他创办 Atrium 的两本书之一 | "Sales organizations are just revenue factories"；系统思维 "in a way that's not a textbook" |
+| Casey Winters | [How to sell your ideas and rise within…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/casey-winters/transcript.md), 2022-07-21, 01:13:23 | 闪电轮，第一本；后来一期节目中间也提过（2023-04-14, 37:36） | "explains how my brain works, pretty well" |
+| Pete Kazanjy | [Founder-led sales](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/pete-kazanjy/transcript.md), 2022-12-15, 00:55:33 | 闪电轮，第一本；启发他创办 Atrium 的两本书之一 | "Sales organizations are just revenue factories"；系统思维 "in a way that's not a textbook" |
 | Vijay Iyengar | An inside look at Mixpanel’s product…, 2023-01-26, 42:02 | 闪电轮，商业选择 | "written in this fast-paced thriller model"；讲 "the theory of constraints" |
-| Will Larson | The engineering mindset, 2024-01-07, 00:25:56 | 节目中间，一份战略书单 | 把 The Phoenix Project 称为 "a modern rewrite of The Goal"；没有直接推荐 |
-| Mike Krieger | Anthropic's CPO on what comes next, 2025-06-05, 00:13:54 | 节目中间，讲 AI 写出的代码暴露出新的瓶颈 | 用它解释瓶颈；不是推荐 |
+| Will Larson | [The engineering mindset](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/will-larson/transcript.md), 2024-01-07, 00:25:56 | 节目中间，一份战略书单 | 把 The Phoenix Project 称为 "a modern rewrite of The Goal"；没有直接推荐 |
+| Mike Krieger | [Anthropic's CPO on what comes next](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/mike-krieger/transcript.md), 2025-06-05, 00:13:54 | 节目中间，讲 AI 写出的代码暴露出新的瓶颈 | 用它解释瓶颈；不是推荐 |
 
 引文对照逐字稿核对，未对照音频。
 

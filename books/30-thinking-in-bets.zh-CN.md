@@ -8,7 +8,7 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 30-thinking-in-bets.md
-source_sha256: a44b05b1181c3a3e81f06847359582ecc8a245aaab5ffec5d9026402502ff8ea
+source_sha256: 5dd6b1528bd18b733006d90c695bdf7719e9e47f7275e8dba8409eec57a05596
 ---
 
 # Thinking in Bets
@@ -35,9 +35,9 @@ Duke 曾是扑克冠军。她认为，判断决策应该看做决定时的概率
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Maggie Crowley | Mastering product strategy and growing as…, 2023-11-05, 01:15:27 | 闪电轮，第二本 | "Coming back to the point about being able to make bets" |
-| Patrick Campbell | 10 lessons on bootstrapping a $200m…, 2023-02-19, 01:05:26 | 闪电轮，在 High Output Management 之后 | "a good book to share with people so that they can think about things and get on board with that" |
-| Stewart Butterfield | Mental models for building products…, 2025-11-20, 01:14:52 | 节目中间，被问到创始人该坚持还是转向 | "you have to really be coldly rational" |
+| Maggie Crowley | [Mastering product strategy and growing as…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/maggie-crowley/transcript.md), 2023-11-05, 01:15:27 | 闪电轮，第二本 | "Coming back to the point about being able to make bets" |
+| Patrick Campbell | [10 lessons on bootstrapping a $200m…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/patrick-campbell/transcript.md), 2023-02-19, 01:05:26 | 闪电轮，在 High Output Management 之后 | "a good book to share with people so that they can think about things and get on board with that" |
+| Stewart Butterfield | [Mental models for building products…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/stewart-butterfield/transcript.md), 2025-11-20, 01:14:52 | 节目中间，被问到创始人该坚持还是转向 | "you have to really be coldly rational" |
 
 Annie Duke 自己的那一期不计。引文对照逐字稿核对，未对照音频。
 

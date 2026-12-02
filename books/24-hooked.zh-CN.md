@@ -8,7 +8,7 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 24-hooked.md
-source_sha256: ae7764224101f74f39662121b64519497e852bae9db45238b4b782708c5c5456
+source_sha256: 2027f0f1d33c7f08192aa092fd8cd5e2db7fa00d966f92e6b2be28e70c1977be
 ---
 
 # Hooked
@@ -35,10 +35,10 @@ Eyal 的钩子模型解释产品如何变成习惯：触发、行动、变化奖
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Ravi Mehta | How to build your product strategy stack, 2023-01-19, 01:15:42 | 闪电轮，第一本，在 Working Backwards 之前 | "such an effective model for thinking about how to create products that are engaging" |
-| Sean Ellis | The original growth hacker reveals his…, 2024-09-05, 01:35:20 | 闪电轮；更早在节目中间（00:19:14），他用书里的投入步骤解释产品市场契合问卷的回答 | "I recommend that always" |
-| Gia Laudi | Customer-led growth, 2022-09-29, 01:00:23 | 闪电轮，营销类书，排在 Obviously Awesome 之后的第二本 | "That one was great too"；未给出理由 |
-| Annie Pearl | Behind the scenes of Calendly’s rapid…, 2023-02-26, 00:58:20 | 闪电轮，三本中的第三本 | 未给出理由 |
+| Ravi Mehta | [How to build your product strategy stack](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ravi-mehta/transcript.md), 2023-01-19, 01:15:42 | 闪电轮，第一本，在 Working Backwards 之前 | "such an effective model for thinking about how to create products that are engaging" |
+| Sean Ellis | [The original growth hacker reveals his…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/sean-ellis/transcript.md), 2024-09-05, 01:35:20 | 闪电轮；更早在节目中间（00:19:14），他用书里的投入步骤解释产品市场契合问卷的回答 | "I recommend that always" |
+| Gia Laudi | [Customer-led growth](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/gia-laudi/transcript.md), 2022-09-29, 01:00:23 | 闪电轮，营销类书，排在 Obviously Awesome 之后的第二本 | "That one was great too"；未给出理由 |
+| Annie Pearl | [Behind the scenes of Calendly’s rapid…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/annie-pearl/transcript.md), 2023-02-26, 00:58:20 | 闪电轮，三本中的第三本 | 未给出理由 |
 
 Nir Eyal 自己的那一期不计。逐字稿把 Sean Ellis 的那句写成 "Muriel's Hooked"。引文对照逐字稿核对，未对照音频。
 

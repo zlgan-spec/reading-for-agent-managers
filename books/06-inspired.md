@@ -32,10 +32,10 @@ It answers how strong tech companies decide what to build, and covers roles, dis
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Christine Itwaru | Understanding the role of product ops, 2023-02-16, 00:57:28 | Lightning round, first of three | "one of the reasons I really fell in love with the product" |
-| Shaun Clowes | Why great AI products are all about the…, 2024-12-29, 01:14:23 | Lightning round, second after The Lean Startup | "an oldie but a goodie"; "a lot of the key lessons of product management" |
-| Itamar Gilad | Becoming evidence-guided, 2023-09-21, 01:07:13 | Lightning round, as the SVPG series | "every product manager should read them" |
-| Christian Idiodi | The essence of product management, 2023-12-21, 01:22:59 | Lightning round; Idiodi is an SVPG partner | Names SVPG's own books; no reason |
+| Christine Itwaru | [Understanding the role of product ops](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/christine-itwaru/transcript.md), 2023-02-16, 00:57:28 | Lightning round, first of three | "one of the reasons I really fell in love with the product" |
+| Shaun Clowes | [Why great AI products are all about the…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/shaun-clowes/transcript.md), 2024-12-29, 01:14:23 | Lightning round, second after The Lean Startup | "an oldie but a goodie"; "a lot of the key lessons of product management" |
+| Itamar Gilad | [Becoming evidence-guided](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/itamar-gilad/transcript.md), 2023-09-21, 01:07:13 | Lightning round, as the SVPG series | "every product manager should read them" |
+| Christian Idiodi | [The essence of product management](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/christian-idiodi/transcript.md), 2023-12-21, 01:22:59 | Lightning round; Idiodi is an SVPG partner | Names SVPG's own books; no reason |
 
 Marty Cagan's own episodes are not counted.
 

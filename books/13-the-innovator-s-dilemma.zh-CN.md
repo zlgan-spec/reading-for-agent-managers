@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 13-the-innovator-s-dilemma.md
-source_sha256: fd513e47c0d5009041a943478c5baa65220aee3921cc02ebfd570820547f502c
+source_sha256: 946e46005b082cc702fc757c7df41a3c604958c6a93164c7683681ec69bd0f6a
 ---
 
 # The Innovator’s Dilemma
@@ -35,11 +35,11 @@ Christensen 说明，经营得好的公司也会失败，而且往往是因为�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Ken Norton | How to unlock your product leadership…, 2022-07-24, 01:08:55 | 闪电轮，第二本 | "my number one favorite book for product managers and product leaders" |
-| Noah Weiss | The 10 traits of great PMs, AI, and…, 2023-07-23, 01:17:27 | 闪电轮，第一本 | 无论你在大公司里 "you're suffering it"，还是在进攻在位者，都有用 |
+| Ken Norton | [How to unlock your product leadership…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ken-norton/transcript.md), 2022-07-24, 01:08:55 | 闪电轮，第二本 | "my number one favorite book for product managers and product leaders" |
+| Noah Weiss | [The 10 traits of great PMs, AI, and…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/noah-weiss/transcript.md), 2023-07-23, 01:17:27 | 闪电轮，第一本 | 无论你在大公司里 "you're suffering it"，还是在进攻在位者，都有用 |
 | Shweta Shrivastava | Product lessons from Waymo, 2023-04-09, 36:58 | 闪电轮，与 Crossing the Chasm 一起 | "the two classics in product management" |
 | Sanchan Saxena | Sanchan Saxena episode, 00:58:33 | 闪电轮，与 Little Bets 一起 | "highly recommend everybody reading those" |
-| Richard Rumelt | Good Strategy, Bad Strategy, 2024-01-21, 01:34:15 | 闪电轮；Rumelt 本人 | "always solid" |
+| Richard Rumelt | [Good Strategy, Bad Strategy](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/richard-rumelt/transcript.md), 2024-01-21, 01:34:15 | 闪电轮；Rumelt 本人 | "always solid" |
 | Jeetu Patel | AI is critical for humanity's survival | 仅节目简介；未找到引文 | 未知 |
 
 引文对照逐字稿核对，未对照音频。Sanchan Saxena 那一期，档案里的标题和日期属于另一期；嘉宾按说话人标签和内容认定。

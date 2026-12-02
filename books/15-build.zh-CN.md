@@ -8,7 +8,7 @@ body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 15-build.md
-source_sha256: 7093b91e2d15db5193bbfe204aa37e32c6e5613c9a3e32b4047397caefab3549
+source_sha256: 75a0895854609dcf5c3ed9e60b3e1ffbfbb61052237964f0887d84835ed9a246
 ---
 
 # Build
@@ -35,11 +35,11 @@ Fadell 从做 iPod、iPhone 和 Nest 得来的建议，分成六个部分，大�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Scott Belsky | Lessons on product sense, AI, the first…, 2023-05-18, 00:55:19 | 闪电轮，第一本 | "chock-full of wisdom" |
-| David Singleton | Building a culture of excellence, 2023-05-04, 01:22:17 | 闪电轮，排在 High Output Management 之后的第二本 | 讲 "being meticulous in our craft" |
-| Dmitry Zlokazov | How Revolut trains world-class PMs: The…, 2025-05-15, 01:04:15 | 闪电轮，第二本 | "it's not easy to build hardware" |
-| Marty Cagan | Product management theater, 2024-03-10, 01:18:15 | 闪电轮 | "he's describing the product model, but for hardware devices" |
-| Noam Lovinsky | The happiness and pain of product…, 2024-03-17, 01:04:06 | 闪电轮，他只选这一本；他的妻子参与合写 | "how many times he met failure before he made discoveries" |
+| Scott Belsky | [Lessons on product sense, AI, the first…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/scott-belsky/transcript.md), 2023-05-18, 00:55:19 | 闪电轮，第一本 | "chock-full of wisdom" |
+| David Singleton | [Building a culture of excellence](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/david-singleton/transcript.md), 2023-05-04, 01:22:17 | 闪电轮，排在 High Output Management 之后的第二本 | 讲 "being meticulous in our craft" |
+| Dmitry Zlokazov | [How Revolut trains world-class PMs: The…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/dmitry-zlokazov/transcript.md), 2025-05-15, 01:04:15 | 闪电轮，第二本 | "it's not easy to build hardware" |
+| Marty Cagan | [Product management theater](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/marty-cagan/transcript.md), 2024-03-10, 01:18:15 | 闪电轮 | "he's describing the product model, but for hardware devices" |
+| Noam Lovinsky | [The happiness and pain of product…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/noam-lovinsky/transcript.md), 2024-03-17, 01:04:06 | 闪电轮，他只选这一本；他的妻子参与合写 | "how many times he met failure before he made discoveries" |
 | Oji and Ezinne Udezue | How AI is reshaping the product role | 仅节目简介；未找到引文 | 未知 |
 
 档案里有两个内容相同的 Marty Cagan 文件夹；节目按开场认定，开场提到了 TRANSFORMED。

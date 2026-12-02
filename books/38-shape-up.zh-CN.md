@@ -8,7 +8,7 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 38-shape-up.md
-source_sha256: c31153f4673832a4ccc14e757a130f6748de0b958916d970aadd198ce88df24a
+source_sha256: 1cc2210d1f6da6461d09942e355b1187fd6d374137032147818b9d7838c16d85
 ---
 
 # Shape Up
@@ -37,7 +37,7 @@ Basecamp 的产品方法：先把工作塑形再承诺，以固定的六周周�
 |---|---|---|---|
 | Bob Moesta | How to find work you love, 2025-02-23, 00:59:19 | 闪电轮，两本中的第一本 | "it's phenomenal"；未给出理由 |
 | Vijay Iyengar | An inside look at Mixpanel’s product…, 2023-01-26, 26:52 | 节目中间，讲估算为何失败；29:32 再次提到 | "appetite overestimates"：把时间盒当作规划的输入，而不是输出 |
-| Jason Fried | Jason Fried challenges your thinking on…, 2023-12-17, 00:33:36 | 节目中间，00:35:00 再次提到；Basecamp 联合创始人在讲自己公司的方法 | 不是独立推荐：胃口、"six week max, small teams"、事先塑形 |
+| Jason Fried | [Jason Fried challenges your thinking on…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jason-fried/transcript.md), 2023-12-17, 00:33:36 | 节目中间，00:35:00 再次提到；Basecamp 联合创始人在讲自己公司的方法 | 不是独立推荐：胃口、"six week max, small teams"、事先塑形 |
 
 Ryan Singer 自己的那一期不计。Lenny 也在 Daniel Lereya 那一期提起过它。
 

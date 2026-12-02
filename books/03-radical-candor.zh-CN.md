@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 03-radical-candor.md
-source_sha256: f3e1e35e6c175fed63222ad8dc4c84f07c958d3c335ba561e27ba286c8347eb8
+source_sha256: 69b4c6cc78189a82670b10bb942e66293c8526f89fc466090769c96712c35f95
 ---
 
 # Radical Candor
@@ -35,12 +35,12 @@ Scott 给上司的规则：同时做到真正关心，和直接挑战。没有�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Barbra Gago | Category creation and brand building, 2022-10-27, 51:41 | 闪电轮，三本中的第一本 | "really good for management and best practices around giving feedback" |
-| Claire Butler | An inside look at Figma’s unique GTM…, 2023-09-07, 01:25:44 | 闪电轮，与 Dare to Lead 一起 | 她给新经理的第一本书："the first two I start with, because they're so good" |
-| Noah Weiss | The 10 traits of great PMs, AI, and…, 2023-07-23, 01:17:47 | 闪电轮，面向转入管理的人 | "worth everyone reading"；也适合做 "soft influence" 的产品经理 |
-| Alisa Cohn | Scripts for navigating difficult…, 2025-01-05, 01:17:33 | 闪电轮，三本中的第一本 | "one I recommend a lot to people"；没有细节 |
-| Kenneth Berger | Why not asking for what you want is…, 2024-05-19, 01:06:03 | 节目后段，讲开口要自己想要的东西 | "challenging directly, but caring personally is very much aligned with what I'm talking about" |
-| Maya Prohovnik | Building Anchor, selling to Spotify…, 2023-09-28, 00:49:05 | 节目中间，被问到带团队的框架 | "The big one for me"；她的团队 "every day" 都会听到它 |
+| Barbra Gago | [Category creation and brand building](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/barbra-gago/transcript.md), 2022-10-27, 51:41 | 闪电轮，三本中的第一本 | "really good for management and best practices around giving feedback" |
+| Claire Butler | [An inside look at Figma’s unique GTM…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/claire-butler/transcript.md), 2023-09-07, 01:25:44 | 闪电轮，与 Dare to Lead 一起 | 她给新经理的第一本书："the first two I start with, because they're so good" |
+| Noah Weiss | [The 10 traits of great PMs, AI, and…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/noah-weiss/transcript.md), 2023-07-23, 01:17:47 | 闪电轮，面向转入管理的人 | "worth everyone reading"；也适合做 "soft influence" 的产品经理 |
+| Alisa Cohn | [Scripts for navigating difficult…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/alisa-cohn/transcript.md), 2025-01-05, 01:17:33 | 闪电轮，三本中的第一本 | "one I recommend a lot to people"；没有细节 |
+| Kenneth Berger | [Why not asking for what you want is…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/kenneth-berger/transcript.md), 2024-05-19, 01:06:03 | 节目后段，讲开口要自己想要的东西 | "challenging directly, but caring personally is very much aligned with what I'm talking about" |
+| Maya Prohovnik | [Building Anchor, selling to Spotify…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/maya-prohovnik/transcript.md), 2023-09-28, 00:49:05 | 节目中间，被问到带团队的框架 | "The big one for me"；她的团队 "every day" 都会听到它 |
 
 Lenny 自己在几期节目里提到这本书（Ada Chen Rekhi、Anneka Gupta、Shaun Clowes 等）。不计。Kim Scott 自己的那一期不计。
 

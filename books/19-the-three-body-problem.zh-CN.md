@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 19-the-three-body-problem.md
-source_sha256: 2a58d2b88a753df7106217e3268aaf1d53e1543b99f84e0f8a048691bfc0dcd6
+source_sha256: dfa709dba0c396de6592c73cc9762e569f937eb7b24f4b9bf4eeca886e29182d
 ---
 
 # The Three-Body Problem
@@ -36,9 +36,9 @@ Liu Cixin · 小说 · 6 位嘉宾提及 · 中文版：《三体》
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
 | Kiriti Badam | Why most AI products fail: Lessons from…, 2026-01-11, 01:16:55 | 闪电轮；Kiriti Badam | "how much important or valuable abstract science is to human progress" |
-| Howie Liu | How we restructured Airtable's entire…, 2025-08-31, 01:30:09 | 闪电轮，作为让头脑重置的小说 | "it's a mind-expanding book" |
-| Ayo Omojola | Frameworks for product differentiation…, 2023-05-14, 47:17 | 闪电轮，三本中的第一本 | 未给出理由 |
-| Camille Hearst | Monetizing passions, scaling…, 2023-08-20, 00:56:46 | 闪电轮，三本中的第一本 | 未给出理由 |
+| Howie Liu | [How we restructured Airtable's entire…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/howie-liu/transcript.md), 2025-08-31, 01:30:09 | 闪电轮，作为让头脑重置的小说 | "it's a mind-expanding book" |
+| Ayo Omojola | [Frameworks for product differentiation…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ayo-omojola/transcript.md), 2023-05-14, 47:17 | 闪电轮，三本中的第一本 | 未给出理由 |
+| Camille Hearst | [Monetizing passions, scaling…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/camille-hearst/transcript.md), 2023-08-20, 00:56:46 | 闪电轮，三本中的第一本 | 未给出理由 |
 
 Lenny 在几期节目里点过它（Hila Qu、Kayvon Beykpour、Tom Conrad 等）。不计。
 

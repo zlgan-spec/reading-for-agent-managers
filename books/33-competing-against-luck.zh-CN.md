@@ -8,7 +8,7 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 33-competing-against-luck.md
-source_sha256: fec9a4f1b781613621b0d05110b5f140be850c1c2aceaf6fb110720860c0d0c5
+source_sha256: eaf9ab1fda63f553664c84d5a54c2c9de0292cfed0dabd6103bddfa2ec6d69a1
 ---
 
 # Competing Against Luck
@@ -35,10 +35,10 @@ Christensen 的待办任务理论：客户“雇用”一个产品来完成一�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Bret Taylor | He saved OpenAI, invented the “Like”…, 2025-07-31, 01:21:59 | 闪电轮，他只选这一本；说大多数商业书 "should be like an article" | "a really good framework for thinking about delivering value with your products" |
-| Robby Stein | Inside Google's AI turnaround: AI Mode…, 2025-10-10, 01:15:11 | 闪电轮，与 The Design of Everyday Things 一起；节目中间 00:36:42 和 00:52:08 也提过 | 做 "a student of causation"；把用户想成 "as hiring you to do something for them" |
-| Ryan Singer | A better way to plan, build, and ship…, 2025-03-30, 01:41:15 | 节目中间，被问到待办任务方面的书；他首选 Demand-Side Sales 101 | "a really good intro"，讲 "the general spirit of Jobs-to-be-Done" |
-| Bob Moesta | How to find work you love, 2025-02-23, 00:48:34 | 节目中间，解释他的方法和 Christensen 有何不同 | 不是推荐：他参与写过这本书；"Some of the clients in there are my clients" |
+| Bret Taylor | [He saved OpenAI, invented the “Like”…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bret-taylor/transcript.md), 2025-07-31, 01:21:59 | 闪电轮，他只选这一本；说大多数商业书 "should be like an article" | "a really good framework for thinking about delivering value with your products" |
+| Robby Stein | [Inside Google's AI turnaround: AI Mode…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/robby-stein/transcript.md), 2025-10-10, 01:15:11 | 闪电轮，与 The Design of Everyday Things 一起；节目中间 00:36:42 和 00:52:08 也提过 | 做 "a student of causation"；把用户想成 "as hiring you to do something for them" |
+| Ryan Singer | [A better way to plan, build, and ship…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ryan-singer/transcript.md), 2025-03-30, 01:41:15 | 节目中间，被问到待办任务方面的书；他首选 Demand-Side Sales 101 | "a really good intro"，讲 "the general spirit of Jobs-to-be-Done" |
+| Bob Moesta | [How to find work you love](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bob-moesta/transcript.md), 2025-02-23, 00:48:34 | 节目中间，解释他的方法和 Christensen 有何不同 | 不是推荐：他参与写过这本书；"Some of the clients in there are my clients" |
 
 引文对照逐字稿核对，未对照音频。
 

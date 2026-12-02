@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 28-switch.md
-source_sha256: 479c946093566348daad4a1edde018d2c7e2c0e88a9ff358854d63848280bcaa
+source_sha256: 9482094d05c055580f1b50a448f407a7f2e088b84a27c2db8fc94d3edfda40e8
 ---
 
 # Switch
@@ -35,10 +35,10 @@ Chip Heath & Dan Heath · 管理 · 5 位嘉宾提及 · 中文版：《瞬变�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Shishir Mehrotra | The rituals of great teams, 2022-08-14, 01:24:40 | 闪电轮；节目中间也提过（00:42:24），讲形成团队仪式 | "if I could recommend five books, this would take two slots on the list"；解释了骑手、大象和路 |
+| Shishir Mehrotra | [The rituals of great teams](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/shishir-mehrotra/transcript.md), 2022-08-14, 01:24:40 | 闪电轮；节目中间也提过（00:42:24），讲形成团队仪式 | "if I could recommend five books, this would take two slots on the list"；解释了骑手、大象和路 |
 | Yuhki Yamashita | An inside look at how Figma builds product, 2023-01-08, 01:04:02 | 闪电轮，第一本；是 Shishir 推荐给他的 | "how to affect organizational change" |
-| Tamar Yehoshua | Lessons in product leadership and AI…, 2024-09-26, 01:09:29 | 闪电轮，第一本；她刚到 Slack 时 Shishir 推荐过 | "how do you set a path for people to follow"；"it just changes how you think in organizations to affect change" |
-| Graham Weaver | How to break out of autopilot and create…, 2025-01-16, 01:01:24 | 节目中间，被问到何时该放弃一件事 | 引用书中的句子 "Scale your bright spots. Find what's working and do more of that." |
+| Tamar Yehoshua | [Lessons in product leadership and AI…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tamar-yehoshua/transcript.md), 2024-09-26, 01:09:29 | 闪电轮，第一本；她刚到 Slack 时 Shishir 推荐过 | "how do you set a path for people to follow"；"it just changes how you think in organizations to affect change" |
+| Graham Weaver | [How to break out of autopilot and create…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/graham-weaver/transcript.md), 2025-01-16, 01:01:24 | 节目中间，被问到何时该放弃一件事 | 引用书中的句子 "Scale your bright spots. Find what's working and do more of that." |
 
 引文对照逐字稿核对，未对照音频。档案把 Shishir Mehrotra 讲骑手的那句里的 rider 写成了 "writer"。
 

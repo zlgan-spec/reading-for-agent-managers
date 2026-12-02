@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 22-good-to-great.md
-source_sha256: 9ce24162957c3280a688b3136119eff0e361a3dc0e749f06d2c897729d00aec1
+source_sha256: 4d1bda20d50ea0e98a25acfc090cc1ed175f0f6d024da249bec59a6be0036203
 ---
 
 # Good to Great
@@ -35,9 +35,9 @@ Collins 把从好业绩跃升到卓越的公司，和同行业里没有跃升的
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Bill Carr | Unpacking Amazon’s unique ways of working, 2023-11-02, 01:26:23 | 闪电轮，第一本；节目中间也提过（00:56:58），讲 Jeff Bezos 和 S-Team 读过它 | "the single most influential and effective management book for our company"；它帮助 Amazon "codify our growth flywheel" |
-| Jason Droege | Scale AI CEO on Meta's $14B deal, scaling…, 2025-10-09, 01:15:54 | 闪电轮，在两本心理学书之后的商业选择 | "it's pretty much right"；"not a lot's changed, but we keep acting like everything's changed" |
-| Annie Pearl | Behind the scenes of Calendly’s rapid…, 2023-02-26, 00:58:20 | 闪电轮，三本中的第二本 | 未给出理由 |
+| Bill Carr | [Unpacking Amazon’s unique ways of working](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bill-carr/transcript.md), 2023-11-02, 01:26:23 | 闪电轮，第一本；节目中间也提过（00:56:58），讲 Jeff Bezos 和 S-Team 读过它 | "the single most influential and effective management book for our company"；它帮助 Amazon "codify our growth flywheel" |
+| Jason Droege | [Scale AI CEO on Meta's $14B deal, scaling…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jason-droege/transcript.md), 2025-10-09, 01:15:54 | 闪电轮，在两本心理学书之后的商业选择 | "it's pretty much right"；"not a lot's changed, but we keep acting like everything's changed" |
+| Annie Pearl | [Behind the scenes of Calendly’s rapid…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/annie-pearl/transcript.md), 2023-02-26, 00:58:20 | 闪电轮，三本中的第二本 | 未给出理由 |
 | Inbal Shani | The future of AI in software development, 2023-12-01, 46:32 | 闪电轮，称为 "The Flywheel from Good to Great" | 未给出理由 |
 
 主持人：在 Kunal Shah 那一期（2024-03-24, 00:17:02），Lenny 回忆起书里的 "level five leadership"。这不是嘉宾推荐。

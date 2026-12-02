@@ -32,9 +32,9 @@ It asks why some companies make the leap and most don't. Its best-known ideas ar
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Bill Carr | Unpacking Amazon’s unique ways of working, 2023-11-02, 01:26:23 | Lightning round, first; also mid-episode (00:56:58) on Jeff Bezos and the S-Team reading it | "the single most influential and effective management book for our company"; it helped Amazon "codify our growth flywheel" |
-| Jason Droege | Scale AI CEO on Meta's $14B deal, scaling…, 2025-10-09, 01:15:54 | Lightning round, business pick after two psychology books | "it's pretty much right"; "not a lot's changed, but we keep acting like everything's changed" |
-| Annie Pearl | Behind the scenes of Calendly’s rapid…, 2023-02-26, 00:58:20 | Lightning round, second of three | None |
+| Bill Carr | [Unpacking Amazon’s unique ways of working](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bill-carr/transcript.md), 2023-11-02, 01:26:23 | Lightning round, first; also mid-episode (00:56:58) on Jeff Bezos and the S-Team reading it | "the single most influential and effective management book for our company"; it helped Amazon "codify our growth flywheel" |
+| Jason Droege | [Scale AI CEO on Meta's $14B deal, scaling…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jason-droege/transcript.md), 2025-10-09, 01:15:54 | Lightning round, business pick after two psychology books | "it's pretty much right"; "not a lot's changed, but we keep acting like everything's changed" |
+| Annie Pearl | [Behind the scenes of Calendly’s rapid…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/annie-pearl/transcript.md), 2023-02-26, 00:58:20 | Lightning round, second of three | None |
 | Inbal Shani | The future of AI in software development, 2023-12-01, 46:32 | Lightning round, named as "The Flywheel from Good to Great" | None |
 
 Host: in Kunal Shah's episode (2024-03-24, 00:17:02) Lenny recalls its "level five leadership". Not a guest recommendation.

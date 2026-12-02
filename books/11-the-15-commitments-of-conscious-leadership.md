@@ -32,13 +32,13 @@ It answers how leaders can stop blaming and take full responsibility. The commit
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| John Mark Nickels | Conscious leadership: Unlocking vision…, 2024-10-06, 01:07:41 | Lightning round, first; the authors were his coaches | "the best one" for soft skills |
-| Jonny Miller | Managing nerves, anxiety, and burnout, 2024-01-28, 01:04:53 | Lightning round, second | "the best leadership book that I've come across" |
-| Ken Norton | How to unlock your product leadership…, 2022-07-24, 01:08:55 | Lightning round; also mid-episode (00:42:26) | "fantastic"; much is free on the authors' website |
-| Rachel Lockett | A guide to difficult conversations…, 2025-11-23, 01:42:16 | Lightning round; also mid-episode (01:22:56) | Taking "a hundred percent responsibility" |
-| Kenneth Berger | Why not asking for what you want is…, 2024-05-19, 01:07:02 | End of lightning-round book list | "some direction" that most self-help lacks |
-| Drew Houston | Behind the founder, 2025-01-09, 01:41:47 | Mid-episode, on owning things; calls it "Principles" | "it has really helped me on that front" |
-| Paige Costello | How to ask the right questions, project…, 2023-07-09, 00:35:02 | Mid-episode; every new employee at her company receives it | "For me at least, it was transformational" |
+| John Mark Nickels | [Conscious leadership: Unlocking vision…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/john-mark-nickels/transcript.md), 2024-10-06, 01:07:41 | Lightning round, first; the authors were his coaches | "the best one" for soft skills |
+| Jonny Miller | [Managing nerves, anxiety, and burnout](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jonny-miller/transcript.md), 2024-01-28, 01:04:53 | Lightning round, second | "the best leadership book that I've come across" |
+| Ken Norton | [How to unlock your product leadership…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ken-norton/transcript.md), 2022-07-24, 01:08:55 | Lightning round; also mid-episode (00:42:26) | "fantastic"; much is free on the authors' website |
+| Rachel Lockett | [A guide to difficult conversations…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/rachel-lockett/transcript.md), 2025-11-23, 01:42:16 | Lightning round; also mid-episode (01:22:56) | Taking "a hundred percent responsibility" |
+| Kenneth Berger | [Why not asking for what you want is…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/kenneth-berger/transcript.md), 2024-05-19, 01:07:02 | End of lightning-round book list | "some direction" that most self-help lacks |
+| Drew Houston | [Behind the founder](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/drew-houston/transcript.md), 2025-01-09, 01:41:47 | Mid-episode, on owning things; calls it "Principles" | "it has really helped me on that front" |
+| Paige Costello | [How to ask the right questions, project…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/paige-costello/transcript.md), 2023-07-09, 00:35:02 | Mid-episode; every new employee at her company receives it | "For me at least, it was transformational" |
 
 Quotes checked against transcripts, not audio.
 

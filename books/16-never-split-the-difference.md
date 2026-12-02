@@ -32,11 +32,11 @@ It answers how to negotiate when logic alone does not work, chapter by chapter, 
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Evan LaPointe | Improve strategy, influence, and…, 2024-08-11, 02:07:26 | Lightning round, first | "I recommend that book to everybody in the universe." |
-| Carilu Dietrich | How to achieve hypergrowth in your…, 2023-04-30, 00:57:40 | Lightning round, second | Helps "with negotiations at work and with my children" |
-| Jules Walter | Leveraging mentors to uplevel your career, 2023-01-05, 01:07:15 | Lightning round, first | "It's about negotiations." |
-| Sri Batchu | Lessons from scaling Ramp, 2023-06-25, 01:09:32 | Lightning round, first | Useful "for a lot of business decision making generally" |
-| Bob Moesta | How to find work you love, 2025-02-23, 00:27:37 | Mid-episode, first tip for customer interviews | "his book is amazing around it" |
+| Evan LaPointe | [Improve strategy, influence, and…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/evan-lapointe/transcript.md), 2024-08-11, 02:07:26 | Lightning round, first | "I recommend that book to everybody in the universe." |
+| Carilu Dietrich | [How to achieve hypergrowth in your…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/carilu-dietrich/transcript.md), 2023-04-30, 00:57:40 | Lightning round, second | Helps "with negotiations at work and with my children" |
+| Jules Walter | [Leveraging mentors to uplevel your career](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jules-walter/transcript.md), 2023-01-05, 01:07:15 | Lightning round, first | "It's about negotiations." |
+| Sri Batchu | [Lessons from scaling Ramp](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/sri-batchu/transcript.md), 2023-06-25, 01:09:32 | Lightning round, first | Useful "for a lot of business decision making generally" |
+| Bob Moesta | [How to find work you love](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bob-moesta/transcript.md), 2025-02-23, 00:27:37 | Mid-episode, first tip for customer interviews | "his book is amazing around it" |
 
 Quotes checked against transcripts, not audio.
 

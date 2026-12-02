@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 17-shoe-dog.md
-source_sha256: 06d40b06fc4490c8e3320881f940ba50a36e7211cf0f8dafbf861276ec3114ed
+source_sha256: 3014bf7c76c6ac14c16a058cce25f18f6a2dd03f9af29783696dcbca2342e453
 ---
 
 # Shoe Dog
@@ -35,10 +35,10 @@ Nike 的联合创始人讲述公司早期：从以 Blue Ribbon Sports 的名义�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Brendan Foody | Why experts writing AI evals is…, 2025-09-18, 01:03:31 | 闪电轮，排在 High Output Management 和 Zero to One 之后的第三本 | "a really inspirational story" |
-| Garrett Lord | Inside the expert network training…, 2025-08-24, 01:04:11 | 闪电轮，第二本 | "the epitome of starting a company" |
-| Jonathan Becker | The crazy story of landing Uber as a…, 2023-05-12, 01:29:13 | 闪电轮，第二本 | "Fascinating read about taking risk" |
-| Brian Tolkin | Lessons from scaling Uber and Opendoor, 2024-08-04, 01:06:23 | 闪电轮，四本中的第一本 | 未给出理由 |
+| Brendan Foody | [Why experts writing AI evals is…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/brendan-foody/transcript.md), 2025-09-18, 01:03:31 | 闪电轮，排在 High Output Management 和 Zero to One 之后的第三本 | "a really inspirational story" |
+| Garrett Lord | [Inside the expert network training…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/garrett-lord/transcript.md), 2025-08-24, 01:04:11 | 闪电轮，第二本 | "the epitome of starting a company" |
+| Jonathan Becker | [The crazy story of landing Uber as a…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jonathan-becker/transcript.md), 2023-05-12, 01:29:13 | 闪电轮，第二本 | "Fascinating read about taking risk" |
+| Brian Tolkin | [Lessons from scaling Uber and Opendoor](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/brian-tolkin/transcript.md), 2024-08-04, 01:06:23 | 闪电轮，四本中的第一本 | 未给出理由 |
 | Zevi Arnovitz | The non-technical PM's guide to building with Cursor | 仅节目简介；未找到引文 | 未知 |
 
 引文对照逐字稿核对，未对照音频。

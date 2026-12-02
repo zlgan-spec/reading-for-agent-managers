@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 14-7-powers.md
-source_sha256: ba3f0aad5ae1a79d4240e58ee92d664b94702a994678cbadd440923a3684bfd3
+source_sha256: 803289a18e5f6abfc86f4b4b19982380867061f899b8d97bdf5518e239359122
 ---
 
 # 7 Powers
@@ -36,8 +36,8 @@ Helmer 列出持久优势的七个来源：规模经济、网络经济、反定�
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
 | Gustav Söderström | The science of product, big bets, and…, 2023-05-21, 01:16:08 | 闪电轮，第一本，面向做产品的人 | "No strategy framework is right, but having one is better than none." |
-| Jeff Weinstein | Building product at Stripe: craft…, 2024-07-11, 02:23:22 | 闪电轮，第三本 | "it walks through many of the business powers and moats a company can have" |
-| Grant Lee | “Dumbest idea I’ve heard” to $100M ARR…, 2025-11-13, 01:48:49 | 节目后段，给已经找到产品市场契合的创始人的书 | 讲 "how to build a durable business" |
+| Jeff Weinstein | [Building product at Stripe: craft…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jeff-weinstein/transcript.md), 2024-07-11, 02:23:22 | 闪电轮，第三本 | "it walks through many of the business powers and moats a company can have" |
+| Grant Lee | [“Dumbest idea I’ve heard” to $100M ARR…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/grant-lee/transcript.md), 2025-11-13, 01:48:49 | 节目后段，给已经找到产品市场契合的创始人的书 | 讲 "how to build a durable business" |
 
 Hamilton Helmer 自己的那一期不计。
 

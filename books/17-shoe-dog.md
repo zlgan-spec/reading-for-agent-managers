@@ -32,10 +32,10 @@ It answers what the early, uncertain years of a famous company actually felt lik
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Brendan Foody | Why experts writing AI evals is…, 2025-09-18, 01:03:31 | Lightning round, third after High Output Management and Zero to One | "a really inspirational story" |
-| Garrett Lord | Inside the expert network training…, 2025-08-24, 01:04:11 | Lightning round, second | "the epitome of starting a company" |
-| Jonathan Becker | The crazy story of landing Uber as a…, 2023-05-12, 01:29:13 | Lightning round, second | "Fascinating read about taking risk" |
-| Brian Tolkin | Lessons from scaling Uber and Opendoor, 2024-08-04, 01:06:23 | Lightning round, first of four | None given |
+| Brendan Foody | [Why experts writing AI evals is…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/brendan-foody/transcript.md), 2025-09-18, 01:03:31 | Lightning round, third after High Output Management and Zero to One | "a really inspirational story" |
+| Garrett Lord | [Inside the expert network training…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/garrett-lord/transcript.md), 2025-08-24, 01:04:11 | Lightning round, second | "the epitome of starting a company" |
+| Jonathan Becker | [The crazy story of landing Uber as a…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jonathan-becker/transcript.md), 2023-05-12, 01:29:13 | Lightning round, second | "Fascinating read about taking risk" |
+| Brian Tolkin | [Lessons from scaling Uber and Opendoor](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/brian-tolkin/transcript.md), 2024-08-04, 01:06:23 | Lightning round, first of four | None given |
 | Zevi Arnovitz | The non-technical PM's guide to building with Cursor | Show notes only; no quote found | Unknown |
 
 Quotes checked against transcripts, not audio.

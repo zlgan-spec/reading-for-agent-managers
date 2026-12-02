@@ -32,11 +32,11 @@ It answers why everyday objects confuse people and how design can make the right
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Nan Yu | Linear’s secret to building beloved B2B…, 2025-01-30, 01:14:29 | Lightning round, his single top book | Taught him to see "every door that you open" as "a product that somebody designed" |
-| Nick Turley | Inside ChatGPT: The fastest growing…, 2025-08-09, 01:30:04 | Lightning round, with High Output Management | "extremely applicable in AI" |
+| Nan Yu | [Linear’s secret to building beloved B2B…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nan-yu/transcript.md), 2025-01-30, 01:14:29 | Lightning round, his single top book | Taught him to see "every door that you open" as "a product that somebody designed" |
+| Nick Turley | [Inside ChatGPT: The fastest growing…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nick-turley/transcript.md), 2025-08-09, 01:30:04 | Lightning round, with High Output Management | "extremely applicable in AI" |
 | Peter Deng | Peter Deng episode, 01:46:32 | Lightning round, second after Sapiens | "This may seem outdated and old, but I promise you it's not." |
-| Robby Stein | Inside Google's AI turnaround: AI Mode…, 2025-10-10, 01:15:11 | Lightning round; also mid-episode on the door chapter (00:54:54) | Its chapter on doors that do not signal push or pull |
-| Brian Tolkin | Lessons from scaling Uber and Opendoor, 2024-08-04, 01:06:23 | Lightning round, in a list of four | None given |
+| Robby Stein | [Inside Google's AI turnaround: AI Mode…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/robby-stein/transcript.md), 2025-10-10, 01:15:11 | Lightning round; also mid-episode on the door chapter (00:54:54) | Its chapter on doors that do not signal push or pull |
+| Brian Tolkin | [Lessons from scaling Uber and Opendoor](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/brian-tolkin/transcript.md), 2024-08-04, 01:06:23 | Lightning round, in a list of four | None given |
 
 Quotes checked against transcripts, not audio. The archive gives no title or date for Peter Deng's episode.
 

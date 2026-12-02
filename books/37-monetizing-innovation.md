@@ -32,8 +32,8 @@ It answers how to avoid building products nobody pays for: talk willingness to p
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Naomi Ionita | How to price your product, 2023-01-12, 49:56 | Lightning round, first; the author is her friend | "a lot of stories and practical tips"; she gifts it to founders |
-| Rahul Vohra | Superhuman's secret to success, 2025-03-23, 01:06:48 | Mid-episode, on Superhuman's pricing | Covers "a lot of ways to develop pricing"; Superhuman used the Van Westendorp method |
+| Naomi Ionita | [How to price your product](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/naomi-ionita/transcript.md), 2023-01-12, 49:56 | Lightning round, first; the author is her friend | "a lot of stories and practical tips"; she gifts it to founders |
+| Rahul Vohra | [Superhuman's secret to success](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/rahul-vohra/transcript.md), 2025-03-23, 01:06:48 | Mid-episode, on Superhuman's pricing | Covers "a lot of ways to develop pricing"; Superhuman used the Van Westendorp method |
 
 Ramanujam's own two episodes are not counted.
 

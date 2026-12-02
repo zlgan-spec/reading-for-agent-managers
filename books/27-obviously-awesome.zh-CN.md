@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 27-obviously-awesome.md
-source_sha256: e8a710ca46c70c8058840625d34aa1aecd60ba1b5286c28662c57dcf356fc2d1
+source_sha256: ba119e55a3eafd0649323674a7c5bce45f48f47dd895e8c8c5a7272f095e42fa
 ---
 
 # Obviously Awesome
@@ -35,10 +35,10 @@ Dunford 一步步讲如何给产品定位，让客户明白它是什么、为什
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Camille Ricketts | How Notion leveraged community to build a…, 2022-12-11, 01:01:57 | 闪电轮，第一本 | "If you're looking to position your company"；"it is a step-by-step guide"；"like 100 pages long" |
-| Gia Laudi | Customer-led growth, 2022-09-29, 00:59:58 | 闪电轮，营销类书，第一本 | "It's kind of required reading, I would say, especially for founders" |
-| Emily Kramer | How to build a powerful marketing machine, 2022-09-11, 01:00:41 | 闪电轮，在更早的营销经典之后 | "becoming one of those books that every marketer should have read on positioning" |
-| Krithika Shankarraman | Growth tactics from OpenAI and Stripe’s…, 2025-05-25, 01:08:57 | 闪电轮，她的专业选择 | "how to position a product from scratch if you've never had to do that" |
+| Camille Ricketts | [How Notion leveraged community to build a…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/camille-ricketts/transcript.md), 2022-12-11, 01:01:57 | 闪电轮，第一本 | "If you're looking to position your company"；"it is a step-by-step guide"；"like 100 pages long" |
+| Gia Laudi | [Customer-led growth](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/gia-laudi/transcript.md), 2022-09-29, 00:59:58 | 闪电轮，营销类书，第一本 | "It's kind of required reading, I would say, especially for founders" |
+| Emily Kramer | [How to build a powerful marketing machine](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/emily-kramer/transcript.md), 2022-09-11, 01:00:41 | 闪电轮，在更早的营销经典之后 | "becoming one of those books that every marketer should have read on positioning" |
+| Krithika Shankarraman | [Growth tactics from OpenAI and Stripe’s…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/krithika-shankarraman/transcript.md), 2025-05-25, 01:08:57 | 闪电轮，她的专业选择 | "how to position a product from scratch if you've never had to do that" |
 
 April Dunford 自己的几期不计。引文对照逐字稿核对，未对照音频。
 

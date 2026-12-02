@@ -32,12 +32,12 @@ It answers where intuition misleads us: heuristics and biases, overconfidence, c
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Tomer Cohen | How LinkedIn became interesting, 2024-09-08, 00:59:38 | Lightning round, second after Mindset | "the Bible for behavior" |
-| Casey Winters | How to sell your ideas and rise within…, 2022-07-21, 01:13:23 | Lightning round, second after The Goal | He studied behavioral economics, then "absorbed it as quick as possible" |
-| Vikrama Dhiman | A framework for PM skill development, 2024-05-12, 01:01:09 | Lightning round, third | None in the quoted part |
-| Jason Droege | Scale AI CEO on Meta's $14B deal…, 2025-10-09, 01:16:43 | Lightning round; Lenny supplies the title | "human biases are very important to understand" |
-| Ethan Smith | The ultimate guide to AEO: How to get…, 2025-09-14, 01:04:25 | Lightning round, with Influence and How to Measure Anything | Frameworks to "apply it to growth" |
-| Judd Antin | The UX Research reckoning is here, 2024-01-04, 00:29:36 | Mid-episode, on checking your gut | Names it while explaining System 1 and 2 |
+| Tomer Cohen | [How LinkedIn became interesting](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tomer-cohen/transcript.md), 2024-09-08, 00:59:38 | Lightning round, second after Mindset | "the Bible for behavior" |
+| Casey Winters | [How to sell your ideas and rise within…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/casey-winters/transcript.md), 2022-07-21, 01:13:23 | Lightning round, second after The Goal | He studied behavioral economics, then "absorbed it as quick as possible" |
+| Vikrama Dhiman | [A framework for PM skill development](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/vikrama-dhiman/transcript.md), 2024-05-12, 01:01:09 | Lightning round, third | None in the quoted part |
+| Jason Droege | [Scale AI CEO on Meta's $14B deal…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jason-droege/transcript.md), 2025-10-09, 01:16:43 | Lightning round; Lenny supplies the title | "human biases are very important to understand" |
+| Ethan Smith | [The ultimate guide to AEO: How to get…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ethan-smith/transcript.md), 2025-09-14, 01:04:25 | Lightning round, with Influence and How to Measure Anything | Frameworks to "apply it to growth" |
+| Judd Antin | [The UX Research reckoning is here](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/judd-antin/transcript.md), 2024-01-04, 00:29:36 | Mid-episode, on checking your gut | Names it while explaining System 1 and 2 |
 
 For Tomer Cohen, the archive's folder title points to his other episode; the episode is identified as in the High Output Management page.
 

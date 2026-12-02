@@ -34,7 +34,7 @@ It asks how to ship meaningful work on a fixed schedule, and answers with appeti
 |---|---|---|---|
 | Bob Moesta | How to find work you love, 2025-02-23, 00:59:19 | Lightning round, first of two | "it's phenomenal"; no reason |
 | Vijay Iyengar | An inside look at Mixpanel’s product…, 2023-01-26, 26:52 | Mid-episode, on why estimates fail; again at 29:32 | "appetite overestimates": time box as the input of planning, not the output |
-| Jason Fried | Jason Fried challenges your thinking on…, 2023-12-17, 00:33:36 | Mid-episode, again at 00:35:00; Basecamp co-founder describing his company's method | Not independent: appetites, "six week max, small teams", shaping ahead |
+| Jason Fried | [Jason Fried challenges your thinking on…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jason-fried/transcript.md), 2023-12-17, 00:33:36 | Mid-episode, again at 00:35:00; Basecamp co-founder describing his company's method | Not independent: appetites, "six week max, small teams", shaping ahead |
 
 Ryan Singer's own episode is not counted. Lenny also raises it in Daniel Lereya's episode.
 

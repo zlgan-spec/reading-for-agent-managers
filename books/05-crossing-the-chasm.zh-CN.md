@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 05-crossing-the-chasm.md
-source_sha256: 9b7f834ac44d2dc4e4d040b34bab7bfe3de5e70613c6a32d3f343cc5e15b33c4
+source_sha256: 9978ae700e2177b92fee30344f570f4515796871de1c502d3ae30a43547f8480
 ---
 
 # Crossing the Chasm
@@ -35,11 +35,11 @@ Moore 认为，新技术产品会卡在一道缺口里，也就是“鸿沟”�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Nikhyl Singhal | Building a long and meaningful career, 2023-06-11, 01:12:30 | 闪电轮，两本商业书中的第一本 | "how to get your first product on base"；滩头这个想法 |
+| Nikhyl Singhal | [Building a long and meaningful career](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nikhyl-singhal/transcript.md), 2023-06-11, 01:12:30 | 闪电轮，两本商业书中的第一本 | "how to get your first product on base"；滩头这个想法 |
 | Shweta Shrivastava | Product lessons from Waymo, 2023-04-09, 36:58 | 闪电轮，与 The Innovator's Dilemma 一起 | "the two classics in product management" |
-| Emily Kramer | How to build a powerful marketing machine, 2022-09-11, 01:00:41 | 闪电轮，列入 "classic marketing books" | "things that have stood the test of time" |
-| Adam Grenier | When to invest in new acquisition channels, 2022-09-15, 00:38:26 | 节目中间，讲何时投入新渠道 | "a great place to start"；早期采用者不同于更广的受众 |
-| Janna Bastow | Building better roadmaps, 2022-10-16, 47:30 | 节目中间，讲产品愿景模板 | 她的愿景模板就是书里的 "elevator pitch template" |
+| Emily Kramer | [How to build a powerful marketing machine](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/emily-kramer/transcript.md), 2022-09-11, 01:00:41 | 闪电轮，列入 "classic marketing books" | "things that have stood the test of time" |
+| Adam Grenier | [When to invest in new acquisition channels](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/adam-grenier/transcript.md), 2022-09-15, 00:38:26 | 节目中间，讲何时投入新渠道 | "a great place to start"；早期采用者不同于更广的受众 |
+| Janna Bastow | [Building better roadmaps](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/janna-bastow/transcript.md), 2022-10-16, 47:30 | 节目中间，讲产品愿景模板 | 她的愿景模板就是书里的 "elevator pitch template" |
 | Jason Cohen | Why your product stopped growing | 仅节目简介；未找到引文 | 未知 |
 
 Geoffrey Moore 自己的那一期（2024-01-25）不计。

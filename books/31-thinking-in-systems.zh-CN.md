@@ -8,7 +8,7 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 31-thinking-in-systems.md
-source_sha256: db1ffb1475b6f2e144107e028fa958f8b1cbfc77c96721e344150f5ac77021a3
+source_sha256: 078eab4dc13d9c9303650b701d2191b226bf005fdeaa9f2e58d1090ada7633ba
 ---
 
 # Thinking in Systems
@@ -35,11 +35,11 @@ Donella H. Meadows · 思考 · 5 位嘉宾提及 · 中文版：《系统之美
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Matt MacInnis | "I deliberately understaff every project", 2025-12-28, 01:30:01 | 闪电轮，第二本 | "It is the best generic framework for thinking about how systems work." |
-| Will Larson | The engineering mindset, 2024-01-07, 01:12:11 | 闪电轮；节目中间也提过（00:12:38, 00:25:26），讲系统思维和战略 | "Really phenomenal book."；战略需要 "being able to model the reality" |
-| Nickey Skarstad | Nickey Skarstad (Airbnb, Etsy, Shopify…, 2022-07-18, 00:56:53 | 闪电轮，给产品经理的书；节目中间也提过（00:41:56），讲生态系统决策 | 帮你 "extrapolate what is the second order effect of the system" |
-| Hari Srinivasan | LinkedIn’s product evolution and the art…, 2023-07-16, 00:55:11 | 闪电轮，第一本 | "It's the one I give the team every now and then."；讲 "how people can intervene" |
-| Alex Komoroske | Thinking like a gardener, slime mold, the…, 2024-10-03, 01:16:33 | 闪电轮，第二本；他称为 "The Elements of Thinking in Systems" | "short, easy to read, very approachable"；重读时，"I wasn't ready for that yet" |
+| Matt MacInnis | ["I deliberately understaff every project"](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/matt-macinnis/transcript.md), 2025-12-28, 01:30:01 | 闪电轮，第二本 | "It is the best generic framework for thinking about how systems work." |
+| Will Larson | [The engineering mindset](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/will-larson/transcript.md), 2024-01-07, 01:12:11 | 闪电轮；节目中间也提过（00:12:38, 00:25:26），讲系统思维和战略 | "Really phenomenal book."；战略需要 "being able to model the reality" |
+| Nickey Skarstad | [Nickey Skarstad (Airbnb, Etsy, Shopify…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nickey-skarstad/transcript.md), 2022-07-18, 00:56:53 | 闪电轮，给产品经理的书；节目中间也提过（00:41:56），讲生态系统决策 | 帮你 "extrapolate what is the second order effect of the system" |
+| Hari Srinivasan | [LinkedIn’s product evolution and the art…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/hari-srinivasan/transcript.md), 2023-07-16, 00:55:11 | 闪电轮，第一本 | "It's the one I give the team every now and then."；讲 "how people can intervene" |
+| Alex Komoroske | [Thinking like a gardener, slime mold, the…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/alex-komoroske/transcript.md), 2024-10-03, 01:16:33 | 闪电轮，第二本；他称为 "The Elements of Thinking in Systems" | "short, easy to read, very approachable"；重读时，"I wasn't ready for that yet" |
 
 引文对照逐字稿核对，未对照音频。
 

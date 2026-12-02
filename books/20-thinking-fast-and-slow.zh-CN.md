@@ -8,7 +8,7 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 20-thinking-fast-and-slow.md
-source_sha256: 7a6a284ca83ca6f6be81d846d19c7d9335415fa31227cb602e7311b609b76b00
+source_sha256: 5cd64f748bea607ec29b018fbc9552a65b8f7fa2e1117d081870b2e971a29de3
 ---
 
 # Thinking, Fast and Slow
@@ -35,12 +35,12 @@ Kahneman 描述两种思维方式：快而凭直觉的系统 1，和慢而审慎
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Tomer Cohen | How LinkedIn became interesting, 2024-09-08, 00:59:38 | 闪电轮，排在 Mindset 之后的第二本 | "the Bible for behavior" |
-| Casey Winters | How to sell your ideas and rise within…, 2022-07-21, 01:13:23 | 闪电轮，排在 The Goal 之后的第二本 | 他学过行为经济学，然后 "absorbed it as quick as possible" |
-| Vikrama Dhiman | A framework for PM skill development, 2024-05-12, 01:01:09 | 闪电轮，第三本 | 所引段落里没有理由 |
-| Jason Droege | Scale AI CEO on Meta's $14B deal…, 2025-10-09, 01:16:43 | 闪电轮；书名是 Lenny 补上的 | "human biases are very important to understand" |
-| Ethan Smith | The ultimate guide to AEO: How to get…, 2025-09-14, 01:04:25 | 闪电轮，与 Influence 和 How to Measure Anything 一起 | 用来 "apply it to growth" 的框架 |
-| Judd Antin | The UX Research reckoning is here, 2024-01-04, 00:29:36 | 节目中间，讲核对自己的直觉 | 在解释系统 1 和系统 2 时点了这本书 |
+| Tomer Cohen | [How LinkedIn became interesting](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tomer-cohen/transcript.md), 2024-09-08, 00:59:38 | 闪电轮，排在 Mindset 之后的第二本 | "the Bible for behavior" |
+| Casey Winters | [How to sell your ideas and rise within…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/casey-winters/transcript.md), 2022-07-21, 01:13:23 | 闪电轮，排在 The Goal 之后的第二本 | 他学过行为经济学，然后 "absorbed it as quick as possible" |
+| Vikrama Dhiman | [A framework for PM skill development](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/vikrama-dhiman/transcript.md), 2024-05-12, 01:01:09 | 闪电轮，第三本 | 所引段落里没有理由 |
+| Jason Droege | [Scale AI CEO on Meta's $14B deal…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jason-droege/transcript.md), 2025-10-09, 01:16:43 | 闪电轮；书名是 Lenny 补上的 | "human biases are very important to understand" |
+| Ethan Smith | [The ultimate guide to AEO: How to get…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ethan-smith/transcript.md), 2025-09-14, 01:04:25 | 闪电轮，与 Influence 和 How to Measure Anything 一起 | 用来 "apply it to growth" 的框架 |
+| Judd Antin | [The UX Research reckoning is here](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/judd-antin/transcript.md), 2024-01-04, 00:29:36 | 节目中间，讲核对自己的直觉 | 在解释系统 1 和系统 2 时点了这本书 |
 
 Tomer Cohen 那一期，档案文件夹标题指向他的另一期；节目认定方式与 High Output Management 那一页相同。
 

@@ -32,10 +32,10 @@ It answers how to change behavior without relying on willpower, by designing the
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Uri Levine | A founder’s guide to crisis management, 2025-02-16, 01:15:58 | Lightning round, after a founder story | "Getting habits and improving them, measuring and improving, is really, really important." |
-| Laura Schaffer | Career frameworks, A/B testing…, 2023-03-09, 01:12:18 | Lightning round, added after her list | "this guy will give you a framework to change it. Guaranteed." |
-| Claire Butler | An inside look at Figma’s unique GTM…, 2023-09-07, 01:27:53 | Mid-episode, asked for a personal motto | Ties it to her motto, "consistent pressure over time" |
-| Molly Graham | “I like being scared”: Molly Graham’s…, 2026-01-04, 00:53:10 | Mid-episode, on goal setting | Quotes Clear: "winners and losers have the same goal"; no recommendation |
+| Uri Levine | [A founder’s guide to crisis management](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/uri-levine/transcript.md), 2025-02-16, 01:15:58 | Lightning round, after a founder story | "Getting habits and improving them, measuring and improving, is really, really important." |
+| Laura Schaffer | [Career frameworks, A/B testing…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/laura-schaffer/transcript.md), 2023-03-09, 01:12:18 | Lightning round, added after her list | "this guy will give you a framework to change it. Guaranteed." |
+| Claire Butler | [An inside look at Figma’s unique GTM…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/claire-butler/transcript.md), 2023-09-07, 01:27:53 | Mid-episode, asked for a personal motto | Ties it to her motto, "consistent pressure over time" |
+| Molly Graham | [“I like being scared”: Molly Graham’s…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/molly-graham/transcript.md), 2026-01-04, 00:53:10 | Mid-episode, on goal setting | Quotes Clear: "winners and losers have the same goal"; no recommendation |
 
 Quotes checked against transcripts, not audio.
 

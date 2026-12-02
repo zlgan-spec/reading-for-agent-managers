@@ -32,8 +32,8 @@ Guests offer it as their favourite novel, not as a business book. Dan Shipper li
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Nabeel S. Qureshi | How Palantir built the ultimate founder…, 2025-05-11, 01:34:27 | Asked for a classic novel for product builders | "My favorite novel" |
-| Dan Shipper | The AI-native startup: 5 products…, 2025-07-17, 01:25:02 | Lightning round; also mid-episode, preferring War and Peace (00:11:52) | Levin in the fields with the peasants deals with "a lot of similar stuff to, I think AI" |
+| Nabeel S. Qureshi | [How Palantir built the ultimate founder…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nabeel-s-qureshi/transcript.md), 2025-05-11, 01:34:27 | Asked for a classic novel for product builders | "My favorite novel" |
+| Dan Shipper | [The AI-native startup: 5 products…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/dan-shipper/transcript.md), 2025-07-17, 01:25:02 | Lightning round; also mid-episode, preferring War and Peace (00:11:52) | Levin in the fields with the peasants deals with "a lot of similar stuff to, I think AI" |
 
 Lenny raises it in Hilary Gridley's episode. Not counted. No official show-notes listing has been checked.
 

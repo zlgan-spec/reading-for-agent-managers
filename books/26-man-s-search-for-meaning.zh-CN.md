@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 26-man-s-search-for-meaning.md
-source_sha256: fcb35ec00ef5c86eb19a51ee3400222599a0fb987af8aadc6a089050e68f4ace
+source_sha256: ee8032ca18d1ffdec7764a241be9737e3e86f9ddf5c2f749d8c1c818f01e9ba9
 ---
 
 # Man's Search for Meaning
@@ -36,9 +36,9 @@ Frankl 讲述自己在纳粹集中营活下来的经历，再解释意义疗法�
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
 | Chip Conley | Chip Conley episode, 01:10:38 | 闪电轮，第一本 | 给任何 "going through a hard time" 的人；"despair equals suffering, minus meaning" |
-| Gina Gotthilf | Scaling Duolingo, embracing failure, and…, 2023-10-19, 01:21:28 | 闪电轮，第二本；"it has nothing to do with what we do" | 讲 "the meaning of life" 和 "how to live a good one" |
-| Yuriy Timen | How to grow a subscription business, 2022-09-01, 01:01:06 | 闪电轮，第一本，来自他工作之外的阅读 | "you can't control what's happening around you, but you can control your reaction to it" |
-| John Mark Nickels | Conscious leadership: Unlocking vision…, 2024-10-06, 01:06:11 | 节目中间，被问到收尾的想法 | Frankl 对自己看守的同情："I can show up differently in a product review" |
+| Gina Gotthilf | [Scaling Duolingo, embracing failure, and…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/gina-gotthilf/transcript.md), 2023-10-19, 01:21:28 | 闪电轮，第二本；"it has nothing to do with what we do" | 讲 "the meaning of life" 和 "how to live a good one" |
+| Yuriy Timen | [How to grow a subscription business](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/yuriy-timen/transcript.md), 2022-09-01, 01:01:06 | 闪电轮，第一本，来自他工作之外的阅读 | "you can't control what's happening around you, but you can control your reaction to it" |
+| John Mark Nickels | [Conscious leadership: Unlocking vision…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/john-mark-nickels/transcript.md), 2024-10-06, 01:06:11 | 节目中间，被问到收尾的想法 | Frankl 对自己看守的同情："I can show up differently in a product review" |
 | Sam Lessin | How to show up in any room…, 2026-01-15 | 仅节目简介；这期在档案截止之后 | 未知 |
 
 档案把 Chip Conley 的逐字稿放在另一期的标题和日期下，所以只给出时间。引文对照逐字稿核对，未对照音频。

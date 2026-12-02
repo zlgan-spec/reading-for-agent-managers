@@ -33,9 +33,9 @@ It asks what keeps a person going when everything else is taken away. Most guest
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
 | Chip Conley | Chip Conley episode, 01:10:38 | Lightning round, first | For anyone "going through a hard time"; "despair equals suffering, minus meaning" |
-| Gina Gotthilf | Scaling Duolingo, embracing failure, and…, 2023-10-19, 01:21:28 | Lightning round, second; "it has nothing to do with what we do" | On "the meaning of life" and "how to live a good one" |
-| Yuriy Timen | How to grow a subscription business, 2022-09-01, 01:01:06 | Lightning round, first, from his reading outside work | "you can't control what's happening around you, but you can control your reaction to it" |
-| John Mark Nickels | Conscious leadership: Unlocking vision…, 2024-10-06, 01:06:11 | Mid-episode, asked for a closing thought | Frankl's compassion for his guards: "I can show up differently in a product review" |
+| Gina Gotthilf | [Scaling Duolingo, embracing failure, and…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/gina-gotthilf/transcript.md), 2023-10-19, 01:21:28 | Lightning round, second; "it has nothing to do with what we do" | On "the meaning of life" and "how to live a good one" |
+| Yuriy Timen | [How to grow a subscription business](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/yuriy-timen/transcript.md), 2022-09-01, 01:01:06 | Lightning round, first, from his reading outside work | "you can't control what's happening around you, but you can control your reaction to it" |
+| John Mark Nickels | [Conscious leadership: Unlocking vision…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/john-mark-nickels/transcript.md), 2024-10-06, 01:06:11 | Mid-episode, asked for a closing thought | Frankl's compassion for his guards: "I can show up differently in a product review" |
 | Sam Lessin | How to show up in any room…, 2026-01-15 | Show notes only; episode is after the archive ends | Unknown |
 
 The archive files Chip Conley's transcript under another episode's title and date, so only the time is given. Quotes checked against transcripts, not audio.

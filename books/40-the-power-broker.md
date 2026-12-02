@@ -32,7 +32,7 @@ It answers how one unelected official reshaped a city for decades. It is long; t
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Tim Holley | Inside Etsy’s product, growth, and…, 2023-09-03, 01:05:45 | Lightning round, third, "in a super different direction" | "so fascinating, especially living in New York" |
+| Tim Holley | [Inside Etsy’s product, growth, and…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tim-holley/transcript.md), 2023-09-03, 01:05:45 | Lightning round, third, "in a super different direction" | "so fascinating, especially living in New York" |
 
 Quotes checked against transcripts, not audio.
 

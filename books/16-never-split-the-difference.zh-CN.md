@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 16-never-split-the-difference.md
-source_sha256: 63ca3876bba4262adf0ee701e850086c29f7509523978adaa0e7549c2dc76b90
+source_sha256: b33efb26a638a0f5c20addeb864001b57ede4c7e2f75bf81097bdc66144c4f1f
 ---
 
 # Never Split the Difference
@@ -35,11 +35,11 @@ Chris Voss & Tahl Raz · 沟通 · 6 位嘉宾提及 · 中文版：《掌控谈
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Evan LaPointe | Improve strategy, influence, and…, 2024-08-11, 02:07:26 | 闪电轮，第一本 | "I recommend that book to everybody in the universe." |
-| Carilu Dietrich | How to achieve hypergrowth in your…, 2023-04-30, 00:57:40 | 闪电轮，第二本 | 对 "with negotiations at work and with my children" 有帮助 |
-| Jules Walter | Leveraging mentors to uplevel your career, 2023-01-05, 01:07:15 | 闪电轮，第一本 | "It's about negotiations." |
-| Sri Batchu | Lessons from scaling Ramp, 2023-06-25, 01:09:32 | 闪电轮，第一本 | "for a lot of business decision making generally" 有用 |
-| Bob Moesta | How to find work you love, 2025-02-23, 00:27:37 | 节目中间，做客户访谈的第一条建议 | "his book is amazing around it" |
+| Evan LaPointe | [Improve strategy, influence, and…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/evan-lapointe/transcript.md), 2024-08-11, 02:07:26 | 闪电轮，第一本 | "I recommend that book to everybody in the universe." |
+| Carilu Dietrich | [How to achieve hypergrowth in your…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/carilu-dietrich/transcript.md), 2023-04-30, 00:57:40 | 闪电轮，第二本 | 对 "with negotiations at work and with my children" 有帮助 |
+| Jules Walter | [Leveraging mentors to uplevel your career](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jules-walter/transcript.md), 2023-01-05, 01:07:15 | 闪电轮，第一本 | "It's about negotiations." |
+| Sri Batchu | [Lessons from scaling Ramp](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/sri-batchu/transcript.md), 2023-06-25, 01:09:32 | 闪电轮，第一本 | "for a lot of business decision making generally" 有用 |
+| Bob Moesta | [How to find work you love](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bob-moesta/transcript.md), 2025-02-23, 00:27:37 | 节目中间，做客户访谈的第一条建议 | "his book is amazing around it" |
 
 引文对照逐字稿核对，未对照音频。
 

@@ -32,9 +32,9 @@ It asks why some people avoid challenges and others seek them, and applies the a
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Tomer Cohen | How LinkedIn became interesting, 2024-09-08, 00:59:05 | Lightning round, first of three, for people starting their careers | "our skills, our abilities are malleable" |
-| Carole Robin | How to build deeper, more robust…, 2024-04-25, 01:01:35 | Mid-episode, on whether people can change | Adding "yet" to a sentence "changes the meaning of the whole thing" |
-| Nir Eyal | Strategies for becoming less…, 2023-12-29, 00:55:03 | Mid-episode, on ego-depletion research | Not a recommendation: cites a Dweck study; calls her "one of my research heroes" |
+| Tomer Cohen | [How LinkedIn became interesting](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tomer-cohen/transcript.md), 2024-09-08, 00:59:05 | Lightning round, first of three, for people starting their careers | "our skills, our abilities are malleable" |
+| Carole Robin | [How to build deeper, more robust…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/carole-robin/transcript.md), 2024-04-25, 01:01:35 | Mid-episode, on whether people can change | Adding "yet" to a sentence "changes the meaning of the whole thing" |
+| Nir Eyal | [Strategies for becoming less…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nir-eyal/transcript.md), 2023-12-29, 00:55:03 | Mid-episode, on ego-depletion research | Not a recommendation: cites a Dweck study; calls her "one of my research heroes" |
 
 Quotes checked against transcripts, not audio. For Tomer Cohen, the archive's folder title points to his other episode; episode is identified by content, as on the High Output Management page.
 

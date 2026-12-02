@@ -8,7 +8,7 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 32-atomic-habits.md
-source_sha256: b91eff5119423e366c04e3985331fbe8180f6597508ef1ae1642012848855f10
+source_sha256: b918766f5350e4962f759022359d0435147cecfd013785946fd386715c6221be
 ---
 
 # Atomic Habits
@@ -35,10 +35,10 @@ Clear 认为小习惯会复利：每天进步 1%。每个习惯都沿着提示�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Uri Levine | A founder’s guide to crisis management, 2025-02-16, 01:15:58 | 闪电轮，在一个创始人故事之后 | "Getting habits and improving them, measuring and improving, is really, really important." |
-| Laura Schaffer | Career frameworks, A/B testing…, 2023-03-09, 01:12:18 | 闪电轮，在她的书单之后补上 | "this guy will give you a framework to change it. Guaranteed." |
-| Claire Butler | An inside look at Figma’s unique GTM…, 2023-09-07, 01:27:53 | 节目中间，被问到个人座右铭 | 把它和自己的座右铭联系起来："consistent pressure over time" |
-| Molly Graham | “I like being scared”: Molly Graham’s…, 2026-01-04, 00:53:10 | 节目中间，讲设定目标 | 引用 Clear 的话："winners and losers have the same goal"；不是推荐 |
+| Uri Levine | [A founder’s guide to crisis management](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/uri-levine/transcript.md), 2025-02-16, 01:15:58 | 闪电轮，在一个创始人故事之后 | "Getting habits and improving them, measuring and improving, is really, really important." |
+| Laura Schaffer | [Career frameworks, A/B testing…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/laura-schaffer/transcript.md), 2023-03-09, 01:12:18 | 闪电轮，在她的书单之后补上 | "this guy will give you a framework to change it. Guaranteed." |
+| Claire Butler | [An inside look at Figma’s unique GTM…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/claire-butler/transcript.md), 2023-09-07, 01:27:53 | 节目中间，被问到个人座右铭 | 把它和自己的座右铭联系起来："consistent pressure over time" |
+| Molly Graham | [“I like being scared”: Molly Graham’s…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/molly-graham/transcript.md), 2026-01-04, 00:53:10 | 节目中间，讲设定目标 | 引用 Clear 的话："winners and losers have the same goal"；不是推荐 |
 
 引文对照逐字稿核对，未对照音频。
 

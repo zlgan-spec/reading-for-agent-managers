@@ -8,7 +8,7 @@ body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 07-good-strategy-bad-strategy.md
-source_sha256: 381e4b33f19742d1b961107f631bb15d486f5e0a789997609011548cefcb1c06
+source_sha256: e173c5bf0ae5d15d3be690b1d48114c7cd3399976dddecd562c74edf8df6488d
 ---
 
 # Good Strategy Bad Strategy
@@ -36,10 +36,10 @@ Rumelt 把战略和目标分开。好战略有一个内核：诊断、指导方�
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
 | Benjamin Mann | Anthropic co-founder episode, 01:10:20 | 闪电轮，三本中的第二本 | "one of the best strategy books I've read" |
-| Lane Shackleton | What sets great teams apart, 2023-10-01, 01:21:51 | 闪电轮，第三本 | "Very simple framework that I've reused a bunch." |
-| Will Larson | The engineering mindset, 2024-01-07, 01:12:11 | 闪电轮；节目中间也推荐过两次 | 讲战略时 "probably the right starting point"（00:25:26） |
-| Jag Duggal | Be fundamentally different, not…, 2024-05-16, 00:45:41 | 节目中间，讲战略是什么 | Rumelt 写的是 "what strategy isn't" |
-| Chandra Janakiraman | An operator’s guide to product strategy, 2025-01-26, 00:11:11 | 节目中间，列举他战略框架的来源 | "excellent materials on strategy" 之一 |
+| Lane Shackleton | [What sets great teams apart](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/lane-shackleton/transcript.md), 2023-10-01, 01:21:51 | 闪电轮，第三本 | "Very simple framework that I've reused a bunch." |
+| Will Larson | [The engineering mindset](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/will-larson/transcript.md), 2024-01-07, 01:12:11 | 闪电轮；节目中间也推荐过两次 | 讲战略时 "probably the right starting point"（00:25:26） |
+| Jag Duggal | [Be fundamentally different, not…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jag-duggal/transcript.md), 2024-05-16, 00:45:41 | 节目中间，讲战略是什么 | Rumelt 写的是 "what strategy isn't" |
+| Chandra Janakiraman | [An operator’s guide to product strategy](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/chandra-janakiraman/transcript.md), 2025-01-26, 00:11:11 | 节目中间，列举他战略框架的来源 | "excellent materials on strategy" 之一 |
 
 Richard Rumelt 自己的那一期（2024-01-21）不计。
 

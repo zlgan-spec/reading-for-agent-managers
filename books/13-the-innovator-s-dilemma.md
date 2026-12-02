@@ -32,11 +32,11 @@ It answers why great firms lose to newcomers, using the hard disk drive and mech
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Ken Norton | How to unlock your product leadership…, 2022-07-24, 01:08:55 | Lightning round, second | "my number one favorite book for product managers and product leaders" |
-| Noah Weiss | The 10 traits of great PMs, AI, and…, 2023-07-23, 01:17:27 | Lightning round, first | Useful whether "you're suffering it" in a large company or attacking an incumbent |
+| Ken Norton | [How to unlock your product leadership…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ken-norton/transcript.md), 2022-07-24, 01:08:55 | Lightning round, second | "my number one favorite book for product managers and product leaders" |
+| Noah Weiss | [The 10 traits of great PMs, AI, and…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/noah-weiss/transcript.md), 2023-07-23, 01:17:27 | Lightning round, first | Useful whether "you're suffering it" in a large company or attacking an incumbent |
 | Shweta Shrivastava | Product lessons from Waymo, 2023-04-09, 36:58 | Lightning round, with Crossing the Chasm | "the two classics in product management" |
 | Sanchan Saxena | Sanchan Saxena episode, 00:58:33 | Lightning round, with Little Bets | "highly recommend everybody reading those" |
-| Richard Rumelt | Good Strategy, Bad Strategy, 2024-01-21, 01:34:15 | Lightning round; Rumelt himself | "always solid" |
+| Richard Rumelt | [Good Strategy, Bad Strategy](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/richard-rumelt/transcript.md), 2024-01-21, 01:34:15 | Lightning round; Rumelt himself | "always solid" |
 | Jeetu Patel | AI is critical for humanity's survival | Show notes only; no quote found | Unknown |
 
 Quotes checked against transcripts, not audio. For Sanchan Saxena, the archive's title and date belong to another episode; the guest is identified by speaker label and content.

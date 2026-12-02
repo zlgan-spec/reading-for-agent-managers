@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 21-anna-karenina.md
-source_sha256: f46496c01f8b08a2f28c6312c3e4b0efe929f17122964c42ddb7b8cc738ca57a
+source_sha256: b74629f991d092d3077a7835936342585f1ecd1812d76270f814a2e233e7fa69
 ---
 
 # Anna Karenina
@@ -35,8 +35,8 @@ Tolstoy 的小说一边写 Anna 的婚外情及其代价，一边写 Levin 在�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Nabeel S. Qureshi | How Palantir built the ultimate founder…, 2025-05-11, 01:34:27 | 被问到给产品构建者的一部经典小说 | "My favorite novel" |
-| Dan Shipper | The AI-native startup: 5 products…, 2025-07-17, 01:25:02 | 闪电轮；节目中间也提过，他更喜欢 War and Peace（00:11:52） | 田里和农民在一起的 Levin，处理的是 "a lot of similar stuff to, I think AI" |
+| Nabeel S. Qureshi | [How Palantir built the ultimate founder…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nabeel-s-qureshi/transcript.md), 2025-05-11, 01:34:27 | 被问到给产品构建者的一部经典小说 | "My favorite novel" |
+| Dan Shipper | [The AI-native startup: 5 products…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/dan-shipper/transcript.md), 2025-07-17, 01:25:02 | 闪电轮；节目中间也提过，他更喜欢 War and Peace（00:11:52） | 田里和农民在一起的 Levin，处理的是 "a lot of similar stuff to, I think AI" |
 
 Lenny 在 Hilary Gridley 那一期提起过它。不计。尚未核对官方节目简介是否列出。
 

@@ -32,10 +32,10 @@ Each chapter names one move, from "Find the Bright Spots" to "Rally the Herd".
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Shishir Mehrotra | The rituals of great teams, 2022-08-14, 01:24:40 | Lightning round; also mid-episode (00:42:24) on forming team rituals | "if I could recommend five books, this would take two slots on the list"; explains the rider, elephant and path |
+| Shishir Mehrotra | [The rituals of great teams](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/shishir-mehrotra/transcript.md), 2022-08-14, 01:24:40 | Lightning round; also mid-episode (00:42:24) on forming team rituals | "if I could recommend five books, this would take two slots on the list"; explains the rider, elephant and path |
 | Yuhki Yamashita | An inside look at how Figma builds product, 2023-01-08, 01:04:02 | Lightning round, first; recommended to him by Shishir | "how to affect organizational change" |
-| Tamar Yehoshua | Lessons in product leadership and AI…, 2024-09-26, 01:09:29 | Lightning round, first; Shishir recommended it when she started at Slack | "how do you set a path for people to follow"; "it just changes how you think in organizations to affect change" |
-| Graham Weaver | How to break out of autopilot and create…, 2025-01-16, 01:01:24 | Mid-episode, asked when to quit something | Quotes its line "Scale your bright spots. Find what's working and do more of that." |
+| Tamar Yehoshua | [Lessons in product leadership and AI…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tamar-yehoshua/transcript.md), 2024-09-26, 01:09:29 | Lightning round, first; Shishir recommended it when she started at Slack | "how do you set a path for people to follow"; "it just changes how you think in organizations to affect change" |
+| Graham Weaver | [How to break out of autopilot and create…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/graham-weaver/transcript.md), 2025-01-16, 01:01:24 | Mid-episode, asked when to quit something | Quotes its line "Scale your bright spots. Find what's working and do more of that." |
 
 Quotes checked against transcripts, not audio. The archive spells Shishir Mehrotra's line about the rider as "writer".
 

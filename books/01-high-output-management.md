@@ -34,17 +34,17 @@ Limits: written in 1983 from Intel's experience, for middle managers. Lenny call
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| David Singleton | Building a culture of excellence, 2023-05-04, 01:22:17 | Lightning round; jokes that "most" means "integrate under the curve" | "really opened my eyes to how to get the most out of teams" |
-| Jeff Weinstein | Building product at Stripe, 2024-07-11, 02:21:20 | Lightning round; jokes it should replace the Bible in hotel drawers | How to spend your time as a manager; measure your work as "the sum of everything I'm involved in" |
-| Brendan Foody | Why experts writing AI evals…, 2025-09-18, 01:03:31 | Lightning round, first of three | "a phenomenal book on running companies"; no detail |
-| Tomer Cohen | How LinkedIn became interesting, 2024-09-08, 00:59:38 | Lightning round, third after Mindset and Thinking, Fast and Slow | The basics: "your managerial skills should start from a B" |
-| Nabeel S. Qureshi | How Palantir built the ultimate founder factory, 2025-05-11, 01:31:05 | Lightning round, third after Impro and Shakespeare | Read the book, not summaries: the value is "how Andy Grove thinks" |
-| Nick Turley | Inside ChatGPT, 2025-08-09, 01:30:04 | Lightning round, product classics with The Design of Everyday Things | "extremely applicable in AI" |
-| Patrick Campbell | 10 lessons on bootstrapping a $200m business, 2023-02-19, 01:05:11 | Lightning round | Read it ~20 times; no specific reason |
+| David Singleton | [Building a culture of excellence](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/david-singleton/transcript.md), 2023-05-04, 01:22:17 | Lightning round; jokes that "most" means "integrate under the curve" | "really opened my eyes to how to get the most out of teams" |
+| Jeff Weinstein | [Building product at Stripe](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jeff-weinstein/transcript.md), 2024-07-11, 02:21:20 | Lightning round; jokes it should replace the Bible in hotel drawers | How to spend your time as a manager; measure your work as "the sum of everything I'm involved in" |
+| Brendan Foody | [Why experts writing AI evals…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/brendan-foody/transcript.md), 2025-09-18, 01:03:31 | Lightning round, first of three | "a phenomenal book on running companies"; no detail |
+| Tomer Cohen | [How LinkedIn became interesting](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tomer-cohen/transcript.md), 2024-09-08, 00:59:38 | Lightning round, third after Mindset and Thinking, Fast and Slow | The basics: "your managerial skills should start from a B" |
+| Nabeel S. Qureshi | [How Palantir built the ultimate founder factory](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nabeel-s-qureshi/transcript.md), 2025-05-11, 01:31:05 | Lightning round, third after Impro and Shakespeare | Read the book, not summaries: the value is "how Andy Grove thinks" |
+| Nick Turley | [Inside ChatGPT](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nick-turley/transcript.md), 2025-08-09, 01:30:04 | Lightning round, product classics with The Design of Everyday Things | "extremely applicable in AI" |
+| Patrick Campbell | [10 lessons on bootstrapping a $200m business](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/patrick-campbell/transcript.md), 2023-02-19, 01:05:11 | Lightning round | Read it ~20 times; no specific reason |
 | Wes Kao | Become a better communicator, 2025-04-06, 01:22:46 | Lightning round | "a classic"; no reason |
-| Nikita Miller | Driving alignment within teams…, 2023-04-06, 55:23 | Lightning round, after poetry and Baldwin: "back to software" | None |
-| Matt Mochary | Are your fears giving you terrible advice?, 2023-01-17, 00:15:55 | Mid-episode: after a failed company, he looked for how to do better | "Oh my God, here are all the answers" |
-| Drew Houston | Behind the founder, 2025-01-09, 00:23:55 | Mid-episode, after Only the Paranoid Survive | "my introduction to management" |
+| Nikita Miller | [Driving alignment within teams…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nikita-miller/transcript.md), 2023-04-06, 55:23 | Lightning round, after poetry and Baldwin: "back to software" | None |
+| Matt Mochary | [Are your fears giving you terrible advice?](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/matt-mochary/transcript.md), 2023-01-17, 00:15:55 | Mid-episode: after a failed company, he looked for how to do better | "Oh my God, here are all the answers" |
+| Drew Houston | [Behind the founder](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/drew-houston/transcript.md), 2025-01-09, 00:23:55 | Mid-episode, after Only the Paranoid Survive | "my introduction to management" |
 | Sebastian Barrios | Inside Mercado Libre, 2025-06-08 | Show notes only; no quote found | Unknown |
 
 Host: in Julie Zhuo's episode (2025-09-21, 00:08:29) Lenny calls her book "the modern-day high output management" and this one "out of date in a lot of ways". Not a guest recommendation.

@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 35-influence.md
-source_sha256: ef004ba433c28d19925c40a7c209463ca4b0e0ce413a09c70151b5d3171b7854
+source_sha256: 372270e67e0cd9ebef21dea7953ae0f4185406b81808c3ec22b127cbd6fe2498
 ---
 
 # Influence
@@ -35,10 +35,10 @@ Cialdini 解释人为什么会说好：那些通常管用的捷径，以及“�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Ada Chen Rekhi | Feeling stuck? Here's how to know when…, 2023-04-21, 01:11:20 | 闪电轮；她称为 "Persuasion" | "a breakdown of what are the different strategies to get people to say yes" |
-| Ethan Smith | The ultimate guide to AEO: How to get…, 2025-09-14, 01:03:30 | 闪电轮，第二本；他称为 "Cialdini's Persuasion book" | "frameworks for how to persuade somebody to sign up, buy something" |
-| Kristen Berman | Using behavioral science to improve…, 2022-10-02, 52:17 | 闪电轮，排在 Predictably Irrational 之后的第二本 | 行为科学的 "a great starter book"；"Many times you read Influence and you change Your Career" |
-| Luc Levesque | Leveraging growth advisors, mastering…, 2023-06-15, 01:11:33 | 闪电轮，第三本 | "a golden oldie"；"many, many times" 读过，"from a growth perspective" 推荐 |
+| Ada Chen Rekhi | [Feeling stuck? Here's how to know when…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ada-chen-rekhi/transcript.md), 2023-04-21, 01:11:20 | 闪电轮；她称为 "Persuasion" | "a breakdown of what are the different strategies to get people to say yes" |
+| Ethan Smith | [The ultimate guide to AEO: How to get…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ethan-smith/transcript.md), 2025-09-14, 01:03:30 | 闪电轮，第二本；他称为 "Cialdini's Persuasion book" | "frameworks for how to persuade somebody to sign up, buy something" |
+| Kristen Berman | [Using behavioral science to improve…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/kristen-berman/transcript.md), 2022-10-02, 52:17 | 闪电轮，排在 Predictably Irrational 之后的第二本 | 行为科学的 "a great starter book"；"Many times you read Influence and you change Your Career" |
+| Luc Levesque | [Leveraging growth advisors, mastering…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/luc-levesque/transcript.md), 2023-06-15, 01:11:33 | 闪电轮，第三本 | "a golden oldie"；"many, many times" 读过，"from a growth perspective" 推荐 |
 
 Ada Chen Rekhi 和 Ethan Smith 说的是 "Persuasion"；根据作者和他们的描述，推断是这本书；也可能是 Pre-Suasion。
 

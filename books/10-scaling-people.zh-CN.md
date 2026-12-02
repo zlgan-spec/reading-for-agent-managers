@@ -8,7 +8,7 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 10-scaling-people.md
-source_sha256: 7c96ab4c081f6d4e80d17538b8cd1411d433b7cdd5681dbc8ff502ba0642b830
+source_sha256: 4f7e429f8dfad302ec4f6c2319f81ac96a660669135082c5793a16502753d326
 ---
 
 # Scaling People
@@ -35,11 +35,11 @@ Claire Hughes Johnson · 管理 · 7 位嘉宾提及
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Claire Vo | Bending the universe in your favor, 2024-04-07, 01:19:46 | 闪电轮，与 High Growth Handbook 一起 | "solid playbook answers to 80%, 90% of everyday leadership scaling people questions" |
-| Megan Cook | Lessons from Atlassian, 2024-02-04, 01:10:49 | 闪电轮，第一本 | 她发给自己手下经理的东西："really useful tactical things, templates" |
-| Maggie Crowley | Mastering product strategy and growing…, 2023-11-05, 01:15:27 | 闪电轮，"bonus third one" | "more like a desk reference" |
-| Eeke de Milliano | How to foster innovation and big thinking, 2023-02-02, 00:59:08 | 闪电轮，书尚未出版；她帮过初稿 | "I still recommend the tactics in there" |
-| Molly Graham | “I like being scared”: Molly Graham’s…, 2026-01-04, 00:51:03 | 节目中间，讲目标和对齐 | 引用书中的句子 "strategy should hurt" |
+| Claire Vo | [Bending the universe in your favor](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/claire-vo/transcript.md), 2024-04-07, 01:19:46 | 闪电轮，与 High Growth Handbook 一起 | "solid playbook answers to 80%, 90% of everyday leadership scaling people questions" |
+| Megan Cook | [Lessons from Atlassian](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/megan-cook/transcript.md), 2024-02-04, 01:10:49 | 闪电轮，第一本 | 她发给自己手下经理的东西："really useful tactical things, templates" |
+| Maggie Crowley | [Mastering product strategy and growing…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/maggie-crowley/transcript.md), 2023-11-05, 01:15:27 | 闪电轮，"bonus third one" | "more like a desk reference" |
+| Eeke de Milliano | [How to foster innovation and big thinking](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/eeke-de-milliano/transcript.md), 2023-02-02, 00:59:08 | 闪电轮，书尚未出版；她帮过初稿 | "I still recommend the tactics in there" |
+| Molly Graham | [“I like being scared”: Molly Graham’s…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/molly-graham/transcript.md), 2026-01-04, 00:51:03 | 节目中间，讲目标和对齐 | 引用书中的句子 "strategy should hurt" |
 
 Claire Hughes Johnson 自己的那一期（2023-03-05）不计。
 

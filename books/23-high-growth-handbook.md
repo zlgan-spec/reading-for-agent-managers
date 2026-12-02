@@ -32,10 +32,10 @@ It answers what changes after product-market fit, when the company must scale pe
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Tom Conrad | Billion dollar failures, and billion…, 2023-11-26, 01:30:17 | Lightning round, first | "super actionable if you're a leader in a young company" |
-| Claire Vo | Bending the universe in your favor, 2024-04-07, 01:19:46 | Lightning round, first, with Scaling People | "solid playbook answers to 80%, 90% of everyday leadership scaling people questions" |
+| Tom Conrad | [Billion dollar failures, and billion…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tom-conrad/transcript.md), 2023-11-26, 01:30:17 | Lightning round, first | "super actionable if you're a leader in a young company" |
+| Claire Vo | [Bending the universe in your favor](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/claire-vo/transcript.md), 2024-04-07, 01:19:46 | Lightning round, first, with Scaling People | "solid playbook answers to 80%, 90% of everyday leadership scaling people questions" |
 | Alex Hardiman | An inside look at how the New York Times…, 2022-11-13, 00:55:27 | Lightning round, as an example of Stripe Press books | "evergreen in terms of their utility" |
-| Claire Hughes Johnson | Lessons from scaling Stripe, 2023-03-05, 00:09:23 | Mid-episode; she wrote a chapter | "I also really do recommend"; her chapter worked because "it was very specific" |
+| Claire Hughes Johnson | [Lessons from scaling Stripe](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/claire-hughes-johnson/transcript.md), 2023-03-05, 00:09:23 | Mid-episode; she wrote a chapter | "I also really do recommend"; her chapter worked because "it was very specific" |
 
 Claire Hughes Johnson contributed to the book. Quotes checked against transcripts, not audio.
 

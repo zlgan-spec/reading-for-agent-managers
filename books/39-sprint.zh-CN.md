@@ -8,7 +8,7 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 39-sprint.md
-source_sha256: 4224c1adf2003266066bde67224f56d2c7f67136f6748ba7a00e4dcf0b0552bd
+source_sha256: 16d4e0bce95931cebd2bae3feb237f84c806ce5f514618aa951abeff5ce623ca
 ---
 
 # Sprint
@@ -35,9 +35,9 @@ Jake Knapp, John Zeratsky & Braden Kowitz · 产品 · 4 位嘉宾提及 · 中�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Jiaona Zhang | Building minimum lovable products…, 2023-07-02, 00:58:50 | 闪电轮，第一本；她称为 "the Design Sprint by Google" | 未给出理由 |
-| Ben Williams | How Snyk built a product-led growth…, 2022-11-06, 01:25:34 | 闪电轮；点了 Sprint，但选的是作者的 Make Time | "I love that book"；没有为 Sprint 给出理由 |
-| Varun Parmar | An inside look at how Miro builds product, 2023-04-20, 00:09:16 | 节目中间，讲 Miro 如何验证假设；点的是方法，不是书 | 原型和验证 "In a short five-day window" |
+| Jiaona Zhang | [Building minimum lovable products…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jiaona-zhang/transcript.md), 2023-07-02, 00:58:50 | 闪电轮，第一本；她称为 "the Design Sprint by Google" | 未给出理由 |
+| Ben Williams | [How Snyk built a product-led growth…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ben-williams/transcript.md), 2022-11-06, 01:25:34 | 闪电轮；点了 Sprint，但选的是作者的 Make Time | "I love that book"；没有为 Sprint 给出理由 |
+| Varun Parmar | [An inside look at how Miro builds product](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/varun-parmar/transcript.md), 2023-04-20, 00:09:16 | 节目中间，讲 Miro 如何验证假设；点的是方法，不是书 | 原型和验证 "In a short five-day window" |
 
 作者自己的那一期不计。
 

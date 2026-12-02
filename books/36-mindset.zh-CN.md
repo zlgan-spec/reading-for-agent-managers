@@ -8,7 +8,7 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 36-mindset.md
-source_sha256: ba690f16d6019ff4b4810f882fb8189085276671a539ce8a6fb467a74bd1f21a
+source_sha256: 124ead4ea61bea6ec0aa96527254561a50bc95d5d624ae7e459489fe8ad23c4e
 ---
 
 # Mindset
@@ -35,9 +35,9 @@ Dweck 对比两种心态：固定心态认为能力是定死的；成长心态�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Tomer Cohen | How LinkedIn became interesting, 2024-09-08, 00:59:05 | 闪电轮，三本中的第一本，给刚起步的人 | "our skills, our abilities are malleable" |
-| Carole Robin | How to build deeper, more robust…, 2024-04-25, 01:01:35 | 节目中间，讲人能不能改变 | 在一句话后面加上 "yet"，"changes the meaning of the whole thing" |
-| Nir Eyal | Strategies for becoming less…, 2023-12-29, 00:55:03 | 节目中间，讲自我耗竭研究 | 不是推荐：引用了 Dweck 的一项研究；称她是 "one of my research heroes" |
+| Tomer Cohen | [How LinkedIn became interesting](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tomer-cohen/transcript.md), 2024-09-08, 00:59:05 | 闪电轮，三本中的第一本，给刚起步的人 | "our skills, our abilities are malleable" |
+| Carole Robin | [How to build deeper, more robust…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/carole-robin/transcript.md), 2024-04-25, 01:01:35 | 节目中间，讲人能不能改变 | 在一句话后面加上 "yet"，"changes the meaning of the whole thing" |
+| Nir Eyal | [Strategies for becoming less…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nir-eyal/transcript.md), 2023-12-29, 00:55:03 | 节目中间，讲自我耗竭研究 | 不是推荐：引用了 Dweck 的一项研究；称她是 "one of my research heroes" |
 
 引文对照逐字稿核对，未对照音频。Tomer Cohen 那一期，档案文件夹标题指向他的另一期；节目按内容认定，方式与 High Output Management 那一页相同。
 

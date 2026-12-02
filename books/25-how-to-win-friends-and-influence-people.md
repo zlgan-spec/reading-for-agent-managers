@@ -32,10 +32,10 @@ It answers how to get people to like you, agree with you and change without rese
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Graham Weaver | How to break out of autopilot and create…, 2025-01-16, 01:04:08 | Lightning round, his "very, very practical book" | "There's a reason that people are still recommending it 100 years after it's written." |
-| Katie Dill | Building beautiful products with Stripe’s…, 2023-10-15, 01:23:30 | Lightning round, first; has read it four times | "people care first and foremost about themselves"; useful "as you think about leading teams" |
-| Upasna Gautam | An inside look at how CNN builds product, 2023-02-23, 51:21 | Lightning round, second | "I have to attribute a lot of my communication skills" to reading it at about 10 |
-| Carilu Dietrich | How to achieve hypergrowth in your…, 2023-04-30, 00:58:49 | Mid-episode, after a negotiation book Lenny asked about | "People don't want to hear about you. They want you to be thinking about them." |
+| Graham Weaver | [How to break out of autopilot and create…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/graham-weaver/transcript.md), 2025-01-16, 01:04:08 | Lightning round, his "very, very practical book" | "There's a reason that people are still recommending it 100 years after it's written." |
+| Katie Dill | [Building beautiful products with Stripe’s…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/katie-dill/transcript.md), 2023-10-15, 01:23:30 | Lightning round, first; has read it four times | "people care first and foremost about themselves"; useful "as you think about leading teams" |
+| Upasna Gautam | [An inside look at how CNN builds product](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/upasna-gautam/transcript.md), 2023-02-23, 51:21 | Lightning round, second | "I have to attribute a lot of my communication skills" to reading it at about 10 |
+| Carilu Dietrich | [How to achieve hypergrowth in your…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/carilu-dietrich/transcript.md), 2023-04-30, 00:58:49 | Mid-episode, after a negotiation book Lenny asked about | "People don't want to hear about you. They want you to be thinking about them." |
 
 Lenny also names it in two episodes (Carilu Dietrich, Matt Abrahams). Not counted. Quotes checked against transcripts, not audio.
 

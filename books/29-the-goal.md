@@ -32,11 +32,11 @@ It teaches systems and process thinking as a story rather than a textbook. Time 
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Casey Winters | How to sell your ideas and rise within…, 2022-07-21, 01:13:23 | Lightning round, first; also mid-episode in a later episode (2023-04-14, 37:36) | "explains how my brain works, pretty well" |
-| Pete Kazanjy | Founder-led sales, 2022-12-15, 00:55:33 | Lightning round, first; one of two books that inspired his company Atrium | "Sales organizations are just revenue factories"; systems thinking "in a way that's not a textbook" |
+| Casey Winters | [How to sell your ideas and rise within…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/casey-winters/transcript.md), 2022-07-21, 01:13:23 | Lightning round, first; also mid-episode in a later episode (2023-04-14, 37:36) | "explains how my brain works, pretty well" |
+| Pete Kazanjy | [Founder-led sales](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/pete-kazanjy/transcript.md), 2022-12-15, 00:55:33 | Lightning round, first; one of two books that inspired his company Atrium | "Sales organizations are just revenue factories"; systems thinking "in a way that's not a textbook" |
 | Vijay Iyengar | An inside look at Mixpanel’s product…, 2023-01-26, 42:02 | Lightning round, business pick | "written in this fast-paced thriller model"; teaches "the theory of constraints" |
-| Will Larson | The engineering mindset, 2024-01-07, 00:25:56 | Mid-episode, a strategy reading list | Names The Phoenix Project as "a modern rewrite of The Goal"; no direct recommendation |
-| Mike Krieger | Anthropic's CPO on what comes next, 2025-06-05, 00:13:54 | Mid-episode, on AI-written code exposing new bottlenecks | Uses it to explain bottlenecks; no recommendation |
+| Will Larson | [The engineering mindset](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/will-larson/transcript.md), 2024-01-07, 00:25:56 | Mid-episode, a strategy reading list | Names The Phoenix Project as "a modern rewrite of The Goal"; no direct recommendation |
+| Mike Krieger | [Anthropic's CPO on what comes next](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/mike-krieger/transcript.md), 2025-06-05, 00:13:54 | Mid-episode, on AI-written code exposing new bottlenecks | Uses it to explain bottlenecks; no recommendation |
 
 Quotes checked against transcripts, not audio.
 

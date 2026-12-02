@@ -8,7 +8,7 @@ body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 01-high-output-management.md
-source_sha256: bbe74c0b80b9dc34d310a8a0ad18a0d0ef075c0409f35ab393b02d39a58ffd4e
+source_sha256: c1249b73104cb1a51cb6c4e16157882a2e743e972d742cc5846bc07c2ee4f97d
 ---
 
 # High Output Management
@@ -37,17 +37,17 @@ Grove 把管理当作生产。用他自己的话说，全书最重要的一句�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| David Singleton | Building a culture of excellence, 2023-05-04, 01:22:17 | 闪电轮；开玩笑说 "most" 指 "integrate under the curve" | "really opened my eyes to how to get the most out of teams" |
-| Jeff Weinstein | Building product at Stripe, 2024-07-11, 02:21:20 | 闪电轮；开玩笑说它应该取代酒店抽屉里的圣经 | 作为管理者该怎么花时间；用 "the sum of everything I'm involved in" 衡量自己的工作 |
-| Brendan Foody | Why experts writing AI evals…, 2025-09-18, 01:03:31 | 闪电轮，三本中的第一本 | "a phenomenal book on running companies"；没有细节 |
-| Tomer Cohen | How LinkedIn became interesting, 2024-09-08, 00:59:38 | 闪电轮，排在 Mindset 和 Thinking, Fast and Slow 之后的第三本 | 讲基本功："your managerial skills should start from a B" |
-| Nabeel S. Qureshi | How Palantir built the ultimate founder factory, 2025-05-11, 01:31:05 | 闪电轮，排在 Impro 和 Shakespeare 之后的第三本 | 要读原书，不要读摘要：价值在 "how Andy Grove thinks" |
-| Nick Turley | Inside ChatGPT, 2025-08-09, 01:30:04 | 闪电轮，与 The Design of Everyday Things 并列的产品经典 | "extremely applicable in AI" |
-| Patrick Campbell | 10 lessons on bootstrapping a $200m business, 2023-02-19, 01:05:11 | 闪电轮 | 读过大约 20 遍；没有具体理由 |
+| David Singleton | [Building a culture of excellence](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/david-singleton/transcript.md), 2023-05-04, 01:22:17 | 闪电轮；开玩笑说 "most" 指 "integrate under the curve" | "really opened my eyes to how to get the most out of teams" |
+| Jeff Weinstein | [Building product at Stripe](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jeff-weinstein/transcript.md), 2024-07-11, 02:21:20 | 闪电轮；开玩笑说它应该取代酒店抽屉里的圣经 | 作为管理者该怎么花时间；用 "the sum of everything I'm involved in" 衡量自己的工作 |
+| Brendan Foody | [Why experts writing AI evals…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/brendan-foody/transcript.md), 2025-09-18, 01:03:31 | 闪电轮，三本中的第一本 | "a phenomenal book on running companies"；没有细节 |
+| Tomer Cohen | [How LinkedIn became interesting](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tomer-cohen/transcript.md), 2024-09-08, 00:59:38 | 闪电轮，排在 Mindset 和 Thinking, Fast and Slow 之后的第三本 | 讲基本功："your managerial skills should start from a B" |
+| Nabeel S. Qureshi | [How Palantir built the ultimate founder factory](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nabeel-s-qureshi/transcript.md), 2025-05-11, 01:31:05 | 闪电轮，排在 Impro 和 Shakespeare 之后的第三本 | 要读原书，不要读摘要：价值在 "how Andy Grove thinks" |
+| Nick Turley | [Inside ChatGPT](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nick-turley/transcript.md), 2025-08-09, 01:30:04 | 闪电轮，与 The Design of Everyday Things 并列的产品经典 | "extremely applicable in AI" |
+| Patrick Campbell | [10 lessons on bootstrapping a $200m business](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/patrick-campbell/transcript.md), 2023-02-19, 01:05:11 | 闪电轮 | 读过大约 20 遍；没有具体理由 |
 | Wes Kao | Become a better communicator, 2025-04-06, 01:22:46 | 闪电轮 | "a classic"；未给出理由 |
-| Nikita Miller | Driving alignment within teams…, 2023-04-06, 55:23 | 闪电轮，在诗歌和 Baldwin 之后："back to software" | 未给出理由 |
-| Matt Mochary | Are your fears giving you terrible advice?, 2023-01-17, 00:15:55 | 节目中间：公司失败后，他在找怎样才能做得更好 | "Oh my God, here are all the answers" |
-| Drew Houston | Behind the founder, 2025-01-09, 00:23:55 | 节目中间，在 Only the Paranoid Survive 之后 | "my introduction to management" |
+| Nikita Miller | [Driving alignment within teams…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nikita-miller/transcript.md), 2023-04-06, 55:23 | 闪电轮，在诗歌和 Baldwin 之后："back to software" | 未给出理由 |
+| Matt Mochary | [Are your fears giving you terrible advice?](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/matt-mochary/transcript.md), 2023-01-17, 00:15:55 | 节目中间：公司失败后，他在找怎样才能做得更好 | "Oh my God, here are all the answers" |
+| Drew Houston | [Behind the founder](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/drew-houston/transcript.md), 2025-01-09, 00:23:55 | 节目中间，在 Only the Paranoid Survive 之后 | "my introduction to management" |
 | Sebastian Barrios | Inside Mercado Libre, 2025-06-08 | 仅节目简介；未找到引文 | 未知 |
 
 主持人：在 Julie Zhuo 那一期（2025-09-21, 00:08:29），Lenny 称她的书是 "the modern-day high output management"，并说这本书 "out of date in a lot of ways"。这不是嘉宾推荐。

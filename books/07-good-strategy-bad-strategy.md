@@ -33,10 +33,10 @@ It answers how to tell a real strategy from a list of ambitions, with cases from
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
 | Benjamin Mann | Anthropic co-founder episode, 01:10:20 | Lightning round, second of three | "one of the best strategy books I've read" |
-| Lane Shackleton | What sets great teams apart, 2023-10-01, 01:21:51 | Lightning round, third | "Very simple framework that I've reused a bunch." |
-| Will Larson | The engineering mindset, 2024-01-07, 01:12:11 | Lightning round; also recommended twice mid-episode | "probably the right starting point" for strategy (00:25:26) |
-| Jag Duggal | Be fundamentally different, not…, 2024-05-16, 00:45:41 | Mid-episode, on what strategy is | Rumelt describes "what strategy isn't" |
-| Chandra Janakiraman | An operator’s guide to product strategy, 2025-01-26, 00:11:11 | Mid-episode, listing sources for his strategy framework | One of the "excellent materials on strategy" |
+| Lane Shackleton | [What sets great teams apart](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/lane-shackleton/transcript.md), 2023-10-01, 01:21:51 | Lightning round, third | "Very simple framework that I've reused a bunch." |
+| Will Larson | [The engineering mindset](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/will-larson/transcript.md), 2024-01-07, 01:12:11 | Lightning round; also recommended twice mid-episode | "probably the right starting point" for strategy (00:25:26) |
+| Jag Duggal | [Be fundamentally different, not…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jag-duggal/transcript.md), 2024-05-16, 00:45:41 | Mid-episode, on what strategy is | Rumelt describes "what strategy isn't" |
+| Chandra Janakiraman | [An operator’s guide to product strategy](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/chandra-janakiraman/transcript.md), 2025-01-26, 00:11:11 | Mid-episode, listing sources for his strategy framework | One of the "excellent materials on strategy" |
 
 Richard Rumelt's own episode (2024-01-21) is not counted.
 

@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 41-zero-to-one.md
-source_sha256: d85ece06384006372ea4ab71a332f1ad7c543299ab886d59d79184b281452c96
+source_sha256: 1fa5d782a6b4088f23cb002d6ec64cbfc42d62767fa73d073c3330d99d672dcf
 ---
 
 # Zero to One
@@ -35,10 +35,10 @@ Thiel 认为进步来自创造新事物（从 0 到 1），而不是复制（从
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Brendan Foody | Why experts writing AI evals is…, 2025-09-18, 01:03:31 | 闪电轮，排在 High Output Management 之后的第二本 | "of course is a classic"；未给出理由 |
-| Garrett Lord | Inside the expert network training…, 2025-08-24, 01:04:11 | 闪电轮，第一本 | 创办公司时读的 |
+| Brendan Foody | [Why experts writing AI evals is…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/brendan-foody/transcript.md), 2025-09-18, 01:03:31 | 闪电轮，排在 High Output Management 之后的第二本 | "of course is a classic"；未给出理由 |
+| Garrett Lord | [Inside the expert network training…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/garrett-lord/transcript.md), 2025-08-24, 01:04:11 | 闪电轮，第一本 | 创办公司时读的 |
 | Gibson Biddle | Gibson Biddle episode, 09:05 | 节目中间，讲让客户惊喜 | 创业者的工作是 "to find out something that's 10X better" |
-| Nabeel S. Qureshi | How Palantir built the ultimate founder…, 2025-05-11, 00:16:29 | 节目中间，讲 Palantir 为何避免头衔 | 不是推荐：引用了书中关于头衔的论点 |
+| Nabeel S. Qureshi | [How Palantir built the ultimate founder…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/nabeel-s-qureshi/transcript.md), 2025-05-11, 00:16:29 | 节目中间，讲 Palantir 为何避免头衔 | 不是推荐：引用了书中关于头衔的论点 |
 
 引文对照逐字稿核对，未对照音频。Gibson Biddle 那一期，档案里的标题和日期属于另一期；按说话人标签和内容认定。
 

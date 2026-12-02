@@ -32,10 +32,10 @@ It answers how a product earns unprompted, repeated use, and closes with a chapt
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Ravi Mehta | How to build your product strategy stack, 2023-01-19, 01:15:42 | Lightning round, first, before Working Backwards | "such an effective model for thinking about how to create products that are engaging" |
-| Sean Ellis | The original growth hacker reveals his…, 2024-09-05, 01:35:20 | Lightning round; earlier, mid-episode (00:19:14), he used its investment step to explain product-market-fit survey answers | "I recommend that always" |
-| Gia Laudi | Customer-led growth, 2022-09-29, 01:00:23 | Lightning round, marketing books, second after Obviously Awesome | "That one was great too"; no reason |
-| Annie Pearl | Behind the scenes of Calendly’s rapid…, 2023-02-26, 00:58:20 | Lightning round, third of three | None |
+| Ravi Mehta | [How to build your product strategy stack](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ravi-mehta/transcript.md), 2023-01-19, 01:15:42 | Lightning round, first, before Working Backwards | "such an effective model for thinking about how to create products that are engaging" |
+| Sean Ellis | [The original growth hacker reveals his…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/sean-ellis/transcript.md), 2024-09-05, 01:35:20 | Lightning round; earlier, mid-episode (00:19:14), he used its investment step to explain product-market-fit survey answers | "I recommend that always" |
+| Gia Laudi | [Customer-led growth](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/gia-laudi/transcript.md), 2022-09-29, 01:00:23 | Lightning round, marketing books, second after Obviously Awesome | "That one was great too"; no reason |
+| Annie Pearl | [Behind the scenes of Calendly’s rapid…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/annie-pearl/transcript.md), 2023-02-26, 00:58:20 | Lightning round, third of three | None |
 
 Nir Eyal's own episode is not counted. The transcript renders Sean Ellis's line as "Muriel's Hooked". Quotes checked against transcripts, not audio.
 

@@ -32,11 +32,11 @@ It answers how to build the operating system of a company as it scales: goals, p
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Claire Vo | Bending the universe in your favor, 2024-04-07, 01:19:46 | Lightning round, with High Growth Handbook | "solid playbook answers to 80%, 90% of everyday leadership scaling people questions" |
-| Megan Cook | Lessons from Atlassian, 2024-02-04, 01:10:49 | Lightning round, first | What she sends her managers: "really useful tactical things, templates" |
-| Maggie Crowley | Mastering product strategy and growing…, 2023-11-05, 01:15:27 | Lightning round, "bonus third one" | "more like a desk reference" |
-| Eeke de Milliano | How to foster innovation and big thinking, 2023-02-02, 00:59:08 | Lightning round, before publication; she helped with the first draft | "I still recommend the tactics in there" |
-| Molly Graham | “I like being scared”: Molly Graham’s…, 2026-01-04, 00:51:03 | Mid-episode, on goals and alignment | Quotes its line "strategy should hurt" |
+| Claire Vo | [Bending the universe in your favor](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/claire-vo/transcript.md), 2024-04-07, 01:19:46 | Lightning round, with High Growth Handbook | "solid playbook answers to 80%, 90% of everyday leadership scaling people questions" |
+| Megan Cook | [Lessons from Atlassian](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/megan-cook/transcript.md), 2024-02-04, 01:10:49 | Lightning round, first | What she sends her managers: "really useful tactical things, templates" |
+| Maggie Crowley | [Mastering product strategy and growing…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/maggie-crowley/transcript.md), 2023-11-05, 01:15:27 | Lightning round, "bonus third one" | "more like a desk reference" |
+| Eeke de Milliano | [How to foster innovation and big thinking](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/eeke-de-milliano/transcript.md), 2023-02-02, 00:59:08 | Lightning round, before publication; she helped with the first draft | "I still recommend the tactics in there" |
+| Molly Graham | [“I like being scared”: Molly Graham’s…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/molly-graham/transcript.md), 2026-01-04, 00:51:03 | Mid-episode, on goals and alignment | Quotes its line "strategy should hurt" |
 
 Claire Hughes Johnson's own episode (2023-03-05) is not counted.
 

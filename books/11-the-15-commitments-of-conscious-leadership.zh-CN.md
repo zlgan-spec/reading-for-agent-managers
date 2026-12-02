@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 11-the-15-commitments-of-conscious-leadership.md
-source_sha256: 4b79b59cb438b3512ce7227cb43a4d979cf94222de0d733607967ed86e578569
+source_sha256: b83e4aea96fa346fba0ce813036237815c2c97abbd2cba3bfa106979f191d3c3
 ---
 
 # The 15 Commitments of Conscious Leadership
@@ -35,13 +35,13 @@ Jim Dethmer, Diana Chapman & Kaley Warner Klemp · 管理 · 7 位嘉宾提及 �
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| John Mark Nickels | Conscious leadership: Unlocking vision…, 2024-10-06, 01:07:41 | 闪电轮，第一本；作者曾是他的教练 | 讲软技能时 "the best one" |
-| Jonny Miller | Managing nerves, anxiety, and burnout, 2024-01-28, 01:04:53 | 闪电轮，第二本 | "the best leadership book that I've come across" |
-| Ken Norton | How to unlock your product leadership…, 2022-07-24, 01:08:55 | 闪电轮；节目中间也提过（00:42:26） | "fantastic"；作者网站上有不少免费内容 |
-| Rachel Lockett | A guide to difficult conversations…, 2025-11-23, 01:42:16 | 闪电轮；节目中间也提过（01:22:56） | 承担 "a hundred percent responsibility" |
-| Kenneth Berger | Why not asking for what you want is…, 2024-05-19, 01:07:02 | 闪电轮书单末尾 | 大多数自我成长书缺少的 "some direction" |
-| Drew Houston | Behind the founder, 2025-01-09, 01:41:47 | 节目中间，讲把事情揽下来；他称为 "Principles" | "it has really helped me on that front" |
-| Paige Costello | How to ask the right questions, project…, 2023-07-09, 00:35:02 | 节目中间；她公司每个新员工都会拿到一本 | "For me at least, it was transformational" |
+| John Mark Nickels | [Conscious leadership: Unlocking vision…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/john-mark-nickels/transcript.md), 2024-10-06, 01:07:41 | 闪电轮，第一本；作者曾是他的教练 | 讲软技能时 "the best one" |
+| Jonny Miller | [Managing nerves, anxiety, and burnout](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jonny-miller/transcript.md), 2024-01-28, 01:04:53 | 闪电轮，第二本 | "the best leadership book that I've come across" |
+| Ken Norton | [How to unlock your product leadership…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ken-norton/transcript.md), 2022-07-24, 01:08:55 | 闪电轮；节目中间也提过（00:42:26） | "fantastic"；作者网站上有不少免费内容 |
+| Rachel Lockett | [A guide to difficult conversations…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/rachel-lockett/transcript.md), 2025-11-23, 01:42:16 | 闪电轮；节目中间也提过（01:22:56） | 承担 "a hundred percent responsibility" |
+| Kenneth Berger | [Why not asking for what you want is…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/kenneth-berger/transcript.md), 2024-05-19, 01:07:02 | 闪电轮书单末尾 | 大多数自我成长书缺少的 "some direction" |
+| Drew Houston | [Behind the founder](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/drew-houston/transcript.md), 2025-01-09, 01:41:47 | 节目中间，讲把事情揽下来；他称为 "Principles" | "it has really helped me on that front" |
+| Paige Costello | [How to ask the right questions, project…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/paige-costello/transcript.md), 2023-07-09, 00:35:02 | 节目中间；她公司每个新员工都会拿到一本 | "For me at least, it was transformational" |
 
 引文对照逐字稿核对，未对照音频。
 

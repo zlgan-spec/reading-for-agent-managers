@@ -32,9 +32,9 @@ It asks how to measure what looks unmeasurable, and answers with calibrated esti
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Ben Williams | How Snyk built a product-led growth…, 2022-11-06, 01:25:34 | Lightning round, first of three | For "anyone with more than a passing interest in data" |
-| Ethan Smith | The ultimate guide to AEO: How to get…, 2025-09-14, 01:04:25 | Lightning round, third after emotional-intelligence and persuasion books | "about measuring things that are not immediately obvious to measure" |
-| John Cutler | What differentiates the…, 2023-01-15, 01:32:11 | Lightning round, first | Answers people at Amplitude asking "which metric to measure" |
+| Ben Williams | [How Snyk built a product-led growth…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ben-williams/transcript.md), 2022-11-06, 01:25:34 | Lightning round, first of three | For "anyone with more than a passing interest in data" |
+| Ethan Smith | [The ultimate guide to AEO: How to get…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ethan-smith/transcript.md), 2025-09-14, 01:04:25 | Lightning round, third after emotional-intelligence and persuasion books | "about measuring things that are not immediately obvious to measure" |
+| John Cutler | [What differentiates the…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/john-cutler/transcript.md), 2023-01-15, 01:32:11 | Lightning round, first | Answers people at Amplitude asking "which metric to measure" |
 
 Quotes checked against transcripts, not audio.
 

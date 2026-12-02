@@ -32,9 +32,9 @@ It answers how to make and review decisions when luck and hidden information mat
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Maggie Crowley | Mastering product strategy and growing as…, 2023-11-05, 01:15:27 | Lightning round, second | "Coming back to the point about being able to make bets" |
-| Patrick Campbell | 10 lessons on bootstrapping a $200m…, 2023-02-19, 01:05:26 | Lightning round, after High Output Management | "a good book to share with people so that they can think about things and get on board with that" |
-| Stewart Butterfield | Mental models for building products…, 2025-11-20, 01:14:52 | Mid-episode, asked whether founders should persevere or pivot | "you have to really be coldly rational" |
+| Maggie Crowley | [Mastering product strategy and growing as…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/maggie-crowley/transcript.md), 2023-11-05, 01:15:27 | Lightning round, second | "Coming back to the point about being able to make bets" |
+| Patrick Campbell | [10 lessons on bootstrapping a $200m…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/patrick-campbell/transcript.md), 2023-02-19, 01:05:26 | Lightning round, after High Output Management | "a good book to share with people so that they can think about things and get on board with that" |
+| Stewart Butterfield | [Mental models for building products…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/stewart-butterfield/transcript.md), 2025-11-20, 01:14:52 | Mid-episode, asked whether founders should persevere or pivot | "you have to really be coldly rational" |
 
 Annie Duke's own episode is not counted. Quotes checked against transcripts, not audio.
 

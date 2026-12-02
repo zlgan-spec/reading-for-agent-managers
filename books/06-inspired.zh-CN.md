@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 06-inspired.md
-source_sha256: a79bd0ca25cf4c1585b03e94c96941a90beb1d3cc9775422ddb0c11dfe067a87
+source_sha256: 66fe9d65e79cdeab289c9c7ef59f50e5ce860ea42de9c54d0b66bd47d456a206
 ---
 
 # Inspired
@@ -35,10 +35,10 @@ Cagan 讲产品发现的手册：在工程动手之前，先找到一个有价�
 
 | 嘉宾 | 节目，时间 | 场景 | 给出的理由 |
 |---|---|---|---|
-| Christine Itwaru | Understanding the role of product ops, 2023-02-16, 00:57:28 | 闪电轮，三本中的第一本 | "one of the reasons I really fell in love with the product" |
-| Shaun Clowes | Why great AI products are all about the…, 2024-12-29, 01:14:23 | 闪电轮，排在 The Lean Startup 之后的第二本 | "an oldie but a goodie"；"a lot of the key lessons of product management" |
-| Itamar Gilad | Becoming evidence-guided, 2023-09-21, 01:07:13 | 闪电轮，作为 SVPG 系列 | "every product manager should read them" |
-| Christian Idiodi | The essence of product management, 2023-12-21, 01:22:59 | 闪电轮；Idiodi 是 SVPG 的合伙人 | 点名 SVPG 自己的书；未给出理由 |
+| Christine Itwaru | [Understanding the role of product ops](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/christine-itwaru/transcript.md), 2023-02-16, 00:57:28 | 闪电轮，三本中的第一本 | "one of the reasons I really fell in love with the product" |
+| Shaun Clowes | [Why great AI products are all about the…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/shaun-clowes/transcript.md), 2024-12-29, 01:14:23 | 闪电轮，排在 The Lean Startup 之后的第二本 | "an oldie but a goodie"；"a lot of the key lessons of product management" |
+| Itamar Gilad | [Becoming evidence-guided](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/itamar-gilad/transcript.md), 2023-09-21, 01:07:13 | 闪电轮，作为 SVPG 系列 | "every product manager should read them" |
+| Christian Idiodi | [The essence of product management](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/christian-idiodi/transcript.md), 2023-12-21, 01:22:59 | 闪电轮；Idiodi 是 SVPG 的合伙人 | 点名 SVPG 自己的书；未给出理由 |
 
 Marty Cagan 自己的几期不计。
 

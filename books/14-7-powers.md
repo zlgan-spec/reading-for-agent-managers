@@ -33,8 +33,8 @@ It answers what makes a business durable, and when in a company's life each powe
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
 | Gustav Söderström | The science of product, big bets, and…, 2023-05-21, 01:16:08 | Lightning round, first, for product people | "No strategy framework is right, but having one is better than none." |
-| Jeff Weinstein | Building product at Stripe: craft…, 2024-07-11, 02:23:22 | Lightning round, third | "it walks through many of the business powers and moats a company can have" |
-| Grant Lee | “Dumbest idea I’ve heard” to $100M ARR…, 2025-11-13, 01:48:49 | Late in the episode, books for founders after product-market fit | For "how to build a durable business" |
+| Jeff Weinstein | [Building product at Stripe: craft…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jeff-weinstein/transcript.md), 2024-07-11, 02:23:22 | Lightning round, third | "it walks through many of the business powers and moats a company can have" |
+| Grant Lee | [“Dumbest idea I’ve heard” to $100M ARR…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/grant-lee/transcript.md), 2025-11-13, 01:48:49 | Late in the episode, books for founders after product-market fit | For "how to build a durable business" |
 
 Hamilton Helmer's own episode is not counted.
 

@@ -32,9 +32,9 @@ It asks how to decide and test an idea before building it, and answers with a fi
 
 | Guest | Episode, time | Context | Reason given |
 |---|---|---|---|
-| Jiaona Zhang | Building minimum lovable products…, 2023-07-02, 00:58:50 | Lightning round, first; calls it "the Design Sprint by Google" | None |
-| Ben Williams | How Snyk built a product-led growth…, 2022-11-06, 01:25:34 | Lightning round; names Sprint but picks the authors' Make Time | "I love that book"; no reason for Sprint |
-| Varun Parmar | An inside look at how Miro builds product, 2023-04-20, 00:09:16 | Mid-episode, on validating hypotheses at Miro; names the method, not the book | Prototype and validate "In a short five-day window" |
+| Jiaona Zhang | [Building minimum lovable products…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jiaona-zhang/transcript.md), 2023-07-02, 00:58:50 | Lightning round, first; calls it "the Design Sprint by Google" | None |
+| Ben Williams | [How Snyk built a product-led growth…](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ben-williams/transcript.md), 2022-11-06, 01:25:34 | Lightning round; names Sprint but picks the authors' Make Time | "I love that book"; no reason for Sprint |
+| Varun Parmar | [An inside look at how Miro builds product](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/varun-parmar/transcript.md), 2023-04-20, 00:09:16 | Mid-episode, on validating hypotheses at Miro; names the method, not the book | Prototype and validate "In a short five-day window" |
 
 The authors' own episode is not counted.
 
