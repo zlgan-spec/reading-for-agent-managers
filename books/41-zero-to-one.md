@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Peter Thiel & Blake Masters · Startup · 4 guest mentions · Chinese edition: 《从0到1》
 
+Get the book: [English edition, Open Library](https://openlibrary.org/books/OL25648567M) · [Chinese edition, Douban](https://book.douban.com/subject/26297606/)
+
 ## 1. Overview
 
 Thiel argues that progress comes from creating new things (0 to 1), not copying (1 to n), and that a startup should aim for a monopoly, not competition.

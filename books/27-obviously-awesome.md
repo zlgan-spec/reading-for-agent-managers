@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 April Dunford · Product · 5 guest mentions · Chinese edition: 《定位十步法》
 
+Get the book: [English edition, author's site](https://www.aprildunford.com/obviously-awesome)
+
 ## 1. Overview
 
 Dunford's step-by-step process for positioning a product so customers understand what it is and why it is better.

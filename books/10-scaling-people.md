@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Claire Hughes Johnson · Management · 7 guest mentions
 
+Get the book: [English edition, Stripe Press](https://stripe.press/book/scaling-people)
+
 ## 1. Overview
 
 A manager's handbook from Stripe's former COO, full of frameworks, templates and operating rhythms for growing teams.

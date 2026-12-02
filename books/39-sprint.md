@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Jake Knapp, John Zeratsky & Braden Kowitz · Product · 4 guest mentions · Chinese edition: 《设计冲刺》
 
+Get the book: [English edition, authors' site](https://www.character.vc/sprint) · [Chinese edition, Douban](https://book.douban.com/subject/26837959/)
+
 ## 1. Overview
 
 Three then-partners at Google Ventures describe a five-day process for answering a big product question with a prototype and real customers.

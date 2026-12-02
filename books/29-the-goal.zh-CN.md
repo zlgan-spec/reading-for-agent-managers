@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 29-the-goal.md
-source_sha256: 2c4484ec36ffa34917d6fe030d7c6f380caceb118fecf4ba479402877c36f5fa
+source_sha256: 0756bccbccf52e83e056ffa6d829d2b985fb3070e78875c432ed891fb8ef1002
 ---
 
 # The Goal
@@ -16,6 +16,8 @@ source_sha256: 2c4484ec36ffa34917d6fe030d7c6f380caceb118fecf4ba479402877c36f5fa
 [English](29-the-goal.md) · **中文**
 
 Eliyahu M. Goldratt & Jeff Cox · 小说 · 5 位嘉宾提及 · 中文版：《目标》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/3859892/) · [英文版，North River Press](https://northriverpress.com/the-goal-30th-anniversary-edition/)
 
 ## 1. 概览
 

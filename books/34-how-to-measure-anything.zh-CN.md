@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 34-how-to-measure-anything.md
-source_sha256: a645cc09a85c9ecf6c82511be90957cac6a9f0a28a6dd9a475b5b9d63d26fc90
+source_sha256: c1f60aee0d1f51980fc40421cf7766832ebfa9d009b02fcb85ffb64d23ea30f6
 ---
 
 # How to Measure Anything
@@ -16,6 +16,8 @@ source_sha256: a645cc09a85c9ecf6c82511be90957cac6a9f0a28a6dd9a475b5b9d63d26fc90
 [English](34-how-to-measure-anything.md) · **中文**
 
 Douglas W. Hubbard · 思考 · 4 位嘉宾提及 · 中文版：《数据化决策》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/36077485/) · [英文版，Wiley](https://www.wiley.com/en-us/How+to+Measure+Anything%3A+Finding+the+Value+of+Intangibles+in+Business%2C+3rd+Edition-p-9781118539279)
 
 ## 1. 概览
 

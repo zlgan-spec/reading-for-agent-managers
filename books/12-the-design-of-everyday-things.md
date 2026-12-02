@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Don Norman · Design · 7 guest mentions · Chinese edition: 《设计心理学1》
 
+Get the book: [Chinese edition, Douban](https://book.douban.com/subject/26102860/)
+
 ## 1. Overview
 
 Why people struggle with doors, stoves and software: the fault is usually the design. Norman introduces affordances, signifiers, mapping and feedback.

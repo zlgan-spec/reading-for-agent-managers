@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Robert B. Cialdini · Communication · 4 guest mentions · Chinese edition: 《影响力》
 
+Get the book: [English edition, Open Library](https://openlibrary.org/books/OL3179378M) · [Chinese edition, Douban](https://book.douban.com/subject/35637771/)
+
 ## 1. Overview
 
 Cialdini explains why people say yes: shortcuts that usually work, and how "compliance professionals" exploit them.

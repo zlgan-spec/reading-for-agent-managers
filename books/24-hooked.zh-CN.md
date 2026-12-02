@@ -8,7 +8,7 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 24-hooked.md
-source_sha256: 2027f0f1d33c7f08192aa092fd8cd5e2db7fa00d966f92e6b2be28e70c1977be
+source_sha256: 00e13f74b94215ed0a6e978c3431336213cde2cc5ce969f854ceb07b7a1a3c91
 ---
 
 # Hooked
@@ -16,6 +16,8 @@ source_sha256: 2027f0f1d33c7f08192aa092fd8cd5e2db7fa00d966f92e6b2be28e70c1977be
 [English](24-hooked.md) · **中文**
 
 Nir Eyal · 产品 · 5 位嘉宾提及 · 中文版：《上瘾》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/27030507/) · [英文版，Open Library](https://openlibrary.org/books/OL27172184M)
 
 ## 1. 概览
 

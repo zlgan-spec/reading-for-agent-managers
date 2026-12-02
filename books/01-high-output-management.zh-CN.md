@@ -8,7 +8,7 @@ body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 01-high-output-management.md
-source_sha256: c1249b73104cb1a51cb6c4e16157882a2e743e972d742cc5846bc07c2ee4f97d
+source_sha256: a87cdd2f6aa5f7dcb207556f9ac51c94866d1f9f30ecd0503bdf0ca77552848e
 ---
 
 # High Output Management
@@ -16,6 +16,8 @@ source_sha256: c1249b73104cb1a51cb6c4e16157882a2e743e972d742cc5846bc07c2ee4f97d
 [English](01-high-output-management.md) · **中文**
 
 Andrew S. Grove · 管理 · 11 位嘉宾提及 · 中文版：《格鲁夫给经理人的第一课》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/5431183/) · [英文版，Penguin Random House](https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove-former-chairman-and-ceo-of-intel/)
 
 ## 1. 概览
 

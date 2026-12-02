@@ -8,7 +8,7 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 36-mindset.md
-source_sha256: 124ead4ea61bea6ec0aa96527254561a50bc95d5d624ae7e459489fe8ad23c4e
+source_sha256: 57d69454f34411e3cd11879f27910e5994ee5e3cd7a0f0e00bf18e90d353114c
 ---
 
 # Mindset
@@ -16,6 +16,8 @@ source_sha256: 124ead4ea61bea6ec0aa96527254561a50bc95d5d624ae7e459489fe8ad23c4e
 [English](36-mindset.md) · **中文**
 
 Carol S. Dweck · 思考 · 4 位嘉宾提及 · 中文版：《终身成长》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/27154533/) · [英文版，Penguin Random House](https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-phd/)
 
 ## 1. 概览
 

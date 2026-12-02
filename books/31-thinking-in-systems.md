@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Donella H. Meadows · Thinking · 5 guest mentions · Chinese edition: 《系统之美》
 
+Get the book: [English edition, Open Library](https://openlibrary.org/books/OL27091993M) · [Chinese edition, Douban](https://book.douban.com/subject/36675575/)
+
 ## 1. Overview
 
 A short, nontechnical primer on systems: stocks, flows and feedback loops explain why systems behave as they do, and where to intervene to change them.

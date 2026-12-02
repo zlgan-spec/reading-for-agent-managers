@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Jim Dethmer, Diana Chapman & Kaley Warner Klemp · Management · 7 guest mentions · Chinese edition: 《正念领导力》
 
+Get the book: [English edition, Penguin UK](https://www.penguin.co.uk/books/476151/the-15-commitments-of-conscious-leadership-by-kemp-diana-chapman-jim-dethmer-and-kaley-warner/9781804963074) · [Chinese edition, Douban](https://book.douban.com/subject/35493623/)
+
 ## 1. Overview
 
 Fifteen commitments for leading from curiosity instead of fear, built on one question: am I "above the line" (open, learning) or "below the line" (defensive, right)?

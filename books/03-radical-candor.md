@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Kim Scott · Management · 10 guest mentions · Chinese edition: 《绝对坦率》
 
+Get the book: [English edition, Internet Archive](https://archive.org/details/radicalcandorbek0000scot) · [Chinese edition, Douban](https://book.douban.com/subject/34442779/)
+
 ## 1. Overview
 
 Scott's rule for bosses: care personally and challenge directly at the same time. Without care, criticism becomes "obnoxious aggression"; without challenge, care becomes "ruinous empathy".

@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Liu Cixin · Novel · 6 guest mentions · Chinese edition: 《三体》
 
+Get the book: [Chinese edition, Douban](https://book.douban.com/subject/2567698/)
+
 ## 1. Overview
 
 The first novel of the Remembrance of Earth's Past trilogy: during China's Cultural Revolution, a secret project makes contact with an alien civilisation living around three suns.

@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Elad Gil · Startup · 5 guest mentions · Chinese edition: 《高增长手册》
 
+Get the book: read free at the [official online edition](https://growth.eladgil.com/table-of-contents/) · [Chinese edition, Douban](https://book.douban.com/subject/35534467/)
+
 ## 1. Overview
 
 A tactical guide to scaling a startup from 10 or 20 employees to thousands: the CEO's role, the board, hiring, executives, organization, marketing, product, financing and M&A. Each chapter mixes Gil's advice with interviews of operators and investors.

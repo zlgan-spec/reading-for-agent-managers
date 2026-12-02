@@ -8,7 +8,7 @@ body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 15-build.md
-source_sha256: 75a0895854609dcf5c3ed9e60b3e1ffbfbb61052237964f0887d84835ed9a246
+source_sha256: 4ad1efedc44aa150ae7884b5a9a2c83cecb0a0d70306e8b177ca2f09f96ae089
 ---
 
 # Build
@@ -16,6 +16,8 @@ source_sha256: 75a0895854609dcf5c3ed9e60b3e1ffbfbb61052237964f0887d84835ed9a246
 [English](15-build.md) · **中文**
 
 Tony Fadell · 创业 · 6 位嘉宾提及 · 中文版：《创造》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/36071759/) · [英文版，Penguin UK](https://www.penguin.co.uk/books/442426/build-by-fadell-tony/9780552177757)
 
 ## 1. 概览
 

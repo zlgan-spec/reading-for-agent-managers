@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Geoffrey A. Moore · Product · 8 guest mentions · Chinese edition: 《跨越鸿沟》
 
+Get the book: [English edition, Open Library](https://openlibrary.org/books/OL24938793M) · [Chinese edition, Douban](https://book.douban.com/subject/36206088/)
+
 ## 1. Overview
 
 Moore argues that new technology products stall in a gap, the "chasm", between early adopters and pragmatic mainstream buyers. To cross it, pick one niche and deliver a "whole product" for it.

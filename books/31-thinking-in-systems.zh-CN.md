@@ -8,7 +8,7 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 31-thinking-in-systems.md
-source_sha256: 078eab4dc13d9c9303650b701d2191b226bf005fdeaa9f2e58d1090ada7633ba
+source_sha256: e90e335326a7e267a37f865c5d650f28d1e8d8ec6dcfc123bb7f159fe4349c0f
 ---
 
 # Thinking in Systems
@@ -16,6 +16,8 @@ source_sha256: 078eab4dc13d9c9303650b701d2191b226bf005fdeaa9f2e58d1090ada7633ba
 [English](31-thinking-in-systems.md) · **中文**
 
 Donella H. Meadows · 思考 · 5 位嘉宾提及 · 中文版：《系统之美》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/36675575/) · [英文版，Open Library](https://openlibrary.org/books/OL27091993M)
 
 ## 1. 概览
 

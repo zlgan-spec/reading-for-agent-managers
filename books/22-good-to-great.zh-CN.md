@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 22-good-to-great.md
-source_sha256: 4d1bda20d50ea0e98a25acfc090cc1ed175f0f6d024da249bec59a6be0036203
+source_sha256: 0432872a7b3201ac7d3f553161a97ad68eeae1399bf3f038d3020ffbf5c855fd
 ---
 
 # Good to Great
@@ -16,6 +16,8 @@ source_sha256: 4d1bda20d50ea0e98a25acfc090cc1ed175f0f6d024da249bec59a6be0036203
 [English](22-good-to-great.md) · **中文**
 
 Jim Collins · 战略 · 5 位嘉宾提及 · 中文版：《从优秀到卓越》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/34882512/) · [英文版，Google Books](https://books.google.com/books/about/Good_to_Great.html?id=pJNt2ZFFT3sC)
 
 ## 1. 概览
 

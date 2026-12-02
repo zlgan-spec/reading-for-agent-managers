@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Nir Eyal · Product · 5 guest mentions · Chinese edition: 《上瘾》
 
+Get the book: [English edition, Open Library](https://openlibrary.org/books/OL27172184M) · [Chinese edition, Douban](https://book.douban.com/subject/27030507/)
+
 ## 1. Overview
 
 Eyal's Hook Model explains how products become habits: a trigger, an action, a variable reward, and an investment that brings the user back.

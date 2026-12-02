@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 18-the-lean-startup.md
-source_sha256: a0752cdf5d21df42340096372077936a06f5b92e27278007d30cadf4a8c5607a
+source_sha256: 24ac05a2551ddfa0939c43d9612ac68a3c42c29a5ac6c47b761dabce07cd105b
 ---
 
 # The Lean Startup
@@ -16,6 +16,8 @@ source_sha256: a0752cdf5d21df42340096372077936a06f5b92e27278007d30cadf4a8c5607a
 [English](18-the-lean-startup.md) · **中文**
 
 Eric Ries · 创业 · 6 位嘉宾提及 · 中文版：《精益创业》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/10945606/) · [英文版，Open Library](https://openlibrary.org/books/OL27876905M)
 
 ## 1. 概览
 

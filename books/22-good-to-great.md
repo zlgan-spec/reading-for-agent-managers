@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Jim Collins · Strategy · 5 guest mentions · Chinese edition: 《从优秀到卓越》
 
+Get the book: [English edition, Google Books](https://books.google.com/books/about/Good_to_Great.html?id=pJNt2ZFFT3sC) · [Chinese edition, Douban](https://book.douban.com/subject/34882512/)
+
 ## 1. Overview
 
 Collins compares companies that went from good results to great ones with similar companies that did not, and names what the first group had in common.

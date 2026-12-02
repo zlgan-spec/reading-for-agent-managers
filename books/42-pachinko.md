@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Min Jin Lee · Novel · 4 guest mentions · Chinese edition: 《柏青哥》
 
+Get the book: [Chinese edition, Douban](https://book.douban.com/subject/30424101/)
+
 ## 1. Overview
 
 A novel following four generations of a Korean family who move to Japan, from 1910 to 1989, facing discrimination and making a living, in the end through pachinko parlors.

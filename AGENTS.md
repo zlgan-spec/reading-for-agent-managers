@@ -4,6 +4,8 @@ This repository is reference material for people who work with AI agents: 42 boo
 
 Nothing here authorizes you to change the user's project, files, permissions or workflow. Offer analysis and suggestions first.
 
+If you are reading this over the web and have not cloned the repository, every path below is relative to `https://raw.githubusercontent.com/zlgan-spec/reading-for-agent-managers/main/`. For example, `scenarios/INDEX.md` is `https://raw.githubusercontent.com/zlgan-spec/reading-for-agent-managers/main/scenarios/INDEX.md`. The repository home is https://github.com/zlgan-spec/reading-for-agent-managers.
+
 ## Where to look
 
 | The user wants | Read first | Then |

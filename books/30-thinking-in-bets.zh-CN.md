@@ -8,7 +8,7 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 30-thinking-in-bets.md
-source_sha256: 5dd6b1528bd18b733006d90c695bdf7719e9e47f7275e8dba8409eec57a05596
+source_sha256: 988c01cbef13cdf9fcde33721e36fd74a324117f73185ea419f28b58d61a1337
 ---
 
 # Thinking in Bets
@@ -16,6 +16,8 @@ source_sha256: 5dd6b1528bd18b733006d90c695bdf7719e9e47f7275e8dba8409eec57a05596
 [English](30-thinking-in-bets.md) · **中文**
 
 Annie Duke · 思考 · 5 位嘉宾提及 · 中文版：《对赌》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/30347596/) · [英文版，Penguin Random House](https://www.penguinrandomhouse.com/books/552885/thinking-in-bets-by-annie-duke/9780735216358/)
 
 ## 1. 概览
 

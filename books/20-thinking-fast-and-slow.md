@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Daniel Kahneman · Thinking · 6 guest mentions · Chinese edition: 《思考，快与慢》
 
+Get the book: [English edition, Open Library](https://openlibrary.org/books/OL26208390M) · [Chinese edition, Douban](https://book.douban.com/subject/10785583/)
+
 ## 1. Overview
 
 Kahneman describes two modes of thought: fast, intuitive System 1 and slow, deliberate System 2, and the biases that come from relying on the first.

@@ -8,7 +8,7 @@ body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 37-monetizing-innovation.md
-source_sha256: 21564d7482975bf7f86a68d042613ac90eae939488d0cf544207f54535178d2e
+source_sha256: e7a7d81c0bd03081deb932f5d6cb784d8685f8efb2577b15c6a8a9dd541c557c
 ---
 
 # Monetizing Innovation
@@ -16,6 +16,8 @@ source_sha256: 21564d7482975bf7f86a68d042613ac90eae939488d0cf544207f54535178d2e
 [English](37-monetizing-innovation.md) · **中文**
 
 Madhavan Ramanujam & Georg Tacke · 产品 · 4 位嘉宾提及
+
+读这本书：[英文版，Wiley](https://www.wiley.com/en-us/Monetizing+Innovation%3A+How+Smart+Companies+Design+the+Product+Around+the+Price-p-9781119240860)
 
 ## 1. 概览
 

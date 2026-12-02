@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 17-shoe-dog.md
-source_sha256: 3014bf7c76c6ac14c16a058cce25f18f6a2dd03f9af29783696dcbca2342e453
+source_sha256: b94e018f328eee7779b755bf0fcf133c961f08357049bc854e1e29d7ab58675b
 ---
 
 # Shoe Dog
@@ -16,6 +16,8 @@ source_sha256: 3014bf7c76c6ac14c16a058cce25f18f6a2dd03f9af29783696dcbca2342e453
 [English](17-shoe-dog.md) · **中文**
 
 Phil Knight · 创业 · 6 位嘉宾提及 · 中文版：《鞋狗》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/26860776/)
 
 ## 1. 概览
 

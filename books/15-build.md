@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Tony Fadell · Startup · 6 guest mentions · Chinese edition: 《创造》
 
+Get the book: [English edition, Penguin UK](https://www.penguin.co.uk/books/442426/build-by-fadell-tony/9780552177757) · [Chinese edition, Douban](https://book.douban.com/subject/36071759/)
+
 ## 1. Overview
 
 Fadell's advice from building the iPod, the iPhone and Nest, organised in six parts that roughly follow his career: yourself, your career, your product, your business, your team, and being CEO.

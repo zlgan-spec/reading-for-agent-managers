@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Carol S. Dweck · Thinking · 4 guest mentions · Chinese edition: 《终身成长》
 
+Get the book: [English edition, Penguin Random House](https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-phd/) · [Chinese edition, Douban](https://book.douban.com/subject/27154533/)
+
 ## 1. Overview
 
 Dweck contrasts a fixed mindset, where ability is set, with a growth mindset, where ability develops through effort.

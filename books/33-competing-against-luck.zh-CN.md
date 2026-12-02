@@ -8,7 +8,7 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 33-competing-against-luck.md
-source_sha256: eaf9ab1fda63f553664c84d5a54c2c9de0292cfed0dabd6103bddfa2ec6d69a1
+source_sha256: ba67391878f3cfca24eb6b2dc3cdd68192f3112089b3e30d1835e39e18c721ec
 ---
 
 # Competing Against Luck
@@ -16,6 +16,8 @@ source_sha256: eaf9ab1fda63f553664c84d5a54c2c9de0292cfed0dabd6103bddfa2ec6d69a1
 [English](33-competing-against-luck.md) · **中文**
 
 Clayton M. Christensen, Taddy Hall, Karen Dillon & David S. Duncan · 产品 · 4 位嘉宾提及 · 中文版：《与运气竞争》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/30203403/) · [英文版，Christensen Institute](https://www.christenseninstitute.org/books/competing-against-luck/)
 
 ## 1. 概览
 

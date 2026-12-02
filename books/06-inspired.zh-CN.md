@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 06-inspired.md
-source_sha256: 66fe9d65e79cdeab289c9c7ef59f50e5ce860ea42de9c54d0b66bd47d456a206
+source_sha256: 91142d6cf948390ce1f73dead54c2c7145baf1ddd323cef87a74b3aa10287df0
 ---
 
 # Inspired
@@ -16,6 +16,8 @@ source_sha256: 66fe9d65e79cdeab289c9c7ef59f50e5ce860ea42de9c54d0b66bd47d456a206
 [English](06-inspired.md) · **中文**
 
 Marty Cagan · 产品 · 8 位嘉宾提及 · 中文版：《启示录》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/5914587/) · [英文版，Wiley](https://www.wiley.com/en-us/inspired-how-to-create-tech-products-customers-love-2nd-edition-p-9781119387503)
 
 ## 1. 概览
 

@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 28-switch.md
-source_sha256: 9482094d05c055580f1b50a448f407a7f2e088b84a27c2db8fc94d3edfda40e8
+source_sha256: e91fe1d21c6ced021ea407428fd8bacce056e05c5e46b75fa6c5b006873d9fe6
 ---
 
 # Switch
@@ -16,6 +16,8 @@ source_sha256: 9482094d05c055580f1b50a448f407a7f2e088b84a27c2db8fc94d3edfda40e8
 [English](28-switch.md) · **中文**
 
 Chip Heath & Dan Heath · 管理 · 5 位嘉宾提及 · 中文版：《瞬变》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/25828158/) · [英文版，Open Library](https://openlibrary.org/books/OL24234233M)
 
 ## 1. 概览
 

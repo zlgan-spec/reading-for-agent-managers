@@ -8,7 +8,7 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 23-high-growth-handbook.md
-source_sha256: 65297fc9cebd392723e96502af147a7d7b2b458b0873a070435a9b88abaa6de5
+source_sha256: e10dfb7d37bac0ada7c516eb0d8217e573e1f58ff6403d1dcfc28a46b4e88198
 ---
 
 # High Growth Handbook
@@ -16,6 +16,8 @@ source_sha256: 65297fc9cebd392723e96502af147a7d7b2b458b0873a070435a9b88abaa6de5
 [English](23-high-growth-handbook.md) · **中文**
 
 Elad Gil · 创业 · 5 位嘉宾提及 · 中文版：《高增长手册》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/35534467/) · [官方在线版](https://growth.eladgil.com/table-of-contents/)（免费）
 
 ## 1. 概览
 

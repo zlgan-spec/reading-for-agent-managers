@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Clayton M. Christensen · Strategy · 7 guest mentions · Chinese edition: 《创新者的窘境》
 
+Get the book: [English edition, Open Library](https://openlibrary.org/books/OL973965M) · [Chinese edition, Douban](https://book.douban.com/subject/35148452/)
+
 ## 1. Overview
 
 Christensen shows how well-run companies fail by doing everything right: listening to their best customers while cheaper, simpler "disruptive" technologies take the market from below.

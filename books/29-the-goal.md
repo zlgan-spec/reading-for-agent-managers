@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Eliyahu M. Goldratt & Jeff Cox · Novel · 5 guest mentions · Chinese edition: 《目标》
 
+Get the book: [English edition, North River Press](https://northriverpress.com/the-goal-30th-anniversary-edition/) · [Chinese edition, Douban](https://book.douban.com/subject/3859892/)
+
 ## 1. Overview
 
 A business novel. Plant manager Alex Rogo has three months to save his factory; a physicist, Jonah, teaches him by questions to find and relieve bottlenecks. Its subject is the theory of constraints.

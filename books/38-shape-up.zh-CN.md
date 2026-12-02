@@ -8,7 +8,7 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 38-shape-up.md
-source_sha256: 1cc2210d1f6da6461d09942e355b1187fd6d374137032147818b9d7838c16d85
+source_sha256: 711b8f494f511ab329f38d6f1496e4f90ff4fe716e3aa96e2fda9e87f632957c
 ---
 
 # Shape Up
@@ -16,6 +16,8 @@ source_sha256: 1cc2210d1f6da6461d09942e355b1187fd6d374137032147818b9d7838c16d85
 [English](38-shape-up.md) · **中文**
 
 Ryan Singer · 产品 · 4 位嘉宾提及
+
+读这本书：[官方在线版](https://basecamp.com/shapeup)（免费）
 
 ## 1. 概览
 

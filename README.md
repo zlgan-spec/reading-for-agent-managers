@@ -25,11 +25,15 @@ This repository organizes [the 42 books Lenny Rachitsky listed](https://x.com/le
 
 ## ⚡ Try it in 30 seconds
 
-Send this repository's link to your AI and add one line:
+Copy this whole block to your AI and replace the brackets with your problem:
 
 ```text
-Read AGENTS.md in this repository, then help me with this problem: [your problem]
+First read this file: https://raw.githubusercontent.com/zlgan-spec/reading-for-agent-managers/main/AGENTS.md
+It is the guide to Reading for Agent Managers (https://github.com/zlgan-spec/reading-for-agent-managers).
+Follow it to the relevant pages, then help me with this problem: [your problem]
 ```
+
+There is nothing to download. The address is already in the prompt.
 
 For example: *"My agents keep saying a task is done when it is not, and I spend my day checking their work."*
 
@@ -100,12 +104,13 @@ Each page covers how to tell the causes apart, what you can try, and which part 
 
 Three ways, from light to heavy.
 
-**1. Ask once.** The one-liner at the top of this page.
+**1. Ask once.** The block at the top of this page.
 
 **2. Have it remember to check.** Add this block to the `CLAUDE.md` or `AGENTS.md` of your own project. After that, your AI looks here when these situations come up:
 
 ```text
-In the situations below, check scenarios/INDEX.md in reading-for-agent-managers before answering:
+In the situations below, first read https://raw.githubusercontent.com/zlgan-spec/reading-for-agent-managers/main/scenarios/INDEX.md
+(the problem index of Reading for Agent Managers), read the matching problem page, then answer:
 - A handed-off task went off course, or was reported done but is not up to standard
 - Many rounds of revision and it still is not finished
 - A new session means explaining everything again
@@ -115,6 +120,8 @@ In the situations below, check scenarios/INDEX.md in reading-for-agent-managers 
 ```
 
 **3. Browse it yourself.** Start from the themes or the problem list above.
+
+If you have cloned the repository, replace the addresses in the two blocks with your local path.
 
 [AGENTS.md](AGENTS.md) tells an AI how to read the repository: find the matching problem page, go to the notes and section 7 of the specific book, and answer with sources. There is nothing to install.
 

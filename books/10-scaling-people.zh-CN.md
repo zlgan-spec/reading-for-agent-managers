@@ -8,7 +8,7 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 10-scaling-people.md
-source_sha256: 4f7e429f8dfad302ec4f6c2319f81ac96a660669135082c5793a16502753d326
+source_sha256: d3859578d7748930c3dc7a8074bc70371f1725c5f4ae08af6c2e738afb1ec507
 ---
 
 # Scaling People
@@ -16,6 +16,8 @@ source_sha256: 4f7e429f8dfad302ec4f6c2319f81ac96a660669135082c5793a16502753d326
 [English](10-scaling-people.md) · **中文**
 
 Claire Hughes Johnson · 管理 · 7 位嘉宾提及
+
+读这本书：[英文版，Stripe Press](https://stripe.press/book/scaling-people)
 
 ## 1. 概览
 

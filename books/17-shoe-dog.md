@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Phil Knight · Startup · 6 guest mentions · Chinese edition: 《鞋狗》
 
+Get the book: [Chinese edition, Douban](https://book.douban.com/subject/26860776/)
+
 ## 1. Overview
 
 Nike's co-founder tells the company's early years, from importing Japanese running shoes as Blue Ribbon Sports to near-bankruptcy and survival.

@@ -14,6 +14,8 @@ checked: 2026-12-02
 
 Andrew S. Grove · Management · 11 guest mentions · Chinese edition: 《格鲁夫给经理人的第一课》
 
+Get the book: [English edition, Penguin Random House](https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove-former-chairman-and-ceo-of-intel/) · [Chinese edition, Douban](https://book.douban.com/subject/5431183/)
+
 ## 1. Overview
 
 Grove treats management as production. In his words, the book's most important sentence is: "The output of a manager is the output of the organizational units under his or her supervision or influence."

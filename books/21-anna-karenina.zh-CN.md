@@ -8,7 +8,7 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 21-anna-karenina.md
-source_sha256: b74629f991d092d3077a7835936342585f1ecd1812d76270f814a2e233e7fa69
+source_sha256: b2b530cc47a271933085baf0a18624b900765d476965d4a8fdc858b1d97ff7f4
 ---
 
 # Anna Karenina
@@ -16,6 +16,8 @@ source_sha256: b74629f991d092d3077a7835936342585f1ecd1812d76270f814a2e233e7fa69
 [English](21-anna-karenina.md) · **中文**
 
 Leo Tolstoy · 小说 · 5 位嘉宾提及 · 中文版：《安娜·卡列尼娜》
+
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/2253380/) · [Project Gutenberg](https://www.gutenberg.org/ebooks/1399)（免费）
 
 ## 1. 概览
 
