@@ -8,14 +8,14 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 38-shape-up.md
-source_sha256: 88ac53adbae32ffe2500caf52ee195785a196a228023f2155da14bc4dc993bba
+source_sha256: c31153f4673832a4ccc14e757a130f6748de0b958916d970aadd198ce88df24a
 ---
 
 # Shape Up
 
-Ryan Singer · 产品 · 4 位嘉宾提及
+[English](38-shape-up.md) · **中文**
 
-[英文版](38-shape-up.md)
+Ryan Singer · 产品 · 4 位嘉宾提及
 
 ## 1. 概览
 
@@ -195,7 +195,6 @@ Singer 曾在 37signals（Basecamp）工作，并于 2019 年根据那里的产�
     - 怎样开始 Shape Up
     - 术语表
 
-
 先看第 3 章，讲胃口，以及固定时间、可变范围。
 
 ## 6. 笔记
@@ -218,7 +217,7 @@ Singer 从 appetite 讲起。先不问这件事要做多久，先定它值得花
 
 有一点不能照搬：到点了不是收下带着严重错误的结果的理由。预算用完、要紧的地方还不对，agent 应该说明并停下，说成做完了才是错。
 
-相关问题：[改了很多轮还收不了尾](../scenarios/s02-review-loops.md)
+相关问题：[改了很多轮还收不了尾](../scenarios/s02-review-loops.zh-CN.md)
 
 ## 8. 来源
 

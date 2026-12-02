@@ -1,50 +1,54 @@
-# 交出去的任务跑偏了
+# The task I handed off went off course
 
-[问题列表](INDEX.md)
+**English** · [中文](s01-delegation-drift.zh-CN.md)
 
-任务交出去，agent 做了很多，但不是你要的。你重新解释目标，把范围拉回来，关键的判断最后还是自己做。agent 跑得越多，你验收和沟通的负担越重。
+[All problems](INDEX.md)
 
-## 先分清是哪一种
+You hand a task over. The agent does a lot, and it is not what you wanted. You explain the goal again, pull the scope back, and end up making the key calls yourself. The more the agent runs, the heavier your load of checking and explaining.
 
-- 问题没说清。你和 agent 对到底要改善什么，理解不一样。
-- 界限没交代。什么不能动、最多花多少、哪些事它无权做，没有写。
-- 材料或能力不够。目标再清楚，它手里也没有做成这件事的条件。
-- 你管得太细。已经交给它的小决定，你又一个个改回来。
+## Tell which kind it is
 
-前两种靠把任务说清楚能解决。第三种换措辞没用，要补材料或换做法。第四种要改的是你自己。
+- The problem was never stated. You and the agent understand "what should improve" differently.
+- The limits were not given. What must not change, how much to spend, what it has no right to do: none of it was written down.
+- Missing material or ability. However clear the goal, it does not have what it needs to do the job.
+- You are managing too closely. You keep reversing small decisions you had already handed over.
 
-## 可以怎么做
+The first two are solved by saying the task clearly. For the third, rewording does nothing: supply the material or change the approach. The fourth is yours to change.
 
-交任务之前，用几句话写下四样东西：要解决的问题、做完是什么样子、不做什么、遇到什么情况要停下来问你。实现方式留给它。
+## What you can do
 
-不用每件小事都这样写，改一个错别字不需要任务书。任务也不是越详细越好。Shape Up 说交出去的工作要粗一点，留出执行的人自己判断的空间，同时说明到哪里为止。
+Before handing a task over, write four things in a few sentences: the problem to solve, what done looks like, what is out of scope, and when to stop and ask you. Leave the how to the agent.
 
-可以直接交给 agent 的一段话：
+Not every small task needs this. Fixing a typo does not need a brief. More detail is not always better either. Shape Up says the work you hand over should be rough, leaving room for the person doing it to use judgment, and should say where it ends.
+
+A block you can give an agent as it is:
 
 ```text
-开始之前，先用你自己的话复述：要解决的问题、做完的样子、不在范围内的事。
-信息够就自己选怎么做。遇到目标互相冲突、超出我给的权限、或者缺关键材料，
-停下来告诉我缺什么、影响什么，不要猜。
+Before you start, restate in your own words: the problem to solve, what done looks like, and what is out of scope.
+If you have enough to go on, choose how to do it yourself. If goals conflict, if something is beyond the
+permissions I gave you, or if key material is missing, stop and tell me what is missing and what it affects. Do not guess.
 ```
 
-## 例子
+## Example
 
-含糊的说法：根据这些材料，帮团队选一个合适的产品，做成比较表。
+This example is made up for illustration.
 
-清楚的说法：帮一个 5 人团队，在每月 30 美元以内，筛选支持 CSV 导出的产品。只用给的材料，材料里没有的标未知。做一张对照表，给出有条件的建议，不购买、不联系厂商。表怎么排你定。有会影响结论的未知信息，告诉我需要确认什么。
+Vague: "Using these materials, pick a suitable product for the team and make a comparison table."
 
-两种说法给的材料完全一样，差别只在任务怎么讲。第二种说了给谁用、限制是什么、哪些事不做、不知道的怎么办。
+Clear: "Help a team of 5 shortlist products that support CSV export for under 30 dollars a month. Use only the materials given, and mark anything they do not cover as unknown. Make a comparison table and give a conditional recommendation. Do not buy anything or contact vendors. The table layout is up to you. If an unknown would change the conclusion, tell me what needs confirming."
 
-## 出自哪些书
+Both versions come with exactly the same materials. Only the wording of the task differs. The second says who it is for, what the limits are, what not to do, and what to do about unknowns.
 
-- [Shape Up](../books/38-shape-up.zh-CN.md)：第 3 章讲先收窄问题、定下愿意投入多少，第 2 章讲交出去的工作要留有余地、也要有边界。官方在线版可以免费读。
-- [Working Backwards](../books/04-working-backwards.zh-CN.md)：先写新闻稿再做产品，逼自己先说清结果对谁有用。
-- [Good Strategy Bad Strategy](../books/07-good-strategy-bad-strategy.zh-CN.md)：把这份做到最好这类目标，没有诊断出问题在哪。
-- [Inspired](../books/06-inspired.zh-CN.md)：交给团队一个问题，和交给团队一张功能清单，是两回事。
-- [Never Split the Difference](../books/16-never-split-the-difference.zh-CN.md)：让对方复述、主动要一个 no，用来在开工前发现理解上的偏差。
+## Where this comes from
 
-## 怎么知道有没有变好
+- [Shape Up](../books/38-shape-up.md): chapter 3 on narrowing the problem and deciding how much it is worth, chapter 2 on handing over work that is rough and bounded. The official online edition is free.
+- [Working Backwards](../books/04-working-backwards.md): write the press release before building, which forces you to say who the result is for.
+- [Good Strategy Bad Strategy](../books/07-good-strategy-bad-strategy.md): a goal like "make this excellent" contains no diagnosis.
+- [Inspired](../books/06-inspired.md): giving a team a problem and giving it a feature list are different things.
+- [Never Split the Difference](../books/16-never-split-the-difference.md): have the other side play it back, and ask for a "no", to find misunderstandings before work starts.
 
-看四样：范围之外的内容有多少，关键的东西漏了没有，你重新解释目标的次数，总共花的时间。不要用产出的字数或 agent 自己说的做完了来判断。
+## How to tell if it is better
 
-说清楚以后它反而漏掉你在意的东西，或者你花了更多时间解释，就把要求放粗一点。写了不要做的事它还是做了，光靠任务说明不够，要从工具权限上把那件事拿掉。
+Watch four things: how much of the output is outside the scope, whether anything important is missing, how often you re-explain the goal, and the total time spent. Do not judge by word count or by the agent saying it is done.
+
+If a clearer brief makes it miss things you care about, or costs you more explaining, make the requirements coarser. If you wrote "do not do X" and it did X anyway, the brief is not enough: remove that ability at the level of tool permissions.

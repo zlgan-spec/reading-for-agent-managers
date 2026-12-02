@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 41-zero-to-one.md
-source_sha256: a7ff5324a720de200b1e45097d5fc4e99e29d5d43fb02806c40ed69ea8974927
+source_sha256: d85ece06384006372ea4ab71a332f1ad7c543299ab886d59d79184b281452c96
 ---
 
 # Zero to One
 
-Peter Thiel & Blake Masters · 创业 · 4 位嘉宾提及 · 中文版：《从0到1》
+[English](41-zero-to-one.md) · **中文**
 
-[英文版](41-zero-to-one.md)
+Peter Thiel & Blake Masters · 创业 · 4 位嘉宾提及 · 中文版：《从0到1》
 
 ## 1. 概览
 
@@ -68,7 +68,6 @@ Thiel 认为进步来自创造新事物（从 0 到 1），而不是复制（从
 - 13 看见绿色
 - 14 创始人的悖论
 - 结语：停滞还是奇点？
-
 
 ## 6. 笔记
 

@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 16-never-split-the-difference.md
-source_sha256: cbd276a03edb2ff3b150180f3f4020cb11f898f95f7c0468a9e2535ff679feae
+source_sha256: 63ca3876bba4262adf0ee701e850086c29f7509523978adaa0e7549c2dc76b90
 ---
 
 # Never Split the Difference
 
-Chris Voss & Tahl Raz · 沟通 · 6 位嘉宾提及 · 中文版：《掌控谈话》
+[English](16-never-split-the-difference.md) · **中文**
 
-[英文版](16-never-split-the-difference.md)
+Chris Voss & Tahl Raz · 沟通 · 6 位嘉宾提及 · 中文版：《掌控谈话》
 
 ## 1. 概览
 
@@ -65,7 +65,6 @@ Voss 曾任 FBI 国际绑架案首席谈判代表，现在经营 The Black Swan 
 - 10 找到黑天鹅
 - 附录：准备一页纸的谈判提纲
 
-
 ## 6. 笔记
 
 关键词：get to "no"、"Are you opposed to...?"、play back incorrectly、Tactical Empathy
@@ -86,7 +85,7 @@ Voss 曾任 FBI 国际绑架案首席谈判代表，现在经营 The Black Swan 
 
 Voss 其余的方法讲的是怎么读懂、安抚谈判桌对面的人，这部分留给人。
 
-相关问题：[交出去的任务跑偏了](../scenarios/s01-delegation-drift.md)
+相关问题：[交出去的任务跑偏了](../scenarios/s01-delegation-drift.zh-CN.md)
 
 ## 8. 来源
 

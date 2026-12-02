@@ -8,14 +8,14 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 30-thinking-in-bets.md
-source_sha256: fdd4b74227e73b95568092b16c41ad121dbf13f94c001043ee00837feee21bf6
+source_sha256: a44b05b1181c3a3e81f06847359582ecc8a245aaab5ffec5d9026402502ff8ea
 ---
 
 # Thinking in Bets
 
-Annie Duke · 思考 · 5 位嘉宾提及 · 中文版：《对赌》
+[English](30-thinking-in-bets.md) · **中文**
 
-[英文版](30-thinking-in-bets.md)
+Annie Duke · 思考 · 5 位嘉宾提及 · 中文版：《对赌》
 
 ## 1. 概览
 
@@ -59,7 +59,6 @@ Duke 曾在世界扑克系列赛获胜，后来做商业顾问。Portfolio 于 2
 - 5 用异议来赢
 - 6 心理时间旅行的冒险
 
-
 ## 6. 笔记
 
 关键词：用下注的方式想、resulting、重新定义错、写下来
@@ -80,7 +79,7 @@ Duke 的意思是：评价一个决定，要看做决定时知道些什么。好
 
 两个界限。agent 说自己有 90% 的把握，那只是它生成的一句话，没人测量过这个数。还有，事实错了就是错了：报告里金额算错，就去改，把它说成运气不好是用错了这本书。
 
-相关问题：[几个模型都说对，但不知道到底对不对](../scenarios/s04-decisions-and-evaluation.md)
+相关问题：[几个模型都说对，但不知道到底对不对](../scenarios/s04-decisions-and-evaluation.zh-CN.md)
 
 ## 8. 来源
 

@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 34-how-to-measure-anything.md
-source_sha256: 0f407401c8f751138812f236a63057edbe2703704374d72eb7d2d3cee8826e34
+source_sha256: 29c8b3301301f2cc20227cc5689dbd163153cde612f4c8be56c3ea70bbb48f8a
 ---
 
 # How to Measure Anything
 
-Douglas W. Hubbard · 思考 · 4 位嘉宾提及 · 中文版：《数据化决策》
+[English](34-how-to-measure-anything.md) · **中文**
 
-[英文版](34-how-to-measure-anything.md)
+Douglas W. Hubbard · 思考 · 4 位嘉宾提及 · 中文版：《数据化决策》
 
 ## 1. 概览
 
@@ -66,7 +66,6 @@ Hubbard 是测量和决策分析顾问。2007 年首版。
 - 给管理用的新测量工具
 - 一种通用的测量方法：应用信息经济学
 
-
 ## 6. 笔记
 
 关键词：澄清链（clarification chain）、测量是为了减少不确定性、信息的价值（value of information）、测量倒置（measurement inversion）、小数据
@@ -91,7 +90,7 @@ Hubbard 是测量和决策分析顾问。2007 年首版。
 
 留意他说的 measurement inversion：最容易数的往往最不重要。字数、步骤数、agent 自己说的做完了，都好数，都说明不了产出对不对。
 
-相关问题：[说做完了，但不达标](../scenarios/s07-done-but-not-done.md)
+相关问题：[说做完了，但不达标](../scenarios/s07-done-but-not-done.zh-CN.md)
 
 ## 8. 来源
 

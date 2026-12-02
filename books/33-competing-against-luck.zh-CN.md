@@ -8,14 +8,14 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 33-competing-against-luck.md
-source_sha256: 92e62c1d17d062d42187c22447fc74daf51be08b3f3230e07da1c484fa7ceada
+source_sha256: fec9a4f1b781613621b0d05110b5f140be850c1c2aceaf6fb110720860c0d0c5
 ---
 
 # Competing Against Luck
 
-Clayton M. Christensen, Taddy Hall, Karen Dillon & David S. Duncan · 产品 · 4 位嘉宾提及 · 中文版：《与运气竞争》
+[English](33-competing-against-luck.md) · **中文**
 
-[英文版](33-competing-against-luck.md)
+Clayton M. Christensen, Taddy Hall, Karen Dillon & David S. Duncan · 产品 · 4 位嘉宾提及 · 中文版：《与运气竞争》
 
 ## 1. 概览
 
@@ -66,7 +66,6 @@ Christensen（1952–2020）是哈佛商学院教授，也是 The Innovator's Di
     - 第 9 章 以 jobs 为中心的组织
     - 第 10 章 关于 Jobs 理论的最后几点观察
 
-
 ## 6. 笔记
 
 关键词：要完成的任务、progress、功能 / 社交 / 情感三个方面、处境
@@ -89,7 +88,7 @@ agent 替别人做的任何东西，也可以用同一个问题来问。这一�
 
 这套理论还说，处境变了，同一个产品会被雇来办不同的事。给上级看的报告和给客户看的报告，事实一样，也是两件不同的事。告诉 agent 它写的是哪一种。
 
-相关问题：[交出去的任务跑偏了](../scenarios/s01-delegation-drift.md)
+相关问题：[交出去的任务跑偏了](../scenarios/s01-delegation-drift.zh-CN.md)
 
 ## 8. 来源
 

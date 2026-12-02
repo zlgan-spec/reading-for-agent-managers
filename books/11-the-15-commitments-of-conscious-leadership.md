@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # The 15 Commitments of Conscious Leadership
 
+**English** · [中文](11-the-15-commitments-of-conscious-leadership.zh-CN.md)
+
 Jim Dethmer, Diana Chapman & Kaley Warner Klemp · Management · 7 guest mentions · Chinese edition: 《正念领导力》
 
 ## 1. Overview

@@ -1,13 +1,15 @@
-# 版权与内容使用
+# Rights and use of content
 
-[返回首页](README.zh-CN.md)
+**English** · [中文](RIGHTS.zh-CN.md)
 
-这个仓库提供书目信息、阅读入口、笔记和本仓库自己的看法，不提供任何书的全文。
+[Home](README.md)
 
-- 书、译本、封面、节目内容和第三方文章的权利，归各自的权利人。
-- 作者或出版社允许免费阅读，不等于允许在这里转载、翻译或再分发，所以只链接原站。
-- 是否属于公版，要按作品、译本、版本和地区分别看。Project Gutenberg 标的是美国的公版状态。
-- 笔记是用自己的话写的概括。嘉宾原话是短引，标了节目和时间点。
-- 仓库自己写的内容按 [MIT 许可](LICENSE)使用。这个许可不涉及上面这些第三方内容，使用它们要看各自的授权。
+This repository provides book information, reading links, notes and its own views. It does not provide the full text of any book.
 
-发现链接有误或有权利方面的问题，请指出是哪一页、哪一处、依据是什么，核实后会更正或撤下。
+- Rights in the books, translations, covers, podcast content and third-party articles belong to their owners.
+- An author or publisher allowing free reading does not mean it may be copied, translated or redistributed here, so only the original site is linked.
+- Whether something is in the public domain depends on the work, the translation, the edition and the region. Project Gutenberg states public-domain status for the United States.
+- Notes are summaries in this repository's own words. Guest quotations are short, with episode and timestamp.
+- The repository's own writing is under the [MIT License](LICENSE). That license does not cover the third-party content above. Using it depends on each owner's terms.
+
+If you find a wrong link or a rights problem, say which page, which part and on what basis. It will be corrected or taken down once confirmed.

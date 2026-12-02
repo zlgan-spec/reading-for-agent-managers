@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # 7 Powers
 
+**English** · [中文](14-7-powers.zh-CN.md)
+
 Hamilton Helmer · Strategy · 6 guest mentions · Chinese edition: 《战略7力》
 
 ## 1. Overview

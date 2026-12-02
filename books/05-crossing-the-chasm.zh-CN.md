@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 05-crossing-the-chasm.md
-source_sha256: 3c5dc6e7f5ac92a844af28ee40cf99527ea7f41df2248c8f61332927f389d52e
+source_sha256: 9b7f834ac44d2dc4e4d040b34bab7bfe3de5e70613c6a32d3f343cc5e15b33c4
 ---
 
 # Crossing the Chasm
 
-Geoffrey A. Moore · 产品 · 8 位嘉宾提及 · 中文版：《跨越鸿沟》
+[English](05-crossing-the-chasm.md) · **中文**
 
-[英文版](05-crossing-the-chasm.md)
+Geoffrey A. Moore · 产品 · 8 位嘉宾提及 · 中文版：《跨越鸿沟》
 
 ## 1. 概览
 
@@ -67,7 +67,6 @@ Moore 是顾问，也是 Chasm Group 的创始人。这本书 1991 年出版，1
     - 7 界定战场
     - 8 发起进攻
 - 结语：走出鸿沟之后
-
 
 2014 年第三版尚未核对。
 

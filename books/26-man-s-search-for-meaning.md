@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Man's Search for Meaning
 
+**English** · [中文](26-man-s-search-for-meaning.zh-CN.md)
+
 Viktor E. Frankl · Biography · 5 guest mentions · Chinese edition: 《活出生命的意义》
 
 ## 1. Overview

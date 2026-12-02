@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Playing to Win
 
+**English** · [中文](08-playing-to-win.zh-CN.md)
+
 A.G. Lafley & Roger L. Martin · Strategy · 7 guest mentions · Chinese edition: 《宝洁制胜战略》
 
 ## 1. Overview

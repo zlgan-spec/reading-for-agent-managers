@@ -8,14 +8,14 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 24-hooked.md
-source_sha256: 58ba2a71aea2e3b15a5787ada5ecc6f8e6710ca4210e50e55b9b8142e4dbc7dd
+source_sha256: ae7764224101f74f39662121b64519497e852bae9db45238b4b782708c5c5456
 ---
 
 # Hooked
 
-Nir Eyal · 产品 · 5 位嘉宾提及 · 中文版：《上瘾》
+[English](24-hooked.md) · **中文**
 
-[英文版](24-hooked.md)
+Nir Eyal · 产品 · 5 位嘉宾提及 · 中文版：《上瘾》
 
 ## 1. 概览
 
@@ -60,7 +60,6 @@ Eyal 与 Ryan Hoover 合写了这本书。Portfolio 于 2014 年出版。
 - 你打算拿它做什么？
 - 案例研究：圣经应用
 - 习惯测试，以及去哪里寻找养成习惯的机会
-
 
 先看 Trigger，讲模型本身。
 

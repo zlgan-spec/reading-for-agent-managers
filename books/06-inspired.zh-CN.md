@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 06-inspired.md
-source_sha256: b9610a455688cf1fb3a7f3e8f258537e2be7ad3bf3d3e3877228fc32ecffa0b0
+source_sha256: a79bd0ca25cf4c1585b03e94c96941a90beb1d3cc9775422ddb0c11dfe067a87
 ---
 
 # Inspired
 
-Marty Cagan · 产品 · 8 位嘉宾提及 · 中文版：《启示录》
+[English](06-inspired.md) · **中文**
 
-[英文版](06-inspired.md)
+Marty Cagan · 产品 · 8 位嘉宾提及 · 中文版：《启示录》
 
 ## 1. 概览
 
@@ -100,7 +100,6 @@ Cagan 在 HP Labs 做了十年软件开发，之后在 Netscape 和 eBay 任产�
     - 40 最佳实践小结
     - 41 产品经理的担忧清单
 
-
 ## 6. 笔记
 
 关键词：有价值、可用、可行、可持续；功能团队与被赋权的产品团队、discovery vs. delivery
@@ -119,7 +118,7 @@ Cagan 把团队分成两种。feature team 拿到一张功能清单，照着做�
 
 他的四个检验能看出你自己的活在哪。usable 和 feasible，也就是能用、做得出来，agent 越来越拿手。valuable 和 viable，有没有人需要、对业务行不行得通，靠的是对客户和业务的了解。Cagan 把这两项交给产品经理；带 agent 的时候，这个人就是你。
 
-相关问题：[交出去的任务跑偏了](../scenarios/s01-delegation-drift.md)
+相关问题：[交出去的任务跑偏了](../scenarios/s01-delegation-drift.zh-CN.md)
 
 ## 8. 来源
 

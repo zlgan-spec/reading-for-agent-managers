@@ -38,7 +38,7 @@ For example: *"My agents keep saying a task is done when it is not, and I spend 
 | | What | Where |
 |---|---|---|
 | 📚 | **42 book pages**, each in English and Chinese, all with the same eight sections | [`books/`](books/INDEX.md) |
-| 🧭 | **7 problem pages** for common trouble when working with agents (in Chinese) | [`scenarios/`](scenarios/INDEX.md) |
+| 🧭 | **7 problem pages** for common trouble when working with agents, in English and Chinese | [`scenarios/`](scenarios/INDEX.md) |
 | 🤖 | **A reading guide for your AI**, so it finds the right page and cites it | [`AGENTS.md`](AGENTS.md) |
 
 ## 👀 A taste
@@ -78,11 +78,11 @@ You do not need to read all 42. Look at which kind of thing you are stuck on.
 | **Personal growth** | How to grow and keep at it | [Range](books/09-range.md) · [Build](books/15-build.md) · [Shoe Dog](books/17-shoe-dog.md) · [Atomic Habits](books/32-atomic-habits.md) · [Mindset](books/36-mindset.md) |
 | **A change of pace** | Novels and biography, nothing to do with work | [The Three-Body Problem](books/19-the-three-body-problem.md) · [Anna Karenina](books/21-anna-karenina.md) · [Man's Search for Meaning](books/26-man-s-search-for-meaning.md) · [The Power Broker](books/40-the-power-broker.md) · [Pachinko](books/42-pachinko.md) |
 
-The [full list](books/INDEX.md) has guest mention counts, Chinese edition titles and keywords for every book.
+The [full list](books/INDEX.md) has guest mention counts, Chinese edition titles and keywords for every book. To search by concept, such as feedback, delegation or measurement, use the Keywords column there.
 
 ## 🧭 Fix a problem with your agents
 
-Came with a particular headache? Start from the row closest to yours. These pages are in Chinese; your AI can read them and answer in your language.
+Came with a particular headache? Start from the row closest to yours.
 
 | What is happening | Problem page |
 |---|---|

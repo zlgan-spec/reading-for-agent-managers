@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 27-obviously-awesome.md
-source_sha256: 6e28830ef06e064c729bb124d0d787b0fbf39d27534e8c851c163938a85b35ff
+source_sha256: e8a710ca46c70c8058840625d34aa1aecd60ba1b5286c28662c57dcf356fc2d1
 ---
 
 # Obviously Awesome
 
-April Dunford · 产品 · 5 位嘉宾提及 · 中文版：《定位十步法》
+[English](27-obviously-awesome.md) · **中文**
 
-[英文版](27-obviously-awesome.md)
+April Dunford · 产品 · 5 位嘉宾提及 · 中文版：《定位十步法》
 
 ## 1. 概览
 
@@ -55,7 +55,6 @@ Dunford 是定位顾问；她的网站说，已有数百家成长中的 B2B 科�
 - 一、什么是定位？
 - 二、定位十步法
 - 三、把定位用起来
-
 
 ## 6. 笔记
 

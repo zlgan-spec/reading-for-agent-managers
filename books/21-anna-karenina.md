@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Anna Karenina
 
+**English** · [中文](21-anna-karenina.zh-CN.md)
+
 Leo Tolstoy · Novel · 5 guest mentions · Chinese edition: 《安娜·卡列尼娜》
 
 ## 1. Overview

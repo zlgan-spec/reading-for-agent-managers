@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Never Split the Difference
 
+**English** · [中文](16-never-split-the-difference.zh-CN.md)
+
 Chris Voss & Tahl Raz · Communication · 6 guest mentions · Chinese edition: 《掌控谈话》
 
 ## 1. Overview

@@ -1,19 +1,21 @@
-# 带 agent 时遇到的问题
+# Problems you hit when working with agents
 
-[返回首页](../README.zh-CN.md) · [全部 42 本书](../books/INDEX.md)
+**English** · [中文](INDEX.zh-CN.md)
 
-先找到最像你现在处境的那一行。每个问题页写了怎么分辨原因、可以怎么做、出自哪本书的哪一部分。
+[Home](../README.md) · [All 42 books](../books/INDEX.md)
 
-| 你遇到的情况 | 问题页 | 主要用到的书 |
+Find the row closest to where you are now. Each problem page covers how to tell the causes apart, what you can try, and which part of which book it comes from.
+
+| What is happening | Problem page | Main books used |
 |---|---|---|
-| 任务交出去以后跑偏，要不断把它拉回来 | [交出去的任务跑偏了](s01-delegation-drift.md) | Shape Up、Working Backwards、Good Strategy Bad Strategy、Inspired |
-| 审了一轮又一轮，总有新意见，收不了尾 | [改了很多轮还收不了尾](s02-review-loops.md) | Shape Up、Good Strategy Bad Strategy |
-| 换一个会话或换一个 agent，之前的事要重讲 | [换个会话就要从头讲一遍](s03-handoffs-and-repeated-work.md) | Scaling People、The Design of Everyday Things |
-| 结果看着不错，几个模型也都同意，但心里没底 | [几个模型都说对，但不知道到底对不对](s04-decisions-and-evaluation.md) | Thinking in Bets、Thinking, Fast and Slow、Influence、The Lean Startup |
-| agent 要么事事来问，要么自己把不该定的事定了 | [该让 agent 自己定，还是先来问我](s05-permissions-and-escalation.md) | High Growth Handbook、Shape Up |
-| 指出过的错，下次又出现 | [同样的错误反复出现](s06-repeated-mistakes.md) | Atomic Habits、Radical Candor、Switch、Thinking in Systems |
-| agent 说做完了，一验收发现不达标，时间都花在检查和返工上 | [说做完了，但不达标](s07-done-but-not-done.md) | The Goal、How to Measure Anything、High Output Management |
+| A task you handed off drifts, and you keep pulling it back | [The task I handed off went off course](s01-delegation-drift.md) | Shape Up, Working Backwards, Good Strategy Bad Strategy, Inspired |
+| Round after round of review, and there is always one more comment | [Many rounds of revision and it still is not finished](s02-review-loops.md) | Shape Up, Good Strategy Bad Strategy |
+| A new session or a new agent means repeating everything | [A new session means explaining everything again](s03-handoffs-and-repeated-work.md) | Scaling People, The Design of Everyday Things |
+| The result looks good and several models agree, and you are still unsure | [Several models agree, and I still cannot tell if it is right](s04-decisions-and-evaluation.md) | Thinking in Bets, Thinking, Fast and Slow, Influence, The Lean Startup |
+| The agent either asks about everything or decides things it should not | [Should the agent decide, or ask me first](s05-permissions-and-escalation.md) | High Growth Handbook, Shape Up |
+| A mistake you pointed out comes back next time | [The same mistake keeps coming back](s06-repeated-mistakes.md) | Atomic Habits, Radical Candor, Switch, Thinking in Systems |
+| It says done, it fails your check, and your time goes into checking and rework | [It says done, but it is not](s07-done-but-not-done.md) | The Goal, How to Measure Anything, High Output Management |
 
-没有对得上的一行，就从[首页的主题分组](../README.zh-CN.md#-按主题找书)找书，或者直接把问题讲给你的 AI，让它按 [AGENTS.md](../AGENTS.md) 的读法来查。
+If no row fits, pick a book from [the themes on the home page](../README.md#-find-a-book-by-theme), or describe the problem to your AI and have it read the repository the way [AGENTS.md](../AGENTS.md) describes.
 
-这些页面里的做法，是把书里带人的方法搬到 agent 上的尝试，没有做过对照实验。用的时候看结果，不合适就改。
+The practices on these pages are attempts to move methods for leading people over to agents. No controlled experiments were run. Watch the results when you use them, and change what does not fit.

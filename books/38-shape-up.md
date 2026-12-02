@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Shape Up
 
+**English** · [中文](38-shape-up.zh-CN.md)
+
 Ryan Singer · Product · 4 guest mentions
 
 ## 1. Overview

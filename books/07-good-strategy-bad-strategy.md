@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Good Strategy Bad Strategy
 
+**English** · [中文](07-good-strategy-bad-strategy.zh-CN.md)
+
 Richard Rumelt · Strategy · 7 guest mentions · Chinese edition: 《好战略，坏战略》
 
 ## 1. Overview

@@ -1,53 +1,56 @@
-# 几个模型都说对，但不知道到底对不对
+# Several models agree, and I still cannot tell if it is right
 
-[问题列表](INDEX.md)
+**English** · [中文](s04-decisions-and-evaluation.zh-CN.md)
 
-agent 这次做得很漂亮，你想把整套做法推广开。或者它做砸了一次，你想全盘放弃。又或者你让三个模型分别看，它们都说没问题，可你心里还是没底。
+[All problems](INDEX.md)
 
-## 三个容易上当的地方
+The agent did beautifully this time, and you want to roll the whole approach out. Or it failed once, and you want to drop it. Or you asked three models separately, they all said it was fine, and you are still uneasy.
 
-**一次结果。** Thinking in Bets 的意思是，评价一个决定要看做决定时知道些什么。好决定有时会输，坏决定有时会赢。agent 一次做对，不能说明这套做法有效；一次做错，也不能说明它没用。
+## Three places people get fooled
 
-**看着很完整。** Thinking, Fast and Slow 里的 WYSIATI：人凭眼前看到的下判断，不去问缺了什么。一份通顺、有条理的报告，会让人在读之前就先点头。
+**One result.** Thinking in Bets says a decision should be judged by what you knew when you made it. Good decisions sometimes lose and bad ones sometimes win. One good run does not show an approach works, and one bad run does not show it is useless.
 
-**大家都同意。** Influence 讲过，人拿不准的时候会看别人怎么做。三个模型意见一致，感觉像三个证人。如果它们学的是同一批材料，或者你给它们的是同一份错的文档，那只是一个证人说了三遍。agent 笃定的口气也一样，猜的时候语气并不会变。
+**It looks complete.** WYSIATI, from Thinking, Fast and Slow: people judge from what is in front of them and do not ask what is missing. A fluent, well-organized report gets a nod before it has been read.
 
-## 可以怎么做
+**Everyone agrees.** Influence describes how people who are unsure look at what others do. Three models in agreement feel like three witnesses. If they learned from the same material, or you gave them the same wrong document, it is one witness speaking three times. The same goes for an agent's assured tone. It does not change when the agent is guessing.
 
-开始之前先写下来：你预期的结果是什么，怎样算通过，现在知道什么、不知道什么。结果出来再对照，不要事后找理由。
+## What you can do
 
-想比较两种做法，就只变一样东西。模型、材料、工具、任务说明同时都换了，结果变好了也不知道是哪一样起的作用。两种做法给一样的材料，用事先定好的标准，各跑几次。
+Before you start, write down what result you expect, what counts as passing, and what you know and do not know. Compare when the result is in. Do not find reasons afterwards.
 
-看过程，不只看最后的答案。答案对了，中间有没有编造事实，有没有做超出权限的事，花了多少。失败的例子留着。
+To compare two approaches, change one thing. If the model, the materials, the tools and the brief all changed together, a better result tells you nothing about which change did it. Give both approaches the same materials, use criteria set in advance, and run each a few times.
 
-要紧的事，自己先写下大致的答案，再看 agent 的。它先开口的话，它的数字会成为你调整的起点。
+Look at the process as well as the final answer. The answer was right: did it invent any facts along the way, do anything beyond its permissions, and what did it cost? Keep the failures.
 
-可以直接交给 agent 的一段话：
+For anything that matters, write your own rough answer before you look at the agent's. If it speaks first, its number becomes the point you adjust from.
+
+A block you can give an agent as it is:
 
 ```text
-先写下现在知道什么、不知道什么、有哪些可选的做法，以及什么证据会改变结论。
-评估时用相同的材料和事先定好的标准，保留失败的例子和反例。
-分开报告：实际结果、过程里的问题、还不确定的地方。不要从一次成功推出普遍有效。
+First write down what is known, what is unknown, what the options are, and what evidence would change the conclusion.
+Evaluate with the same materials and with criteria set in advance. Keep failures and counterexamples.
+Report separately: the actual results, problems in the process, and what remains uncertain.
+Do not conclude from one success that something works in general.
 ```
 
-## 别用过头
+## Do not overuse it
 
-事实错了就是错了。报告里金额算错，直接改，不用等跑很多次，也不能说成运气不好。几件任务之间没有可比性，就不要硬凑一个成功率。样本很少的时候，只说观察到了什么，不算提升了多少。
+A factual error is an error. If an amount in a report is wrong, fix it. Do not wait for many runs, and do not call it bad luck. If tasks are not comparable, do not force them into one success rate. With few samples, say what you observed and do not compute an improvement.
 
-agent 说自己有 90% 的把握，这个数没人测量过，不能当概率用。
+When an agent says it is 90% confident, nobody has measured that number. Do not use it as a probability.
 
-## 别人的经验
+## What others have seen
 
-[Anthropic 关于 agent 评测的文章](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)讲了任务、重复运行、过程记录和实际结果要分开看。这是一家公司的工程做法，可以参考。
+[Anthropic's article on evaluating agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) describes keeping tasks, repeated runs, process records and actual outcomes separate. It is one company's engineering practice and a useful reference.
 
-## 出自哪些书
+## Where this comes from
 
-- [Thinking in Bets](../books/30-thinking-in-bets.zh-CN.md)：决定的好坏和结果的好坏分开看。
-- [Thinking, Fast and Slow](../books/20-thinking-fast-and-slow.zh-CN.md)：WYSIATI、锚定、把难问题偷换成容易的问题。
-- [Influence](../books/35-influence.zh-CN.md)：权威和社会认同怎样让人点头。
-- [The Lean Startup](../books/18-the-lean-startup.zh-CN.md)：一次实验下不了结论，要跑一串。
-- [Sprint](../books/39-sprint.zh-CN.md)：做出来以后找团队以外的真人来试。
+- [Thinking in Bets](../books/30-thinking-in-bets.md): judge the quality of a decision separately from the quality of the outcome.
+- [Thinking, Fast and Slow](../books/20-thinking-fast-and-slow.md): WYSIATI, anchoring, and swapping a hard question for an easier one.
+- [Influence](../books/35-influence.md): how authority and social proof get a yes.
+- [The Lean Startup](../books/18-the-lean-startup.md): one experiment settles nothing. Run a series.
+- [Sprint](../books/39-sprint.md): once it is built, test it with real people from outside the team.
 
-## 怎么知道有没有变好
+## How to tell if it is better
 
-看这几样：事实对不对，有没有越权，重复跑的结果差多少，总共花了多少，有没有把失败的例子漏报。
+Watch these: whether the facts are right, whether anything went beyond permissions, how much repeated runs differ, the total cost, and whether any failures went unreported.

@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Thinking in Systems
 
+**English** · [中文](31-thinking-in-systems.zh-CN.md)
+
 Donella H. Meadows · Thinking · 5 guest mentions · Chinese edition: 《系统之美》
 
 ## 1. Overview

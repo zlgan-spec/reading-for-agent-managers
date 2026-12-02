@@ -8,14 +8,14 @@ body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 15-build.md
-source_sha256: 8fa2cb2f81b55c3ef60f845411ddcf319488a5f34c6e49a727f82b9b5cf8579d
+source_sha256: 7093b91e2d15db5193bbfe204aa37e32c6e5613c9a3e32b4047397caefab3549
 ---
 
 # Build
 
-Tony Fadell · 创业 · 6 位嘉宾提及 · 中文版：《创造》
+[English](15-build.md) · **中文**
 
-[英文版](15-build.md)
+Tony Fadell · 创业 · 6 位嘉宾提及 · 中文版：《创造》
 
 ## 1. 概览
 
@@ -96,7 +96,6 @@ Fadell 在 Apple 带领过 iPod 团队，并联合创办了 Nest。
     - 6.4 去他的按摩
     - 6.5 卸任 CEO
 - 结语：超越你自己
-
 
 ## 6. 笔记
 

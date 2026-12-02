@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # How to Win Friends and Influence People
 
+**English** · [中文](25-how-to-win-friends-and-influence-people.zh-CN.md)
+
 Dale Carnegie · Communication · 5 guest mentions · Chinese edition: 《人性的弱点》
 
 ## 1. Overview

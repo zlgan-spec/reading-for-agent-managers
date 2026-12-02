@@ -8,14 +8,14 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 39-sprint.md
-source_sha256: f5e48eca8bd6ca0b1a89a70950f5996d84220201d9c8bf4028b4e50177e8d92a
+source_sha256: 4224c1adf2003266066bde67224f56d2c7f67136f6748ba7a00e4dcf0b0552bd
 ---
 
 # Sprint
 
-Jake Knapp, John Zeratsky & Braden Kowitz · 产品 · 4 位嘉宾提及 · 中文版：《设计冲刺》
+[English](39-sprint.md) · **中文**
 
-[英文版](39-sprint.md)
+Jake Knapp, John Zeratsky & Braden Kowitz · 产品 · 4 位嘉宾提及 · 中文版：《设计冲刺》
 
 ## 1. 概览
 
@@ -79,7 +79,6 @@ Knapp 在 Google 创造了这套五天冲刺，后来与 Kowitz 和 Zeratsky 在
 - 起飞
 - 检查清单
 
-
 ## 6. 笔记
 
 关键词：五天冲刺、Decider、刚刚好的质量、五位目标客户
@@ -102,7 +101,7 @@ sprint 用五天回答一个大问题：做出原型，拿到真实客户面前�
 
 作者的指南里有两个细节值得留着。sprint 要有一个指定的 Decider 来拍板，带 agent 的时候这个人是你。原型只要真到能换来真实的反应就够了，让 agent 做原型时，这句话可以直接交给它。
 
-相关问题：[几个模型都说对，但不知道到底对不对](../scenarios/s04-decisions-and-evaluation.md)
+相关问题：[几个模型都说对，但不知道到底对不对](../scenarios/s04-decisions-and-evaluation.zh-CN.md)
 
 ## 8. 来源
 

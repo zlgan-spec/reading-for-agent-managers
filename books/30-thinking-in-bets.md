@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Thinking in Bets
 
+**English** · [中文](30-thinking-in-bets.zh-CN.md)
+
 Annie Duke · Thinking · 5 guest mentions · Chinese edition: 《对赌》
 
 ## 1. Overview

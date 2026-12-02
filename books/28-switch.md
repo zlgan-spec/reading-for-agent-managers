@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Switch
 
+**English** · [中文](28-switch.zh-CN.md)
+
 Chip Heath & Dan Heath · Management · 5 guest mentions · Chinese edition: 《瞬变》
 
 ## 1. Overview

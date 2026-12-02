@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Mindset
 
+**English** · [中文](36-mindset.zh-CN.md)
+
 Carol S. Dweck · Thinking · 4 guest mentions · Chinese edition: 《终身成长》
 
 ## 1. Overview

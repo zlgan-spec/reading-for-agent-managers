@@ -8,14 +8,14 @@ body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 37-monetizing-innovation.md
-source_sha256: bdcdde38cedf83211b194ecdd4bc9ff9a9d3d58e7e67265e17847cd1be738dc4
+source_sha256: 690be099c1051bf43020fa5cc81e10feac28c1f076ef09ca9e73d59e10188ff4
 ---
 
 # Monetizing Innovation
 
-Madhavan Ramanujam & Georg Tacke · 产品 · 4 位嘉宾提及
+[English](37-monetizing-innovation.md) · **中文**
 
-[英文版](37-monetizing-innovation.md)
+Madhavan Ramanujam & Georg Tacke · 产品 · 4 位嘉宾提及
 
 ## 1. 概览
 
@@ -66,7 +66,6 @@ Ramanujam 自己的两期不计。
 - 守住价格：避免条件反射式的调价
 - 向最好的学：围绕价格设计出来的成功创新
 - 落实围绕价格设计产品的创新流程
-
 
 ## 6. 笔记
 

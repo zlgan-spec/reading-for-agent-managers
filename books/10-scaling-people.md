@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Scaling People
 
+**English** · [中文](10-scaling-people.zh-CN.md)
+
 Claire Hughes Johnson · Management · 7 guest mentions
 
 ## 1. Overview

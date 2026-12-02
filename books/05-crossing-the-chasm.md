@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Crossing the Chasm
 
+**English** · [中文](05-crossing-the-chasm.zh-CN.md)
+
 Geoffrey A. Moore · Product · 8 guest mentions · Chinese edition: 《跨越鸿沟》
 
 ## 1. Overview

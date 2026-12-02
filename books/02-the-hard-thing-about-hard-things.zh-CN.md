@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 02-the-hard-thing-about-hard-things.md
-source_sha256: e1177f2ea682f8579ddf9a396b17bde52ac979da0612091815224ea16451a080
+source_sha256: ed3415fa1662ee0b4e1b610deab3495d97c4cb91ace26e0a4fbe78b23c76d697
 ---
 
 # The Hard Thing About Hard Things
 
-Ben Horowitz · 创业 · 10 位嘉宾提及 · 中文版：《创业维艰》
+[English](02-the-hard-thing-about-hard-things.md) · **中文**
 
-[英文版](02-the-hard-thing-about-hard-things.md)
+Ben Horowitz · 创业 · 10 位嘉宾提及 · 中文版：《创业维艰》
 
 ## 1. 概览
 
@@ -104,7 +104,6 @@ Horowitz 于 1999 年联合创办 Loudcloud，后来变成 Opsware，2007 年卖
 - 附录：面试企业销售负责人的问题
 - 致谢
 - 版权说明
-
 
 ## 6. 笔记
 

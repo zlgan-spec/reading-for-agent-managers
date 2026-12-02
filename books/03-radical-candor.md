@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Radical Candor
 
+**English** · [中文](03-radical-candor.zh-CN.md)
+
 Kim Scott · Management · 10 guest mentions · Chinese edition: 《绝对坦率》
 
 ## 1. Overview

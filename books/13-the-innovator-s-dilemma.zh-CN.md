@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 13-the-innovator-s-dilemma.md
-source_sha256: e67b1a8147aa0c5c05b934904d35e59fd21b011b867beee47ddf2b77a88c784f
+source_sha256: fd513e47c0d5009041a943478c5baa65220aee3921cc02ebfd570820547f502c
 ---
 
 # The Innovator’s Dilemma
 
-Clayton M. Christensen · 战略 · 7 位嘉宾提及 · 中文版：《创新者的窘境》
+[English](13-the-innovator-s-dilemma.md) · **中文**
 
-[英文版](13-the-innovator-s-dilemma.md)
+Clayton M. Christensen · 战略 · 7 位嘉宾提及 · 中文版：《创新者的窘境》
 
 ## 1. 概览
 
@@ -67,7 +67,6 @@ Christensen 是哈佛商学院教授。他在 1995 年的一篇文章里提出�
     - 8 产品性能、市场需求与产品生命周期
     - 9 管理颠覆性技术变革：一个案例研究
     - 10 创新的两难：小结
-
 
 ## 6. 笔记
 

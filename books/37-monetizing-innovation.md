@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Monetizing Innovation
 
+**English** · [中文](37-monetizing-innovation.zh-CN.md)
+
 Madhavan Ramanujam & Georg Tacke · Product · 4 guest mentions
 
 ## 1. Overview

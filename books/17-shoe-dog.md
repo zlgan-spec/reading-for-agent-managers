@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Shoe Dog
 
+**English** · [中文](17-shoe-dog.zh-CN.md)
+
 Phil Knight · Startup · 6 guest mentions · Chinese edition: 《鞋狗》
 
 ## 1. Overview

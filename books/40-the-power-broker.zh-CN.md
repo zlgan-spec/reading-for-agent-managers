@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 40-the-power-broker.md
-source_sha256: d9b369146092a909548203b67ab2af5ac6dc85bfe1042dbc06459827622dbc9a
+source_sha256: aa7f3b1c3dff9bd55f87c1b07ffce071343507ae096d650f73f60ef5db151f13
 ---
 
 # The Power Broker
 
-Robert A. Caro · 传记 · 4 位嘉宾提及
+[English](40-the-power-broker.md) · **中文**
 
-[英文版](40-the-power-broker.md)
+Robert A. Caro · 传记 · 4 位嘉宾提及
 
 ## 1. 概览
 

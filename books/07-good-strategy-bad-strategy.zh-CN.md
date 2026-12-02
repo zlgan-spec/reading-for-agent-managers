@@ -8,14 +8,14 @@ body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 07-good-strategy-bad-strategy.md
-source_sha256: a1ec75c9bbec9d12bfc8aaf83a4919985ca9978c97e85428f8c8e8086fcd1057
+source_sha256: 381e4b33f19742d1b961107f631bb15d486f5e0a789997609011548cefcb1c06
 ---
 
 # Good Strategy Bad Strategy
 
-Richard Rumelt · 战略 · 7 位嘉宾提及 · 中文版：《好战略，坏战略》
+[English](07-good-strategy-bad-strategy.md) · **中文**
 
-[英文版](07-good-strategy-bad-strategy.md)
+Richard Rumelt · 战略 · 7 位嘉宾提及 · 中文版：《好战略，坏战略》
 
 ## 1. 概览
 
@@ -78,7 +78,6 @@ Rumelt 是 UCLA Anderson School of Management 的荣休教授。之后还有 The
     - 17 动用头脑
     - 18 保持头脑清醒
 
-
 ## 6. 笔记
 
 关键词：内核、坏策略、战略不是定目标
@@ -97,7 +96,7 @@ Rumelt 说的 kernel 有三部分：诊断出挡在前面的是什么，定一�
 
 小而明确的修改用不着这一套，直接做。
 
-相关问题：[改了很多轮还收不了尾](../scenarios/s02-review-loops.md)
+相关问题：[改了很多轮还收不了尾](../scenarios/s02-review-loops.zh-CN.md)
 
 ## 8. 来源
 

@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Build
 
+**English** · [中文](15-build.zh-CN.md)
+
 Tony Fadell · Startup · 6 guest mentions · Chinese edition: 《创造》
 
 ## 1. Overview

@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Thinking, Fast and Slow
 
+**English** · [中文](20-thinking-fast-and-slow.zh-CN.md)
+
 Daniel Kahneman · Thinking · 6 guest mentions · Chinese edition: 《思考，快与慢》
 
 ## 1. Overview

@@ -8,14 +8,14 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 09-range.md
-source_sha256: c8ee9d4bca658a8885ff0701d8c46b7661d2f002811b103e35432c344f07383a
+source_sha256: 771a5b50c9442e67968ad98241b22664d9c142c91f7ef4421c97227ff862b274
 ---
 
 # Range
 
-David Epstein · 思考 · 7 位嘉宾提及 · 中文版：《成长的边界》
+[English](09-range.md) · **中文**
 
-[英文版](09-range.md)
+David Epstein · 思考 · 7 位嘉宾提及 · 中文版：《成长的边界》
 
 ## 1. 概览
 
@@ -68,7 +68,6 @@ Epstein 是记者，曾在 Sports Illustrated 和 ProPublica 任职，也是 The
 - 11 学会放下熟悉的工具
 - 12 刻意的业余者
 - 结语：拓宽你的广度
-
 
 ## 6. 笔记
 

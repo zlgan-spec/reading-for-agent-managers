@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # The Innovator’s Dilemma
 
+**English** · [中文](13-the-innovator-s-dilemma.zh-CN.md)
+
 Clayton M. Christensen · Strategy · 7 guest mentions · Chinese edition: 《创新者的窘境》
 
 ## 1. Overview

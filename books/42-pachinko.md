@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Pachinko
 
+**English** · [中文](42-pachinko.zh-CN.md)
+
 Min Jin Lee · Novel · 4 guest mentions · Chinese edition: 《柏青哥》
 
 ## 1. Overview

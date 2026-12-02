@@ -1,46 +1,52 @@
-# 改了很多轮还收不了尾
+# Many rounds of revision and it still is not finished
 
-[问题列表](INDEX.md)
+**English** · [中文](s02-review-loops.zh-CN.md)
 
-agent 出东西很快，检查和修改成了主要的负担。有时是严重的问题漏过去了；有时是每一轮都冒出新的小意见，任务永远结束不了。
+[All problems](INDEX.md)
 
-## 先分清是哪一种
+Agents produce quickly, so checking and revising become the main load. Sometimes a serious problem slips through. Sometimes every round brings new small comments and the task never ends.
 
-每条意见归到三类里的一类：
+## Tell which kind it is
 
-- 缺陷：违反了一开始就定好的要求。金额算错了，来源是编的。
-- 新增需求：你看到结果以后才想到的。
-- 可选改善：改了更好，不改也能用。
+Put each comment in one of three groups:
 
-只有第一类必须改完。第二类单独列出来，由你决定要不要扩大范围。第三类看这次任务值不值得。
+- Defect: it breaks a requirement that was set at the start. An amount is wrong. A source is invented.
+- New request: something you only thought of after seeing the result.
+- Optional improvement: better if changed, usable if not.
 
-如果任务本身就是润色文案，那么标题和语气就是核心要求，不算可选。归类要对照这次任务一开始说的是什么。
+Only the first group must be fixed. List the second separately and decide whether to widen the scope. The third depends on what this task is worth.
 
-## 可以怎么做
+If the task itself is polishing copy, then title and tone are core requirements and are not optional. Sort comments against what this task asked for at the start.
 
-Shape Up 的做法是先定这件事值得花多少，到点没做完默认不延期。比较的对象是你原来手头的情况，不拿想象中的完美版本来比。砍范围是在分清哪些是核心、哪些是边缘，质量并没有降。
+## What you can do
 
-每条意见写清三件事：在哪一处，影响是什么，怎么核实它确实是问题。写不出影响的意见，多半属于第三类。
+Shape Up decides first how much a piece of work is worth, and by default gives no extension when time runs out. The comparison is with what you had before. An imagined perfect version is the wrong yardstick. Cutting scope means sorting core from peripheral, and quality stays where it was.
 
-有一条不能让步：预算用完不等于通过。到了轮数上限，要紧的缺陷还在，就如实说没通过，由你决定下一步。少见但后果严重的问题，比如数据丢失、越权，不能因为少见就降级。
+For each comment, write three things: where it is, what the effect is, and how to verify it really is a problem. A comment whose effect you cannot state usually belongs in the third group.
 
-可以直接交给负责审查的 agent 的一段话：
+One thing does not bend: running out of budget is not a pass. If an important defect is still there at the round limit, say plainly that it did not pass, and decide what happens next. Rare problems with serious consequences, such as data loss or acting beyond permissions, are not downgraded because they are rare.
+
+A block you can give a reviewing agent as it is:
 
 ```text
-对照已经确认的目标审查实际的产物。每条意见写出具体位置、影响、怎么复现或核实。
-把意见分成缺陷、新增需求、可选改善三类。修完以后检查原问题是否解决，有没有引入新问题。
-预算用完仍有关键缺陷时，报告未通过，并说明需要谁来决定。不要把做了几轮当作通过的依据。
+Review the actual output against the goal that was agreed. For each comment, give the exact location,
+the effect, and how to reproduce or verify it. Sort comments into defects, new requests and optional improvements.
+After a fix, check that the original problem is solved and nothing new was broken.
+If the budget runs out with a key defect remaining, report that it did not pass and say who needs to decide.
+Do not treat the number of rounds as evidence that it passed.
 ```
 
-## 例子
+## Example
 
-一份比较表：标题可以更好看，属于可选改善，不该挡住交付。表里某个产品的价格写错了，属于缺陷，最后一轮结束了也不能放行。你看完表想到应该再加一列售后政策，属于新增需求，记下来，另外决定。
+This example is made up for illustration.
 
-## 出自哪些书
+A comparison table. The title could look better: optional improvement, and it should not block delivery. One product's price is wrong: a defect, and it cannot ship even though the last round is over. After reading the table you think of adding a column for after-sales policy: a new request, noted down and decided separately.
 
-- [Shape Up](../books/38-shape-up.zh-CN.md)：第 14 章讲什么时候停，对照现状判断哪些是核心，以及怎么对追加的范围做取舍。官方在线版可以免费读。
-- [Good Strategy Bad Strategy](../books/07-good-strategy-bad-strategy.zh-CN.md)：诊断、方针、行动要连贯。一长串各自有道理的修改，要回到它们解决的是不是那个诊断出来的问题。
+## Where this comes from
 
-## 怎么知道有没有变好
+- [Shape Up](../books/38-shape-up.md): chapter 14 on when to stop, comparing against baseline to see what is core, and making trade-offs on added scope. The official online edition is free.
+- [Good Strategy Bad Strategy](../books/07-good-strategy-bad-strategy.md): diagnosis, guiding policy and actions should fit together. Take a long list of individually sensible changes back to whether they deal with the diagnosed problem.
 
-看这几样：有没有关键缺陷漏过去，有没有把可选意见当成必须改的，修一个问题有没有带出新问题，你介入了几次，总共花了多久。
+## How to tell if it is better
+
+Watch these: whether a key defect got through, whether optional comments were treated as must-fix, whether a fix broke something else, how many times you stepped in, and the total time.

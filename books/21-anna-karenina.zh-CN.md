@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 21-anna-karenina.md
-source_sha256: affe45308760014b10734017302b01bde2b6faa5bcc79a5d339b86738156ffa7
+source_sha256: f46496c01f8b08a2f28c6312c3e4b0efe929f17122964c42ddb7b8cc738ca57a
 ---
 
 # Anna Karenina
 
-Leo Tolstoy · 小说 · 5 位嘉宾提及 · 中文版：《安娜·卡列尼娜》
+[English](21-anna-karenina.md) · **中文**
 
-[英文版](21-anna-karenina.md)
+Leo Tolstoy · 小说 · 5 位嘉宾提及 · 中文版：《安娜·卡列尼娜》
 
 ## 1. 概览
 
@@ -60,7 +60,6 @@ Tolstoy 在 1875 到 1877 年连载这部小说；1878 年出单行本。
 - 第六部（32 章）
 - 第七部（31 章）
 - 第八部（19 章）
-
 
 ## 6. 笔记
 

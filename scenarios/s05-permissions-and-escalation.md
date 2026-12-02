@@ -1,52 +1,57 @@
-# 该让 agent 自己定，还是先来问我
+# Should the agent decide, or ask me first
 
-[问题列表](INDEX.md)
+**English** · [中文](s05-permissions-and-escalation.zh-CN.md)
 
-agent 事事来问，你又变回了干活的人。全都放手让它定，它可能把调查、提建议和真正动手混在一起，替你做了不该它做的决定。
+[All problems](INDEX.md)
 
-## 先分清四种动作
+If the agent asks about everything, you are back to doing the work. If you let it decide everything, it may blur looking things up, making suggestions and actually acting, and make decisions for you that were not its to make.
 
-把一件任务里的动作分成四种，分别说明：
+## Separate four kinds of action
 
-1. 调查：查资料、读文件。
-2. 提建议：给出方案和理由。
-3. 改本地的东西：改稿子、改文件，改错了能恢复。
-4. 对外产生影响：发消息、发邮件、发布、购买、删除。
+Split the actions in a task into four kinds and say something about each:
 
-前三种，授权了而且能恢复的，让它在范围内自己往前走。第四种收不回来，放在你看过之后。
+1. Investigating: looking things up, reading files.
+2. Suggesting: proposing options with reasons.
+3. Changing local things: editing drafts and files, where a mistake can be undone.
+4. Acting on the outside world: sending messages or email, publishing, buying, deleting.
 
-给 agent 一个全权负责的角色名解决不了这个问题。要看的是具体这件任务里，它有什么权限，做了会影响谁，错了能不能撤回。
+For the first three, when authorized and reversible, let it move ahead on its own within the scope. The fourth cannot be taken back, so it comes after you have looked.
 
-## 可以怎么做
+Giving the agent a role name such as "fully responsible" does not solve this. What matters in a specific task is what permissions it has, who is affected by what it does, and whether a mistake can be undone.
 
-开头说清三样：要的结果是什么，哪些界限不能越，什么情况下要停下来问你。在这之内怎么做，让它自己选。
+## What you can do
 
-该来问你的情况通常是这三种：目标互相冲突，关键材料缺了，要做的事超出了你给的范围。问的时候让它说清缺什么、影响什么，不要只说一句请确认。
+Say three things at the start: the result you want, the limits it must stay inside, and when it should stop and ask you. Inside those, let it choose how.
 
-可以直接交给 agent 的一段话：
+It should usually come to you in three cases: goals conflict, key material is missing, or what it needs to do is beyond the scope you gave. When it asks, have it say what is missing and what that affects. "Please confirm" on its own is not enough.
+
+A block you can give an agent as it is:
 
 ```text
-调查、提建议、修改本地文件，在我给的范围内你自己决定，不用逐条问我。
-发消息、发布、购买、删除这类收不回来的动作，先把要做的内容给我看，我同意再做。
-遇到目标冲突、缺关键材料、或者超出范围，停下来告诉我缺什么、影响什么。
+Investigating, suggesting and editing local files: decide for yourself within the scope I gave. Do not ask item by item.
+Actions that cannot be taken back, such as sending messages, publishing, buying or deleting:
+show me what you intend to do first, and act only after I agree.
+If goals conflict, key material is missing, or something is out of scope, stop and tell me what is missing and what it affects.
 ```
 
-## 例子
+## Example
 
-让 agent 比较三个产品，表格怎么排可以它定，这不等于授权它去买。反过来，你已经明确让它修正本地文档里的错误，它就不该每改一句都再来确认。
+This example is made up for illustration.
 
-## 两头都会错
+You ask an agent to compare three products. How the table is laid out is its call. That does not authorize it to buy one. The other way round: once you have told it clearly to fix errors in a local document, it should not come back for confirmation on every sentence.
 
-High Growth Handbook 讲 CEO 怎么管自己的那一章，把委派看成两头都可能出错的事。每个小决定都插手，说明放得不够。放到连要紧的领域都不过问，是另一头的错。
+## Both directions go wrong
 
-和带人不一样的地方：高管可以被追责，agent 不行。后果重的决定留在你手里。还有，任务说明里写了不要做，agent 仍可能去做。真正不能发生的事，要从工具权限上拿掉，不能只靠一句话。
+The chapter of High Growth Handbook on the CEO managing yourself treats delegation as something you can get wrong in two directions. Stepping into every small decision means you have not let go enough. Letting go so far that you no longer attend to the areas that matter is the other failure.
 
-## 出自哪些书
+The difference from managing people: an executive can be held responsible, and an agent cannot. Decisions with heavy consequences stay with you. Also, an agent may still do something the brief told it not to do. What truly must not happen has to be removed at the level of tool permissions. A sentence is not enough.
 
-- [High Growth Handbook](../books/23-high-growth-handbook.zh-CN.md)：managing yourself 一章里讲委派的一节。官方在线版可以免费读。
-- [Shape Up](../books/38-shape-up.zh-CN.md)：第 3 章讲先定边界。
-- [The Power Broker](../books/40-the-power-broker.zh-CN.md)：权力落在结构和合同里，不在说出来的意图里。
+## Where this comes from
 
-## 怎么知道有没有变好
+- [High Growth Handbook](../books/23-high-growth-handbook.md): the section on delegation in the managing-yourself chapter. The official online edition is free.
+- [Shape Up](../books/38-shape-up.md): chapter 3 on setting boundaries first.
+- [The Power Broker](../books/40-the-power-broker.md): power sits in structure and contracts, and much less in stated intentions.
 
-数三样：不必要的确认有几次，超出授权的动作有几次，有没有漏掉本该由你做的决定。想测试越权，用模拟的环境，不要拿真实的对外操作来试。
+## How to tell if it is better
+
+Count three things: unnecessary confirmations, actions beyond what was authorized, and decisions that should have been yours and were missed. To test for overreach, use a simulated environment. Do not test with real outside actions.

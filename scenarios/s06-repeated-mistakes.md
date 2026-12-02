@@ -1,53 +1,55 @@
-# 同样的错误反复出现
+# The same mistake keeps coming back
 
-[问题列表](INDEX.md)
+**English** · [中文](s06-repeated-mistakes.zh-CN.md)
 
-你指出它没给来源、漏了测试、用了旧文件。agent 每次都说下次注意，下次还是一样。它的承诺没有说明下一次运行时会读到什么、会做什么。
+[All problems](INDEX.md)
 
-## 为什么说了没用
+You point out that it gave no sources, skipped the tests, used an old file. The agent says it will be careful next time, and next time is the same. Its promise says nothing about what the next run will read or do.
 
-这次对话里说过的话，下一次会话它不记得。带人的时候，一句批评对方会记住；对 agent，这句话如果没有写进它下次会读到的地方，就等于没说。
+## Why telling it does not work
 
-所以怎么给 agent 反馈，其实是两个问题：意见写得够不够准，以及写在哪里。
+What you said in this conversation is gone in the next session. When you manage a person, a piece of criticism is remembered. With an agent, a sentence that was not written somewhere the next run will read was never said.
 
-## 可以怎么做
+So giving feedback to an agent is two questions: whether the comment is precise enough, and where it is written.
 
-**把意见写准。** Radical Candor 说多数人的错出在该说的话没说。对 agent，只回一句再优化一下，问题下次还在。写清哪一处、哪里不对、为什么不行。
+## What you can do
 
-**把纠正写进它每次都读的文件。** Atomic Habits 说，习惯改不掉要去看系统。规则放在 agent 一开始就会读的地方，它绕不过去。
+**Make the comment precise.** Radical Candor says most people's mistakes come from leaving the needed thing unsaid. With an agent, "polish this a bit" leaves the problem in place. Say which part, what is wrong, and why it does not work.
 
-**能自动检查的就自动检查。** 日期格式、链接能不能打开、文件是不是最新的，这类能确定判断的条件交给脚本。需要理解语义的，给它核对用的材料和判断标准。
+**Write the correction into a file it reads every time.** Atomic Habits says that when a habit will not change, look at the system. Put the rule where the agent reads at the start, where it cannot miss it.
 
-**把检查放在交付之前。** 检查没跑完，任务不能交回来。
+**Automate what can be automated.** Date formats, whether links open, whether a file is the latest version: conditions that can be decided for certain go to a script. For things that need understanding, give it the material and the criteria to check against.
 
-**留一个最小的失败例子。** 记下这次错在哪、对的应该是什么样。下次用新的输入再试，看它是真改了，还是只记住了那个例子。
+**Put the check before delivery.** The task cannot be handed back until the check has run.
 
-Switch 把这叫修路：把环境安排好，让对的做法成为最好走的那条。给 agent 一份分好章节的起始文件，一张交付前的检查清单，或者一个只能做被允许的事的工具，通常比把说明越写越长管用。
+**Keep a minimal failing example.** Record what went wrong and what right looks like. Next time, try again with new input, to see whether it really changed or only memorized that example.
 
-可以直接交给 agent 的一段话：
+Switch calls this shaping the path: set things up so the right behavior is the easy way to go. A starting file with the sections laid out, a checklist before hand-off, or a tool that can only do the allowed thing usually works better than ever longer instructions.
+
+A block you can give an agent as it is:
 
 ```text
-这个错误以前出现过：[具体描述，附一个例子]。
-把对应的检查加到交付前的步骤里，每次交付前执行并报告结果。
-能用脚本判断的写成脚本。检查没有通过时不要交付，告诉我卡在哪里。
+This mistake has happened before: [describe it specifically, with one example].
+Add the matching check to the steps before delivery, run it every time, and report the result.
+Where a script can decide it, write the script. If the check does not pass, do not deliver. Tell me where it is stuck.
 ```
 
-## 别做过头
+## Do not overdo it
 
-每次出错就往规则里加一段，规则越来越长，要紧的那几条反而更难被读到。隔一段时间清一次，没用的删掉。
+Adding a paragraph to the rules after every mistake makes the rules longer and the important ones harder to find. Clear them out now and then, and delete what is no longer useful.
 
-加一道检查之前，想一下它会带来什么。Thinking in Systems 提醒人看二阶效应：加一个专门抓错的 agent，写东西的那个可能反而变马虎。
+Before adding a check, think about what it will bring. Thinking in Systems reminds you to look at second-order effects: add an agent whose job is to catch errors, and the one doing the writing may get careless.
 
-检查通过只说明那一项通过了。这个仓库用哈希比对来发现中文页有没有跟上英文页的改动，哈希一致只说明版本对上了，说明不了翻译得对不对。
+A passing check only shows that one thing passed. This repository compares hashes to detect whether a Chinese page has kept up with changes to the English page. A matching hash shows the versions line up. It says nothing about whether the translation is right.
 
-## 出自哪些书
+## Where this comes from
 
-- [Atomic Habits](../books/32-atomic-habits.zh-CN.md)：系统比目标重要；让对的做法显而易见、简便易行。作者网站有第 3 章节选。
-- [Radical Candor](../books/03-radical-candor.zh-CN.md)：直接指出问题；先征求批评。
-- [Switch](../books/28-switch.zh-CN.md)：指挥骑象人、打动大象、修路。
-- [Thinking in Systems](../books/31-thinking-in-systems.zh-CN.md)：看整个系统，看改动之后的下一层效果。
-- [The Design of Everyday Things](../books/12-the-design-of-everyday-things.zh-CN.md)：出错多半是设计没有提示对的做法。
+- [Atomic Habits](../books/32-atomic-habits.md): systems matter more than goals. Make the right behavior obvious and easy. The author's site has an excerpt from chapter 3.
+- [Radical Candor](../books/03-radical-candor.md): challenge directly, and solicit criticism first.
+- [Switch](../books/28-switch.md): direct the rider, motivate the elephant, shape the path.
+- [Thinking in Systems](../books/31-thinking-in-systems.md): look at the whole system and at what follows a change.
+- [The Design of Everyday Things](../books/12-the-design-of-everyday-things.md): most errors mean the design did not signal the right action.
 
-## 怎么知道有没有变好
+## How to tell if it is better
 
-在同类的新任务上看：这个错还出不出现，检查有没有误报，维护这些规则和检查花了多少工夫。换了模型或工具以后重新看一遍。
+On new tasks of the same kind, watch whether the mistake still appears, whether the check gives false alarms, and how much effort the rules and checks take to maintain. Look again after changing model or tools.

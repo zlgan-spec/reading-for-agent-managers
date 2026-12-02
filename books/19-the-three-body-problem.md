@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # The Three-Body Problem
 
+**English** · [中文](19-the-three-body-problem.zh-CN.md)
+
 Liu Cixin · Novel · 6 guest mentions · Chinese edition: 《三体》
 
 ## 1. Overview

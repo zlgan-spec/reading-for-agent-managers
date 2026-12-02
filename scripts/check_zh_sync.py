@@ -35,7 +35,7 @@ def parse_frontmatter(text: str) -> dict[str, str]:
 
 
 def main() -> int:
-    zh_files = sorted(BOOKS.glob("*.zh-CN.md"))
+    zh_files = sorted(BOOKS.glob("[0-9][0-9]-*.zh-CN.md"))
     en_names = {p.name for p in BOOKS.glob("[0-9][0-9]-*.md") if not p.name.endswith(".zh-CN.md")}
 
     ok: list[str] = []

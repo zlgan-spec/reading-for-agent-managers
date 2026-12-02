@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Influence
 
+**English** · [中文](35-influence.zh-CN.md)
+
 Robert B. Cialdini · Communication · 4 guest mentions · Chinese edition: 《影响力》
 
 ## 1. Overview

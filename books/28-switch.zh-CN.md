@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 28-switch.md
-source_sha256: 3c45b6d5123dcb51026724b7fa44f2eecae7f0fa81b22ce46419f5c8d1c087f1
+source_sha256: 479c946093566348daad4a1edde018d2c7e2c0e88a9ff358854d63848280bcaa
 ---
 
 # Switch
 
-Chip Heath & Dan Heath · 管理 · 5 位嘉宾提及 · 中文版：《瞬变》
+[English](28-switch.md) · **中文**
 
-[英文版](28-switch.md)
+Chip Heath & Dan Heath · 管理 · 5 位嘉宾提及 · 中文版：《瞬变》
 
 ## 1. 概览
 
@@ -64,7 +64,6 @@ Chip 和 Dan Heath 还写过 Made to Stick 和 Decisive。Broadway Books 于 201
 - 10 召集群体
 - 11 让改变持续下去
 
-
 ## 6. 笔记
 
 关键词：骑象人、亮点、成功的改变有共同的模式
@@ -85,7 +84,7 @@ agent 基本上只有骑象人。它听指挥，没有多少大象可以打动�
 
 另一句值得留着的是 scale your bright spots。哪份任务说明、哪套做法效果特别好，弄清楚为什么，然后多用。
 
-相关问题：[同样的错误反复出现](../scenarios/s06-repeated-mistakes.md)
+相关问题：[同样的错误反复出现](../scenarios/s06-repeated-mistakes.zh-CN.md)
 
 ## 8. 来源
 

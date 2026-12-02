@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Good to Great
 
+**English** · [中文](22-good-to-great.zh-CN.md)
+
 Jim Collins · Strategy · 5 guest mentions · Chinese edition: 《从优秀到卓越》
 
 ## 1. Overview

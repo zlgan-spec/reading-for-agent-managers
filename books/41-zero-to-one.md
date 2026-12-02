@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Zero to One
 
+**English** · [中文](41-zero-to-one.zh-CN.md)
+
 Peter Thiel & Blake Masters · Startup · 4 guest mentions · Chinese edition: 《从0到1》
 
 ## 1. Overview

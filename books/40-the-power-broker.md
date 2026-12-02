@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # The Power Broker
 
+**English** · [中文](40-the-power-broker.zh-CN.md)
+
 Robert A. Caro · Biography · 4 guest mentions
 
 ## 1. Overview

@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Competing Against Luck
 
+**English** · [中文](33-competing-against-luck.zh-CN.md)
+
 Clayton M. Christensen, Taddy Hall, Karen Dillon & David S. Duncan · Product · 4 guest mentions · Chinese edition: 《与运气竞争》
 
 ## 1. Overview

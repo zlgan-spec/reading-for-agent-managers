@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 17-shoe-dog.md
-source_sha256: dec6c6822a4edcaf3df895788c40e97e739a4f22ad080073268181dcc23176bd
+source_sha256: 06d40b06fc4490c8e3320881f940ba50a36e7211cf0f8dafbf861276ec3114ed
 ---
 
 # Shoe Dog
 
-Phil Knight · 创业 · 6 位嘉宾提及 · 中文版：《鞋狗》
+[English](17-shoe-dog.md) · **中文**
 
-[英文版](17-shoe-dog.md)
+Phil Knight · 创业 · 6 位嘉宾提及 · 中文版：《鞋狗》
 
 ## 1. 概览
 

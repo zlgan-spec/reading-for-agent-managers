@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Obviously Awesome
 
+**English** · [中文](27-obviously-awesome.zh-CN.md)
+
 April Dunford · Product · 5 guest mentions · Chinese edition: 《定位十步法》
 
 ## 1. Overview

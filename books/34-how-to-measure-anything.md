@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # How to Measure Anything
 
+**English** · [中文](34-how-to-measure-anything.zh-CN.md)
+
 Douglas W. Hubbard · Thinking · 4 guest mentions · Chinese edition: 《数据化决策》
 
 ## 1. Overview

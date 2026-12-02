@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # The Design of Everyday Things
 
+**English** · [中文](12-the-design-of-everyday-things.zh-CN.md)
+
 Don Norman · Design · 7 guest mentions · Chinese edition: 《设计心理学1》
 
 ## 1. Overview

@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Range
 
+**English** · [中文](09-range.zh-CN.md)
+
 David Epstein · Thinking · 7 guest mentions · Chinese edition: 《成长的边界》
 
 ## 1. Overview

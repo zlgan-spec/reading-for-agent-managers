@@ -8,14 +8,14 @@ body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 12-the-design-of-everyday-things.md
-source_sha256: 2eff93bb8e580469a559318c29c6703b0e51899c546dfa2c6027143106aa4bc6
+source_sha256: 2ece92048922930b5e978a04af4d39d22cfdbcb1fc632339e6600b73825c16a6
 ---
 
 # The Design of Everyday Things
 
-Don Norman · 设计 · 7 位嘉宾提及 · 中文版：《设计心理学1》
+[English](12-the-design-of-everyday-things.md) · **中文**
 
-[英文版](12-the-design-of-everyday-things.md)
+Don Norman · 设计 · 7 位嘉宾提及 · 中文版：《设计心理学1》
 
 ## 1. 概览
 
@@ -61,7 +61,6 @@ Norman 是认知科学家，曾在 UC San Diego 任教，做过 Apple 副总裁�
 - 6 设计思维
 - 7 商业世界里的设计
 
-
 ## 6. 笔记
 
 关键词：把该做的动作表示清楚、Human Error? No, Bad Design、double-diamond model、渐进式创新与激进式创新
@@ -84,7 +83,7 @@ Norman 的意思是：人在一扇门前不知所措，多半是设计的错。�
 
 提示不等于上锁。把对的做法摆得再明显，agent 有权限做的错事它还是可能去做。
 
-相关问题：[同样的错误反复出现](../scenarios/s06-repeated-mistakes.md)
+相关问题：[同样的错误反复出现](../scenarios/s06-repeated-mistakes.zh-CN.md)
 
 ## 8. 来源
 

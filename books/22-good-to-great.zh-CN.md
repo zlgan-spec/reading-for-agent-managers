@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 22-good-to-great.md
-source_sha256: 689719e693bc778bedba627871b567f32f9d30c29fecff433e3731a2acba9647
+source_sha256: 9ce24162957c3280a688b3136119eff0e361a3dc0e749f06d2c897729d00aec1
 ---
 
 # Good to Great
 
-Jim Collins · 战略 · 5 位嘉宾提及 · 中文版：《从优秀到卓越》
+[English](22-good-to-great.md) · **中文**
 
-[英文版](22-good-to-great.md)
+Jim Collins · 战略 · 5 位嘉宾提及 · 中文版：《从优秀到卓越》
 
 ## 1. 概览
 
@@ -68,7 +68,6 @@ Collins 在写管理书之前曾在 Stanford 任教。Good to Great（HarperBusi
 - 注释
 - 索引
 - 版权页
-
 
 ## 6. 笔记
 

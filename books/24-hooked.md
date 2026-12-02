@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Hooked
 
+**English** · [中文](24-hooked.zh-CN.md)
+
 Nir Eyal · Product · 5 guest mentions · Chinese edition: 《上瘾》
 
 ## 1. Overview

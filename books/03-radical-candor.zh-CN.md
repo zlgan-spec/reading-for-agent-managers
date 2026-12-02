@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 03-radical-candor.md
-source_sha256: 91271041f0888f8c436f9672afe9db2b03e522ae61132339fed94e1c5f7cd921
+source_sha256: f3e1e35e6c175fed63222ad8dc4c84f07c958d3c335ba561e27ba286c8347eb8
 ---
 
 # Radical Candor
 
-Kim Scott · 管理 · 10 位嘉宾提及 · 中文版：《绝对坦率》
+[English](03-radical-candor.md) · **中文**
 
-[英文版](03-radical-candor.md)
+Kim Scott · 管理 · 10 位嘉宾提及 · 中文版：《绝对坦率》
 
 ## 1. 概览
 
@@ -73,7 +73,6 @@ Scott 曾在 Google 带团队（AdSense、YouTube、DoubleClick），并参与�
 - 修订版后记：推行绝对坦率
 - 加映一章：一次绝对坦率的绩效评估
 
-
 ## 6. 笔记
 
 关键词：真心关心且直接指出、毁掉人的同理心、先征求批评
@@ -94,7 +93,7 @@ Scott 说多数人的错出在 ruinous empathy：怕伤感情，该说的话没�
 
 还有一点和带人不一样：这次对话里说过的话，下一次会话它不记得，想让它记住，就写进它每次都会读的文件。
 
-相关问题：[同样的错误反复出现](../scenarios/s06-repeated-mistakes.md) · [几个模型都说对，但不知道到底对不对](../scenarios/s04-decisions-and-evaluation.md)
+相关问题：[同样的错误反复出现](../scenarios/s06-repeated-mistakes.zh-CN.md) · [几个模型都说对，但不知道到底对不对](../scenarios/s04-decisions-and-evaluation.zh-CN.md)
 
 ## 8. 来源
 

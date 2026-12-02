@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 29-the-goal.md
-source_sha256: 6a9b1f7501a4cc32d6e2423c391cbc1439eed02afe0c40dac259ff70684f773f
+source_sha256: 64fac524475f637ebdb4e7f07423d9a15ef0aaa5503ed578f17373690c82aafa
 ---
 
 # The Goal
 
-Eliyahu M. Goldratt & Jeff Cox · 小说 · 5 位嘉宾提及 · 中文版：《目标》
+[English](29-the-goal.md) · **中文**
 
-[英文版](29-the-goal.md)
+Eliyahu M. Goldratt & Jeff Cox · 小说 · 5 位嘉宾提及 · 中文版：《目标》
 
 ## 1. 概览
 
@@ -61,7 +61,6 @@ Routledge 电子版（2016，Third Revised Edition），依据出版社授权的
 
 各版次的附加内容不同。North River Press 说，30 周年版（2014）加了 Goldratt 的 Five Focusing Steps，收录了这篇文章，20、25 周年版里的访谈被拿掉了。
 
-
 ## 6. 笔记
 
 关键词：约束理论、throughput / inventory / operating expense、five focusing steps、瓶颈
@@ -82,7 +81,7 @@ Routledge 电子版（2016，Third Revised Edition），依据出版社授权的
 
 如果你整天在检查 agent 做出来的东西，约束就是你自己。再多开几个 agent，只会让排在你面前的队更长。书里的办法是去处理瓶颈：同时跑的任务数，以你真正看得过来为限；不需要你亲自判断的检查，交给脚本或测试；要每个 agent 交结果时，用你几分钟就能核对完的形式。
 
-相关问题：[说做完了，但不达标](../scenarios/s07-done-but-not-done.md)
+相关问题：[说做完了，但不达标](../scenarios/s07-done-but-not-done.zh-CN.md)
 
 ## 8. 来源
 

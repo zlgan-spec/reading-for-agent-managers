@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # The Lean Startup
 
+**English** · [中文](18-the-lean-startup.zh-CN.md)
+
 Eric Ries · Startup · 6 guest mentions · Chinese edition: 《精益创业》
 
 ## 1. Overview

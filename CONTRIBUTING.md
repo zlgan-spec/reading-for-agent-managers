@@ -1,42 +1,45 @@
-# 怎样补充和纠错
+# How to add and correct things
 
-[返回首页](README.zh-CN.md)
+**English** · [中文](CONTRIBUTING.zh-CN.md)
 
-欢迎纠正书目信息、补充能核对的出处、提出带 agent 时遇到的真实问题，或者指出某条做法在什么情况下不灵。先看有没有已经写到的页面，有就改那一页。
+[Home](README.md)
 
-## 可以贡献什么
+Corrections to book information, sources that can be checked, real problems from working with agents, and cases where a practice does not hold are all welcome. First look for a page that already covers it, and edit that page.
 
-| 类型 | 需要提供 |
+## What you can contribute
+
+| Type | What to provide |
 |---|---|
-| 书目纠错 | 哪一处有误、对应哪个版本、能打开的来源 |
-| 阅读入口 | 语言；是全文、试读还是购买；是不是作者或出版社的官方页面 |
-| 笔记 | 读的是哪个版本、哪一章，用自己的话写的概括，来源链接 |
-| 嘉宾推荐 | 节目名、日期、时间点、原话 |
-| 带 agent 的问题 | 具体任务、卡在哪、试过什么、材料能不能公开 |
-| 反例 | 哪一页的哪条做法、在什么情况下不灵、你观察到了什么 |
+| Book information fix | What is wrong, which edition, a source that opens |
+| Reading link | Language; full text, sample or purchase; whether it is the author's or publisher's official page |
+| Note | Which edition and chapter you read, a summary in your own words, the source link |
+| Guest recommendation | Episode title, date, timestamp, their words |
+| A problem with agents | The specific task, where it got stuck, what you tried, whether the material can be public |
+| Counterexample | Which practice on which page, when it fails, what you observed |
 
-## 提交时写清楚
+## Say this when you submit
 
 ```text
-我补充或纠正的是：
-来源、版本和具体位置：
-确定的事实：
-我自己的理解或推测：
-不确定的地方：
+What I am adding or correcting:
+Source, edition and exact location:
+Established facts:
+My own reading or inference:
+What I am unsure of:
 ```
 
-## 改书页的规矩
+## Rules for book pages
 
-- 先改英文页，再同步中文页，更新中文页的 `source_sha256`，运行 `python3 scripts/check_zh_sync.py`。
-- 第 5 节目录用嵌套列表，每级四个空格，每项一行，保留来源的用词和顺序。来源没有的层级不补。
-- 第 6 节是关键词加最多五条要点，每条能在第 8 节找到出处。
-- 第 7 节写成自然段，从书里一个具体的说法讲起，说带 agent 时怎么用，哪些部分讲的是人、搬不过来。不加小标题，不重复写免责声明。
-- 小说和传记不用硬写出做法。
+- Edit the English page first, then the Chinese page. Update the Chinese page's `source_sha256` and run `python3 scripts/check_zh_sync.py` and `python3 scripts/check_links.py`.
+- Section 5 uses nested lists, four spaces per level, one entry per line, in the source's wording and order. Do not fill in levels the source lacks.
+- Section 6 is keywords plus at most five notes, each traceable in section 8.
+- Section 7 is plain paragraphs. Start from something specific the book says, say how it applies when working with agents, and say which parts are about people and do not carry over. No sub-headings, and do not repeat disclaimers.
+- Novels and biographies do not need a practice forced out of them.
+- English pages link to English pages and Chinese pages to Chinese pages. The language switch at the top of each page is the way across.
 
-## 不要提交
+## Do not submit
 
-未经授权的书籍全文、扫描件、整本翻译、付费材料；私人项目的数据和别人的个人信息；没有读过原文、只凭 AI 摘要写的内容。
+Unauthorized full texts, scans, complete translations or paid material; data from private projects or other people's personal information; content written only from an AI summary without reading the source.
 
-原始的 42 本保持完整，提及次数不改。想推荐书单以外的书，放在对应问题页里，并注明不在原始 42 本之内。
+The original 42 stay complete and the mention counts do not change. To suggest a book outside the list, put it on the relevant problem page and say it is not one of the 42.
 
-提交的内容按仓库的 [MIT 许可](LICENSE)发布，请确认你有权提供。第三方内容的权利见 [RIGHTS.md](RIGHTS.md)。
+Contributions are published under the repository's [MIT License](LICENSE). Please confirm you have the right to provide them. For third-party content, see [RIGHTS.md](RIGHTS.md).

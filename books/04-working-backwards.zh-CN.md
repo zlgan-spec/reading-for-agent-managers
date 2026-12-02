@@ -8,14 +8,14 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 04-working-backwards.md
-source_sha256: 55221b758801d76d146818affbcc591e3208d03f2e609fb063c1dc1144edd57f
+source_sha256: e9949f87072e757e218cdfe4b91f40a5a1d71861a75f5af0a406c2fbe77a6113
 ---
 
 # Working Backwards
 
-Colin Bryar & Bill Carr · 创业 · 9 位嘉宾提及 · 中文版：《亚马逊逆向工作法》
+[English](04-working-backwards.md) · **中文**
 
-[英文版](04-working-backwards.md)
+Colin Bryar & Bill Carr · 创业 · 9 位嘉宾提及 · 中文版：《亚马逊逆向工作法》
 
 ## 1. 概览
 
@@ -74,7 +74,6 @@ Bryar 1998 年加入 Amazon，做过两年 Jeff Bezos 的幕僚长，这个职�
 - 附录 B：叙述文的原则与常见问题示例
 - 附录 C：书中事件时间线
 
-
 ## 6. 笔记
 
 关键词：从结果倒推、PR/FAQ、投入指标、single-threaded leader
@@ -93,7 +92,7 @@ FAQ 那一半是用来找漏洞的。把一个认真的读者看到结果会问�
 
 input metrics 对验收有帮助。报告好不好这类结果来得晚，也没法直接推动。挑几个你管得了、又会带来好结果的东西来看，比如每个结论有没有出处，agent 有没有列出它没能核实的地方。
 
-相关问题：[交出去的任务跑偏了](../scenarios/s01-delegation-drift.md)
+相关问题：[交出去的任务跑偏了](../scenarios/s01-delegation-drift.zh-CN.md)
 
 ## 8. 来源
 

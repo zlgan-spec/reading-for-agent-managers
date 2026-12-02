@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # The Hard Thing About Hard Things
 
+**English** · [中文](02-the-hard-thing-about-hard-things.zh-CN.md)
+
 Ben Horowitz · Startup · 10 guest mentions · Chinese edition: 《创业维艰》
 
 ## 1. Overview

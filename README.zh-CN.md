@@ -37,8 +37,8 @@ AI agent 越来越能干，人的工作就越来越像带团队：把事情交�
 
 | | 内容 | 在哪 |
 |---|---|---|
-| 📚 | **42 本书页**，每本中文、英文各一页，都是同样的八节 | [`books/`](books/INDEX.md) |
-| 🧭 | **7 个问题页**，带 agent 时常见的麻烦 | [`scenarios/`](scenarios/INDEX.md) |
+| 📚 | **42 本书页**，每本中文、英文各一页，都是同样的八节 | [`books/`](books/INDEX.zh-CN.md) |
+| 🧭 | **7 个问题页**，带 agent 时常见的麻烦 | [`scenarios/`](scenarios/INDEX.zh-CN.md) |
 | 🤖 | **给 AI 的读法**，让它找对页面、带着出处回答 | [`AGENTS.md`](AGENTS.md) |
 
 ## 👀 先看一页
@@ -78,7 +78,7 @@ AI agent 越来越能干，人的工作就越来越像带团队：把事情交�
 | **个人成长** | 自己怎么成长、怎么坚持 | [成长的边界](books/09-range.zh-CN.md) · [创造](books/15-build.zh-CN.md) · [鞋狗](books/17-shoe-dog.zh-CN.md) · [掌控习惯](books/32-atomic-habits.zh-CN.md) · [终身成长](books/36-mindset.zh-CN.md) |
 | **换个脑子** | 小说和传记，和工作无关 | [三体](books/19-the-three-body-problem.zh-CN.md) · [安娜·卡列尼娜](books/21-anna-karenina.zh-CN.md) · [活出生命的意义](books/26-man-s-search-for-meaning.zh-CN.md) · [The Power Broker](books/40-the-power-broker.zh-CN.md) · [柏青哥](books/42-pachinko.zh-CN.md) |
 
-[完整书单](books/INDEX.md)里有每本书的英文原名、嘉宾提及次数和关键词，想按概念找（反馈、授权、瓶颈、测量）可以在那里搜。
+[完整书单](books/INDEX.zh-CN.md)里有每本书的英文原名、嘉宾提及次数和关键词，想按概念找（反馈、授权、瓶颈、测量）可以在那里搜。
 
 ## 🧭 带 agent 时遇到问题
 
@@ -86,13 +86,13 @@ AI agent 越来越能干，人的工作就越来越像带团队：把事情交�
 
 | 你遇到的情况 | 问题页 |
 |---|---|
-| 任务交出去以后跑偏，要不断把它拉回来 | [交出去的任务跑偏了](scenarios/s01-delegation-drift.md) |
-| 审了一轮又一轮，总有新意见 | [改了很多轮还收不了尾](scenarios/s02-review-loops.md) |
-| 换一个会话或换一个 agent，之前的事要重讲 | [换个会话就要从头讲一遍](scenarios/s03-handoffs-and-repeated-work.md) |
-| 结果看着不错，几个模型也同意，但心里没底 | [几个模型都说对，但不知道到底对不对](scenarios/s04-decisions-and-evaluation.md) |
-| agent 要么事事来问，要么自己把不该定的事定了 | [该让 agent 自己定，还是先来问我](scenarios/s05-permissions-and-escalation.md) |
-| 指出过的错，下次又出现 | [同样的错误反复出现](scenarios/s06-repeated-mistakes.md) |
-| 说做完了，一验收不达标，时间都花在返工上 | [说做完了，但不达标](scenarios/s07-done-but-not-done.md) |
+| 任务交出去以后跑偏，要不断把它拉回来 | [交出去的任务跑偏了](scenarios/s01-delegation-drift.zh-CN.md) |
+| 审了一轮又一轮，总有新意见 | [改了很多轮还收不了尾](scenarios/s02-review-loops.zh-CN.md) |
+| 换一个会话或换一个 agent，之前的事要重讲 | [换个会话就要从头讲一遍](scenarios/s03-handoffs-and-repeated-work.zh-CN.md) |
+| 结果看着不错，几个模型也同意，但心里没底 | [几个模型都说对，但不知道到底对不对](scenarios/s04-decisions-and-evaluation.zh-CN.md) |
+| agent 要么事事来问，要么自己把不该定的事定了 | [该让 agent 自己定，还是先来问我](scenarios/s05-permissions-and-escalation.zh-CN.md) |
+| 指出过的错，下次又出现 | [同样的错误反复出现](scenarios/s06-repeated-mistakes.zh-CN.md) |
+| 说做完了，一验收不达标，时间都花在返工上 | [说做完了，但不达标](scenarios/s07-done-but-not-done.zh-CN.md) |
 
 每个问题页写了先怎么分辨原因、可以怎么做、出自哪本书的哪一部分。
 
@@ -133,9 +133,9 @@ AI agent 越来越能干，人的工作就越来越像带团队：把事情交�
 
 ## 🤝 贡献和版权
 
-欢迎纠错、补充来源和反例，看 [CONTRIBUTING.md](CONTRIBUTING.md)。核对方法在 [SOURCE.md](SOURCE.md)。
+欢迎纠错、补充来源和反例，看 [CONTRIBUTING.md](CONTRIBUTING.zh-CN.md)。核对方法在 [SOURCE.md](SOURCE.zh-CN.md)。
 
-这里不放任何书的全文。官方免费公开的版本直接给链接，其余给正版入口。书、译本和嘉宾原话的权利归各自的权利人，见 [RIGHTS.md](RIGHTS.md)。仓库自己写的内容按 [MIT 许可](LICENSE)使用。导览图可以在 Excalidraw 里编辑：[assets/overview.excalidraw](assets/overview.excalidraw)。
+这里不放任何书的全文。官方免费公开的版本直接给链接，其余给正版入口。书、译本和嘉宾原话的权利归各自的权利人，见 [RIGHTS.md](RIGHTS.zh-CN.md)。仓库自己写的内容按 [MIT 许可](LICENSE)使用。导览图可以在 Excalidraw 里编辑：[assets/overview.excalidraw](assets/overview.excalidraw)。
 
 <div align="center">
 

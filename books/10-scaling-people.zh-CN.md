@@ -8,14 +8,14 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 10-scaling-people.md
-source_sha256: 078b29c9f08b0f72454c8cf48ebbdec64fffa15eac1678b01c1b9f84abded900
+source_sha256: 7c96ab4c081f6d4e80d17538b8cd1411d433b7cdd5681dbc8ff502ba0642b830
 ---
 
 # Scaling People
 
-Claire Hughes Johnson · 管理 · 7 位嘉宾提及
+[English](10-scaling-people.md) · **中文**
 
-[英文版](10-scaling-people.md)
+Claire Hughes Johnson · 管理 · 7 位嘉宾提及
 
 ## 1. 概览
 
@@ -128,7 +128,7 @@ Johnson 说，共同的使命、目标、指标和工作节奏，是她能同时
 
 Molly Graham 引的那句 strategy should hurt 在这里也用得上。有了 agent，同时开十件事很便宜，可你看结果的精力没有变多。把清单砍到心疼为止。
 
-相关问题：[换个会话就要从头讲一遍](../scenarios/s03-handoffs-and-repeated-work.md)
+相关问题：[换个会话就要从头讲一遍](../scenarios/s03-handoffs-and-repeated-work.zh-CN.md)
 
 ## 8. 来源
 

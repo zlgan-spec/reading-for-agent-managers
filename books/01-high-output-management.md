@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # High Output Management
 
+**English** · [中文](01-high-output-management.zh-CN.md)
+
 Andrew S. Grove · Management · 11 guest mentions · Chinese edition: 《格鲁夫给经理人的第一课》
 
 ## 1. Overview

@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Working Backwards
 
+**English** · [中文](04-working-backwards.zh-CN.md)
+
 Colin Bryar & Bill Carr · Startup · 9 guest mentions · Chinese edition: 《亚马逊逆向工作法》
 
 ## 1. Overview

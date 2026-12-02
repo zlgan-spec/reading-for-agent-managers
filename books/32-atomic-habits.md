@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Atomic Habits
 
+**English** · [中文](32-atomic-habits.zh-CN.md)
+
 James Clear · Habit · 4 guest mentions · Chinese edition: 《掌控习惯》
 
 ## 1. Overview

@@ -8,14 +8,14 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 32-atomic-habits.md
-source_sha256: bcfed2dcc01f8d66029628c70022770ab19ef789eaad59f7e8192fa099333f52
+source_sha256: b91eff5119423e366c04e3985331fbe8180f6597508ef1ae1642012848855f10
 ---
 
 # Atomic Habits
 
-James Clear · 习惯 · 4 位嘉宾提及 · 中文版：《掌控习惯》
+[English](32-atomic-habits.md) · **中文**
 
-[英文版](32-atomic-habits.md)
+James Clear · 习惯 · 4 位嘉宾提及 · 中文版：《掌控习惯》
 
 ## 1. 概览
 
@@ -86,7 +86,6 @@ Clear 是写习惯的作者。这本书（2018）到 2024 年 2 月已售出近 
     - 怎样把这些想法用到商业上
     - 怎样把这些想法用到育儿上
 
-
 先看第 3 章，讲四条法则。
 
 ## 6. 笔记
@@ -113,7 +112,7 @@ agent 老犯同一个错，人通常给的是一个目标：仔细一点，每�
 
 habit loop 里的渴求和奖赏，还有基于身份的习惯，讲的是人。这些用在你自己的习惯上，比如收下结果之前先审一遍。agent 没有渴求，一次聊得好也不会让它养成习惯。
 
-相关问题：[同样的错误反复出现](../scenarios/s06-repeated-mistakes.md)
+相关问题：[同样的错误反复出现](../scenarios/s06-repeated-mistakes.zh-CN.md)
 
 ## 8. 来源
 

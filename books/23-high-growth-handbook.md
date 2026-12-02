@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # High Growth Handbook
 
+**English** · [中文](23-high-growth-handbook.zh-CN.md)
+
 Elad Gil · Startup · 5 guest mentions · Chinese edition: 《高增长手册》
 
 ## 1. Overview

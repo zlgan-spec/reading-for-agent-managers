@@ -8,14 +8,14 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 20-thinking-fast-and-slow.md
-source_sha256: 9d665d8b06e5025f312e84c149b29481d570b8bc407650224018a69fb5407207
+source_sha256: 7a6a284ca83ca6f6be81d846d19c7d9335415fa31227cb602e7311b609b76b00
 ---
 
 # Thinking, Fast and Slow
 
-Daniel Kahneman · 思考 · 6 位嘉宾提及 · 中文版：《思考，快与慢》
+[English](20-thinking-fast-and-slow.md) · **中文**
 
-[英文版](20-thinking-fast-and-slow.md)
+Daniel Kahneman · 思考 · 6 位嘉宾提及 · 中文版：《思考，快与慢》
 
 ## 1. 概览
 
@@ -104,7 +104,6 @@ Kahneman 是心理学家，因与 Amos Tversky 的研究获得 2002 年诺贝尔
 - 附录 A：不确定状况下的判断
 - 附录 B：选择、价值与框架
 
-
 ## 6. 笔记
 
 关键词：System 1 和 System 2、WYSIATI、answering an easier question、anchoring、loss aversion
@@ -129,7 +128,7 @@ anchoring 要留意，是因为通常是 agent 先开口。它给的估计、初
 
 这些都是关于人的发现，放在这里是给你自己这一侧用的。模型有没有同样的偏差是另一个问题，这本书没有谈。
 
-相关问题：[几个模型都说对，但不知道到底对不对](../scenarios/s04-decisions-and-evaluation.md)
+相关问题：[几个模型都说对，但不知道到底对不对](../scenarios/s04-decisions-and-evaluation.zh-CN.md)
 
 ## 8. 来源
 

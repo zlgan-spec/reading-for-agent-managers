@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 18-the-lean-startup.md
-source_sha256: aa63be6c978da22dc54cd1358df560b46e849759b2ec9dcb38938a9ea61f1a0b
+source_sha256: da4d96a4405e102018e6f4fc2634b4e17229f456d2b7c7dcc6014334dad5e8f0
 ---
 
 # The Lean Startup
 
-Eric Ries · 创业 · 6 位嘉宾提及 · 中文版：《精益创业》
+[English](18-the-lean-startup.md) · **中文**
 
-[英文版](18-the-lean-startup.md)
+Eric Ries · 创业 · 6 位嘉宾提及 · 中文版：《精益创业》
 
 ## 1. 概览
 
@@ -74,7 +74,6 @@ Ries 联合创办了 IMVU，这套方法就是在那里成形的。
     - 13 尾声：不浪费
     - 14 加入这场运动
 
-
 ## 6. 笔记
 
 关键词：validated learning、minimum viable product、一连串实验、pivot
@@ -97,7 +96,7 @@ Ries 说早期工作的目标是学到东西，眼前这件任务排在后面。
 
 跑一次说明不了问题。他讲过一个团队，上线后注册率是 0%，就断定整个方向错了。agent 一次做得好或做得差，也是同一类证据。多跑几次再决定要不要换方向；事实说明行不通的时候，就认。
 
-相关问题：[几个模型都说对，但不知道到底对不对](../scenarios/s04-decisions-and-evaluation.md)
+相关问题：[几个模型都说对，但不知道到底对不对](../scenarios/s04-decisions-and-evaluation.zh-CN.md)
 
 ## 8. 来源
 

@@ -8,14 +8,14 @@ body_status: intro_read
 checked: 2026-12-02
 lang: zh-CN
 source: 01-high-output-management.md
-source_sha256: c6c16e697660db8bd691d2756736ada69393b85f6e4bf83784d2f35e4ded6cdd
+source_sha256: bbe74c0b80b9dc34d310a8a0ad18a0d0ef075c0409f35ab393b02d39a58ffd4e
 ---
 
 # High Output Management
 
-Andrew S. Grove · 管理 · 11 位嘉宾提及 · 中文版：《格鲁夫给经理人的第一课》
+[English](01-high-output-management.md) · **中文**
 
-[英文版](01-high-output-management.md)
+Andrew S. Grove · 管理 · 11 位嘉宾提及 · 中文版：《格鲁夫给经理人的第一课》
 
 ## 1. 概览
 
@@ -142,7 +142,6 @@ Grove 是 Intel 联合创始人，1979 年任总裁，1987 年任 CEO。他写�
     - 16 为什么培训是上司的职责
 - 还有一件事……：按分值计分的练习
 
-
 先看第 3 章，讲管理者如何提高团队产出。
 
 ## 6. 笔记
@@ -163,7 +162,7 @@ Grove 说全书最重要的一句是：管理者的产出，就是他带的团�
 
 task-relevant feedback 要小心搬。Grove 讲的是怎么激发人的最佳状态，而 agent 不会把这次对话里的反馈带到下一次会话。要它记住的纠正，写进任务说明或它每次都会读的文件。
 
-相关问题：[说做完了，但不达标](../scenarios/s07-done-but-not-done.md)
+相关问题：[说做完了，但不达标](../scenarios/s07-done-but-not-done.zh-CN.md)
 
 ## 8. 来源
 

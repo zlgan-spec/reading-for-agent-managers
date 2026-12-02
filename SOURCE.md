@@ -1,38 +1,40 @@
-# 来源与核对方法
+# Sources and how things were checked
 
-[返回首页](README.zh-CN.md)
+**English** · [中文](SOURCE.zh-CN.md)
 
-最近核对：2026-12-02。
+[Home](README.md)
 
-## 每一部分的内容从哪来
+Last checked: 2026-12-02.
 
-| 内容 | 来源 | 要知道的限制 |
+## Where each part comes from
+
+| Content | Source | Limits to know about |
 |---|---|---|
-| 书单、作者、提及次数 | [Lenny Rachitsky 帖子里的配图](https://x.com/lennysan/status/2127506882172731486)，2026-11-30 | 次数只说明书单从哪来，不是排名 |
-| 谁推荐、原话（第 3 节） | 公开的[节目逐字稿档案](https://github.com/ChatPRD/lennys-podcast-transcripts)，截至 2026-01-11 | 对照的是逐字稿，没有对照音频。档案比配图早，所以查到的嘉宾人数常常少于配图上的次数 |
-| 作者与背景（第 4 节） | 出版社书页、作者官网、作者所在机构的页面、维基百科 | 具体来源写在每页第 8 节 |
-| 目录（第 5 节） | 出版社、图书馆目录、Open Library 等书目记录，官方在线版 | 来源列到哪一层就写到哪一层，没有的不补 |
-| 笔记（第 6 节） | 作者访谈、官方样章和免费章节、出版社介绍、嘉宾在节目里的转述 | 每页第 1 节写了用到哪些材料。多数书没有通读全书。不是每条笔记的出处都逐条列进了第 8 节，发现对不上的地方欢迎指出 |
-| 给管理 agent 的人（第 7 节）、问题页 | 本仓库自己写的 | 是把书里带人的方法搬到 agent 上的看法，没有做过对照实验 |
+| The list, authors, mention counts | The chart in [Lenny Rachitsky's post](https://x.com/lennysan/status/2127506882172731486), 2026-11-30 | Counts show where the list comes from. They are not a ranking |
+| Who recommends it, in their words (section 3) | The public [episode transcript archive](https://github.com/ChatPRD/lennys-podcast-transcripts), through 2026-01-11 | Checked against transcripts, not audio. The archive is older than the chart, so the number of guests found is often lower than the count on the chart |
+| Author and context (section 4) | Publisher pages, author sites, pages of the author's institution, Wikipedia | The specific source is in section 8 of each page |
+| Contents (section 5) | Publishers, library catalogs, Open Library and similar records, official online editions | Listed to the depth the source gives. Nothing is filled in |
+| Notes (section 6) | Author interviews, official samples and free chapters, publisher descriptions, guests' accounts on the show | Section 1 of each page says what was used. Most books were not read in full. Not every note has its source listed line by line in section 8. Corrections are welcome |
+| For agent managers (section 7), problem pages | Written for this repository | A view of what happens when methods for leading people are moved to agents. No controlled experiments were run |
 
-第 3 节里，嘉宾直接推荐、节目中顺带提到、作者谈自己的书、主持人自己提到，是分开记的。后两种不算嘉宾推荐。
+In section 3, a guest's direct recommendation, a passing mention, an author talking about their own book, and the host's own mentions are recorded separately. The last two do not count as guest recommendations.
 
-## 中文页和英文页
+## English and Chinese pages
 
-英文页 `books/NN-slug.md` 是事实来源，中文页 `books/NN-slug.zh-CN.md` 是对照。中文页的叙述和目录是翻译，嘉宾引文保留英文。目录里的章名是本仓库按英文版译的，和中文版的章名不一定一致。
+The English page `books/NN-slug.md` is the factual source, and `books/NN-slug.zh-CN.md` is its Chinese companion. The Chinese narrative and contents are translations. Guest quotations stay in English. Chapter titles in the Chinese contents are this repository's translation and may differ from the published Chinese edition.
 
-中文页开头记录了对应的英文文件和它的哈希。英文页改了以后，同步中文页并更新 `source_sha256`，然后运行：
+Each Chinese page records the English file it follows and that file's hash. After changing an English page, update the Chinese page and its `source_sha256`, then run:
 
 ```sh
 python3 scripts/check_zh_sync.py
 ```
 
-哈希一致只说明两边版本对上了，不说明翻译没有问题。
+A matching hash shows the two versions line up. It does not show the translation is right.
 
-## 版本
+## Editions
 
-同一本书的中英文版出版时间可能不同，嘉宾读的是哪一版，配图没有说明。每页第 8 节写了这里参考的英文版本和中文版条目。没找到中文版或免费全文的，写的是没有核实到，不是没有。
+English and Chinese editions of the same book may have been published years apart, and the chart does not say which edition a guest read. Section 8 of each page gives the English edition used here and the Chinese edition record. Where no Chinese edition or free full text was found, that means it was not confirmed, not that none exists.
 
-## 不用的来源
+## Sources not used
 
-不用盗版或来路不明的全文。官方免费公开的版本直接链接到原站。
+No pirated or unattributed full texts. Officially free editions are linked at their original site.

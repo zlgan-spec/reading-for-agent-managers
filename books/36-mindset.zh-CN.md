@@ -8,14 +8,14 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 36-mindset.md
-source_sha256: fe455445f0fa4335f32ed12c8f9953c91120ef46410431e1584de46e58d7f015
+source_sha256: ba690f16d6019ff4b4810f882fb8189085276671a539ce8a6fb467a74bd1f21a
 ---
 
 # Mindset
 
-Carol S. Dweck · 思考 · 4 位嘉宾提及 · 中文版：《终身成长》
+[English](36-mindset.md) · **中文**
 
-[英文版](36-mindset.md)
+Carol S. Dweck · 思考 · 4 位嘉宾提及 · 中文版：《终身成长》
 
 ## 1. 概览
 
@@ -116,7 +116,6 @@ Dweck 是 Stanford 的心理学教授，以动机和心态研究著称。2006 �
     - 心态与意志力
     - 保持改变
     - 前面的路
-
 
 ## 6. 笔记
 

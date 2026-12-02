@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Sprint
 
+**English** · [中文](39-sprint.zh-CN.md)
+
 Jake Knapp, John Zeratsky & Braden Kowitz · Product · 4 guest mentions · Chinese edition: 《设计冲刺》
 
 ## 1. Overview

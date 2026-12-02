@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 11-the-15-commitments-of-conscious-leadership.md
-source_sha256: 329151dc6a9265a43febc5bc55965a9e8a3a6009a45a16b08a9e90a9c4379c17
+source_sha256: 4b79b59cb438b3512ce7227cb43a4d979cf94222de0d733607967ed86e578569
 ---
 
 # The 15 Commitments of Conscious Leadership
 
-Jim Dethmer, Diana Chapman & Kaley Warner Klemp · 管理 · 7 位嘉宾提及 · 中文版：《正念领导力》
+[English](11-the-15-commitments-of-conscious-leadership.md) · **中文**
 
-[英文版](11-the-15-commitments-of-conscious-leadership.md)
+Jim Dethmer, Diana Chapman & Kaley Warner Klemp · 管理 · 7 位嘉宾提及 · 中文版：《正念领导力》
 
 ## 1. 概览
 
@@ -74,7 +74,6 @@ Dethmer 和 Chapman 共同创办了 Conscious Leadership Group，为领导者和
     - 15 成为那个解决之道
 - 改变公式
 - 下一步
-
 
 ## 6. 笔记
 

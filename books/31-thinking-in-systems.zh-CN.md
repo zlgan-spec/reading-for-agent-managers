@@ -8,14 +8,14 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 31-thinking-in-systems.md
-source_sha256: 73a1e1de0eecd63b47232640122cbc630e9a410bb0a33e854a609394fda5cca5
+source_sha256: db1ffb1475b6f2e144107e028fa958f8b1cbfc77c96721e344150f5ac77021a3
 ---
 
 # Thinking in Systems
 
-Donella H. Meadows · 思考 · 5 位嘉宾提及 · 中文版：《系统之美》
+[English](31-thinking-in-systems.md) · **中文**
 
-[英文版](31-thinking-in-systems.md)
+Donella H. Meadows · 思考 · 5 位嘉宾提及 · 中文版：《系统之美》
 
 ## 1. 概览
 
@@ -72,7 +72,6 @@ Meadows 是 The Limits to Growth（1972）的第一作者。她从 1993 年起�
     - 在系统的世界里生活的准则
     - 模型方程
 
-
 分组按照该记录的顺序。
 
 ## 6. 笔记
@@ -97,7 +96,7 @@ Meadows 是 The Limits to Growth（1972）的第一作者。她从 1993 年起�
 
 她说改动之前先摸清系统的节奏，这条可以直接用。先看几天你的 agent 实际是怎么干活的，留下记录，再动手重新设计。
 
-相关问题：[同样的错误反复出现](../scenarios/s06-repeated-mistakes.md)
+相关问题：[同样的错误反复出现](../scenarios/s06-repeated-mistakes.zh-CN.md)
 
 ## 8. 来源
 

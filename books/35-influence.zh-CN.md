@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 35-influence.md
-source_sha256: 4be11973764f8a5fcb2c7857a913abe1d58aeb7e972098e09ecf23eb8b2b7d24
+source_sha256: ef004ba433c28d19925c40a7c209463ca4b0e0ce413a09c70151b5d3171b7854
 ---
 
 # Influence
 
-Robert B. Cialdini · 沟通 · 4 位嘉宾提及 · 中文版：《影响力》
+[English](35-influence.md) · **中文**
 
-[英文版](35-influence.md)
+Robert B. Cialdini · 沟通 · 4 位嘉宾提及 · 中文版：《影响力》
 
 ## 1. 概览
 
@@ -64,7 +64,6 @@ Cialdini 是亚利桑那州立大学的心理学教授。1984 年首版，书名
 - 7 稀缺：少数的法则
 - 尾声：即时的影响力：自动化时代的原始同意
 
-
 ## 6. 笔记
 
 关键词：捷径（shortcuts）、Reciprocation、Commitment and Consistency、Social Proof、Liking、Authority、Scarcity
@@ -91,7 +90,7 @@ Social Proof：拿不准的时候，人会看别人怎么做。三个模型给�
 
 这些原则是从对人的研究里得出的。它们对模型管不管用是另一回事，书里没有谈。
 
-相关问题：[几个模型都说对，但不知道到底对不对](../scenarios/s04-decisions-and-evaluation.md)
+相关问题：[几个模型都说对，但不知道到底对不对](../scenarios/s04-decisions-and-evaluation.zh-CN.md)
 
 ## 8. 来源
 

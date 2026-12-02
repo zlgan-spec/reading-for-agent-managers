@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # The Goal
 
+**English** · [中文](29-the-goal.zh-CN.md)
+
 Eliyahu M. Goldratt & Jeff Cox · Novel · 5 guest mentions · Chinese edition: 《目标》
 
 ## 1. Overview

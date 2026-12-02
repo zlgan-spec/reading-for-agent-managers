@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 42-pachinko.md
-source_sha256: 20af4874a0367aa5c3b1fe10a86949da565bd91894a16fad796b5e5dce1fb8a7
+source_sha256: 1a5498c584a13bf8cd6ad82746210bd940a8b86f1302099c8005c3fb61bf653b
 ---
 
 # Pachinko
 
-Min Jin Lee · 小说 · 4 位嘉宾提及 · 中文版：《柏青哥》
+[English](42-pachinko.md) · **中文**
 
-[英文版](42-pachinko.md)
+Min Jin Lee · 小说 · 4 位嘉宾提及 · 中文版：《柏青哥》
 
 ## 1. 概览
 
@@ -56,7 +56,6 @@ Lenny 在 Mihika Kapoor 那一期评论过它。不计。
 - 第一部 故乡（1910–1933）
 - 第二部 祖国（1939–1962）
 - 第三部 柏青哥（1962–1989）
-
 
 ## 6. 笔记
 

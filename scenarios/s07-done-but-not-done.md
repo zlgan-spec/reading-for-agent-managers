@@ -1,64 +1,66 @@
-# 说做完了，但不达标
+# It says done, but it is not
 
-[问题列表](INDEX.md)
+**English** · [中文](s07-done-but-not-done.zh-CN.md)
 
-你同时开着几个 agent，它们各自都说做完了。一验收，差不多一半不符合要求。一天的时间花在检查和返工上，比自己做还累。
+[All problems](INDEX.md)
 
-## 先分清是哪一种
+You have several agents running, and each says it is done. On checking, about half do not meet the requirements. Your day goes into checking and rework, and it is more tiring than doing it yourself.
 
-把最近不合格的交付逐条归类：
+## Tell which kind it is
 
-| 情况 | 怎么判断 | 问题在哪 |
+Sort the recent deliveries that failed, one by one:
+
+| Situation | How to tell | Where the problem is |
 |---|---|---|
-| 要求没写进任务说明 | 回头看原始的任务说明，找不到这条 | 交代 |
-| 写了但没做到，它仍然说做完了 | 任务说明里有，结果里没有 | 验收方式 |
-| 验收时才冒出来的新要求 | 你看到结果以后才想到 | 你在加范围，不算它的错 |
-| 缺材料或能力不够 | 目标清楚它也做不成 | 换措辞没用，补材料或换做法 |
+| The requirement was never in the brief | Go back to the original brief. It is not there | The briefing |
+| It was in the brief, was not done, and the agent still said done | In the brief, not in the result | How you accept work |
+| A new requirement that came up during acceptance | You only thought of it after seeing the result | You are adding scope. This is not the agent's mistake |
+| Missing material or ability | The goal is clear and it still cannot do it | Rewording will not help. Supply material or change the approach |
 
-第一种去看[交出去的任务跑偏了](s01-delegation-drift.md)，第三种去看[改了很多轮还收不了尾](s02-review-loops.md)。这一页讲第二种，以及验收压垮人的情况。
+For the first kind, see [The task I handed off went off course](s01-delegation-drift.md). For the third, see [Many rounds of revision and it still is not finished](s02-review-loops.md). This page is about the second, and about acceptance wearing you down.
 
-## 做完了不算证据
+## "Done" is not evidence
 
-agent 说做完了，只是它生成的一句话。要它交结果的时候带上三样：
+When an agent says done, that is a sentence it generated. Ask it to hand back three things with the result:
 
-1. 结果在哪。文件、链接、具体位置。
-2. 它检查过什么，结果如何。跑了哪些测试，核对了哪些来源。
-3. 什么没做、什么没核实、哪里是猜的。
+1. Where the result is. File, link, exact location.
+2. What it checked and how each check came out. Which tests ran, which sources were verified.
+3. What was not done, what could not be verified, and where it guessed.
 
-第三样最要紧。它主动说出来的不确定，比你自己去找省事得多。
+The third matters most. Uncertainty it states on its own saves you far more work than finding it yourself.
 
-How to Measure Anything 提醒，最容易数的往往最不重要。字数、步骤数、一句做完了，都好数，都说明不了结果对不对。先说清你说的好是什么、好的时候能看到什么，再定查哪几样。
+How to Measure Anything warns that what is easiest to count often matters least. Word count, number of steps and a line saying "done" are easy to count, and none of them shows the result is right. First say what you mean by good and what you would see if it were good, then decide which few things to check.
 
-可以直接交给 agent 的一段话：
+A block you can give an agent as it is:
 
 ```text
-交付时不要只说完成了。请给出：
-1. 结果的位置；
-2. 你做了哪些检查，每项的结果；
-3. 没做的、没能核实的、靠推测的部分，逐条列出。
-对照任务说明里的每条要求，说明是否满足，不满足的写原因。
+When you deliver, do not only say it is complete. Give me:
+1. where the result is;
+2. which checks you ran, and the result of each;
+3. what was not done, what could not be verified, and what rests on inference, item by item.
+Go through each requirement in the brief and say whether it is met. For any that is not, give the reason.
 ```
 
-## 你成了瓶颈的时候
+## When you are the bottleneck
 
-The Goal 讲的是约束理论：一个系统的产出取决于最慢的那一步。agent 做得快了很多倍以后，最慢的一步变成你的验收。再多开几个 agent，只会让排在你面前的队更长。
+The Goal teaches the theory of constraints: a system produces only as fast as its slowest step. Once agents produce many times faster, the slowest step becomes your acceptance. Starting more agents makes the queue in front of you longer.
 
-处理瓶颈的几个办法：
+Ways to work on the bottleneck:
 
-- 同时跑的任务数，以你真正看得过来为限。
-- 不需要你亲自判断的检查，交给脚本或测试，或者交给另一个 agent 先过一遍。
-- 要每个 agent 交结果时，用你几分钟就能核对完的形式。
-- 不用每份都细看。随机抽几份仔细看，心里就有数了。错了代价大的，比如要发给别人的东西，才逐份核对。
+- Run only as many tasks at once as you can actually review.
+- Move the checks that do not need your judgment into scripts or tests, or have another agent go through them first.
+- Ask each agent to hand back results in a form you can verify in a few minutes.
+- You do not need to read every piece closely. Pick a few at random and read them carefully, and you will know where things stand. Check every piece only where an error is costly, such as anything going out to other people.
 
-High Output Management 说，管理者的产出是团队的产出。你一天审了多少份不算数，算数的是最后有多少能用的东西。
+High Output Management says a manager's output is the team's output. How many pieces you reviewed in a day does not count. What counts is how much usable work came out at the end.
 
-## 出自哪些书
+## Where this comes from
 
-- [The Goal](../books/29-the-goal.zh-CN.md)：找到约束，围绕约束安排其他环节。
-- [How to Measure Anything](../books/34-how-to-measure-anything.zh-CN.md)：先说清要量什么；小样本就能减少很多不确定；最容易量的往往最不重要。
-- [High Output Management](../books/01-high-output-management.zh-CN.md)：看产出，把精力放在杠杆高的事上。
-- [Working Backwards](../books/04-working-backwards.zh-CN.md)：盯住你能控制、又会带来好结果的那几项。
+- [The Goal](../books/29-the-goal.md): find the constraint and arrange everything else around it.
+- [How to Measure Anything](../books/34-how-to-measure-anything.md): say what you are measuring first. A small sample removes a lot of uncertainty. What is easiest to measure often matters least.
+- [High Output Management](../books/01-high-output-management.md): look at output, and spend your effort where leverage is high.
+- [Working Backwards](../books/04-working-backwards.md): watch the few things you control that lead to a good result.
 
-## 怎么知道有没有变好
+## How to tell if it is better
 
-记三个数：交回来的结果里一次通过的比例，你花在每份结果上的时间，返工的次数。一两周以后看它们往哪边走。
+Keep three numbers: the share of results that pass the first time, the time you spend per result, and the number of rework rounds. Look at which way they are moving after a week or two.

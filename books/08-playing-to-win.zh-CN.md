@@ -8,14 +8,14 @@ body_status: author_material_read
 checked: 2026-12-02
 lang: zh-CN
 source: 08-playing-to-win.md
-source_sha256: ba7e0ffe72f60c2ee0342eef6733d0cd320f7d84a88e5edd3d8a8a96dd8ca190
+source_sha256: 9527052fee49005b6f28f2e78517801c4b8eb73f9538791ac392eccd48fb4500
 ---
 
 # Playing to Win
 
-A.G. Lafley & Roger L. Martin · 战略 · 7 位嘉宾提及 · 中文版：《宝洁制胜战略》
+[English](08-playing-to-win.md) · **中文**
 
-[英文版](08-playing-to-win.md)
+A.G. Lafley & Roger L. Martin · 战略 · 7 位嘉宾提及 · 中文版：《宝洁制胜战略》
 
 ## 1. 概览
 
@@ -67,7 +67,6 @@ Lafley 在 2000 到 2010 年任 Procter & Gamble 的 CEO。Martin 是他长期�
 - 结语：对赢的无尽追求
 - 附录 A：宝洁的业绩
 - 附录 B：战略的微观经济学基础与两种取胜方式
-
 
 核心选择在第 3、4 章。
 

@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 26-man-s-search-for-meaning.md
-source_sha256: 75a4e958dbb1843ead09352653bb06eac72bffe3c4a72d99fcd50fb3450f112c
+source_sha256: fcb35ec00ef5c86eb19a51ee3400222599a0fb987af8aadc6a089050e68f4ace
 ---
 
 # Man's Search for Meaning
 
-Viktor E. Frankl · 传记 · 5 位嘉宾提及 · 中文版：《活出生命的意义》
+[English](26-man-s-search-for-meaning.md) · **中文**
 
-[英文版](26-man-s-search-for-meaning.md)
+Viktor E. Frankl · 传记 · 5 位嘉宾提及 · 中文版：《活出生命的意义》
 
 ## 1. 概览
 
@@ -57,7 +57,6 @@ Frankl 在第二次世界大战期间是纳粹集中营的囚犯。这本书（1
 - 集中营里的经历
 - 意义疗法的基本概念
 - 参考书目
-
 
 ## 6. 笔记
 

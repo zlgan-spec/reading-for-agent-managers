@@ -10,6 +10,8 @@ checked: 2026-12-02
 
 # Inspired
 
+**English** · [中文](06-inspired.zh-CN.md)
+
 Marty Cagan · Product · 8 guest mentions · Chinese edition: 《启示录》
 
 ## 1. Overview

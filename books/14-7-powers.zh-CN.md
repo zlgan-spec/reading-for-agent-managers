@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 14-7-powers.md
-source_sha256: 92c96c1cb821597321c0dd76e0918f9c563a682f2a0284280dbc08aa9fd9aafc
+source_sha256: ba3f0aad5ae1a79d4240e58ee92d664b94702a994678cbadd440923a3684bfd3
 ---
 
 # 7 Powers
 
-Hamilton Helmer · 战略 · 6 位嘉宾提及 · 中文版：《战略7力》
+[English](14-7-powers.md) · **中文**
 
-[英文版](14-7-powers.md)
+Hamilton Helmer · 战略 · 6 位嘉宾提及 · 中文版：《战略7力》
 
 ## 1. 概览
 
@@ -66,7 +66,6 @@ Helmer 是战略顾问和投资人，曾在 Stanford 教战略。
 - 第二部分 战略动态学
     - 8 通往 Power 之路
     - 9 Power 的演进
-
 
 ## 6. 笔记
 

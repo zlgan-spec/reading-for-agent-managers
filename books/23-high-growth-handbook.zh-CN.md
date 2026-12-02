@@ -8,14 +8,14 @@ body_status: sections_read
 checked: 2026-12-02
 lang: zh-CN
 source: 23-high-growth-handbook.md
-source_sha256: 067018f80554a0d37ebee91c479907ea3109feb67363e392f41109ed25f8692a
+source_sha256: 8b5f347cd484f56e4b5eaec0c29975884e67557a9d7b5828246dd715624d02cb
 ---
 
 # High Growth Handbook
 
-Elad Gil · 创业 · 5 位嘉宾提及 · 中文版：《高增长手册》
+[English](23-high-growth-handbook.md) · **中文**
 
-[英文版](23-high-growth-handbook.md)
+Elad Gil · 创业 · 5 位嘉宾提及 · 中文版：《高增长手册》
 
 ## 1. 概览
 
@@ -142,7 +142,6 @@ Gil 在 Google 大约 1,500 人时加入，创办了 Mixer Labs，后被 Twitter
     - 直接说不的事
     - 更多资源
 
-
 先看第 1 章，讲 CEO 自己的工作。
 
 ## 6. 笔记
@@ -167,7 +166,7 @@ Gil 写的是高管，高管是可以被追责的。agent 不行，提示词里�
 
 他自己也说这本书是一个人的经验，算不上规则手册。读这一页也可以这么看。
 
-相关问题：[该让 agent 自己定，还是先来问我](../scenarios/s05-permissions-and-escalation.md)
+相关问题：[该让 agent 自己定，还是先来问我](../scenarios/s05-permissions-and-escalation.zh-CN.md)
 
 ## 8. 来源
 

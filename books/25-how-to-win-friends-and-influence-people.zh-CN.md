@@ -8,14 +8,14 @@ body_status: catalog_only
 checked: 2026-12-02
 lang: zh-CN
 source: 25-how-to-win-friends-and-influence-people.md
-source_sha256: d55baa1112edc2371be56f77219daefaa9e6e071d52a30eca5532df9e8f27d57
+source_sha256: 7fffd30b4e743f4bd9db7e3f6d5153d27fde4a5f9a545f80c5489eca8b841a2c
 ---
 
 # How to Win Friends and Influence People
 
-Dale Carnegie · 沟通 · 5 位嘉宾提及 · 中文版：《人性的弱点》
+[English](25-how-to-win-friends-and-influence-people.md) · **中文**
 
-[英文版](25-how-to-win-friends-and-influence-people.md)
+Dale Carnegie · 沟通 · 5 位嘉宾提及 · 中文版：《人性的弱点》
 
 ## 1. 概览
 
@@ -90,7 +90,6 @@ Carnegie 从 1912 年起在纽约教商业课程。Simon & Schuster 的 Leon Shi
     - 8 让错误显得容易改正
     - 9 让别人乐意做你想要他做的事
 - 通往卓越的捷径
-
 
 1936 年版还加了第五部分（信函）和第六部分（家庭生活）。
 
