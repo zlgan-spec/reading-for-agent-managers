@@ -6,6 +6,7 @@ topics: ["thinking"]
 guest_mentions: 4
 transcript_guests: 3
 body_status: catalog_only
+scenarios: [S07]
 checked: 2026-12-02
 ---
 

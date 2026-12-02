@@ -6,10 +6,11 @@ topics: ["thinking"]
 guest_mentions: 4
 transcript_guests: 3
 body_status: catalog_only
+scenarios: [S07]
 checked: 2026-12-02
 lang: zh-CN
 source: 34-how-to-measure-anything.md
-source_sha256: a5dc6e45a694e21f9b37299c091bccab513a37d44f86304ce91e316d61667f8a
+source_sha256: 22aa011b8f55a6189a684eab56c828b123ad15a08f4389f3fe3a1dec4db5fd38
 ---
 
 # How to Measure Anything

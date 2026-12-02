@@ -6,6 +6,7 @@ topics: ["strategy"]
 guest_mentions: 7
 transcript_guests: 5
 body_status: author_material_read
+scenarios: []
 checked: 2026-12-02
 ---
 

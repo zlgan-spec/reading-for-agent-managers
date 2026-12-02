@@ -6,10 +6,11 @@ topics: ["startup"]
 guest_mentions: 4
 transcript_guests: 4
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 41-zero-to-one.md
-source_sha256: 6533a2f87fd7807501a63d30a565fc67350321ee6ea4c8d18d868dcd22e67450
+source_sha256: 7fd4705409496f76be87ab02b28b1d13b0faa8e2e889df3776432082a871cc4c
 ---
 
 # Zero to One

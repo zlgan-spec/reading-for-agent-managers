@@ -6,10 +6,11 @@ topics: ["startup"]
 guest_mentions: 9
 transcript_guests: 6
 body_status: author_material_read
+scenarios: [S01, S07]
 checked: 2026-12-02
 lang: zh-CN
 source: 04-working-backwards.md
-source_sha256: 778486170f2069b016291c4dc420724ecd937a41699cb235fdbb8216173c9044
+source_sha256: 57e171561776267665e46f50aeb53eea7c47f9a0ed859746bf0bff66b9c9539b
 ---
 
 # Working Backwards

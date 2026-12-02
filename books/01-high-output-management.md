@@ -6,6 +6,7 @@ topics: ["management"]
 guest_mentions: 11
 transcript_guests: 11
 body_status: intro_read
+scenarios: [S07]
 checked: 2026-12-02
 ---
 

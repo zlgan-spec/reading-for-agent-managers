@@ -6,10 +6,11 @@ topics: ["communication"]
 guest_mentions: 5
 transcript_guests: 4
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 25-how-to-win-friends-and-influence-people.md
-source_sha256: cddf40bfa41a74d24e47b956cc9d956db8bff49dc8ee53aee51ced889b25f4a6
+source_sha256: a6da06f9e31d50e99d9d859a015d734031981f178c4d6afb9d079c51d5b47b3c
 ---
 
 # How to Win Friends and Influence People

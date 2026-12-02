@@ -6,10 +6,11 @@ topics: ["thinking"]
 guest_mentions: 6
 transcript_guests: 6
 body_status: sections_read
+scenarios: [S04]
 checked: 2026-12-02
 lang: zh-CN
 source: 20-thinking-fast-and-slow.md
-source_sha256: b1de14417f85845fddd3c363d330e4dcdaa525ca53b5f703e838a901f7c28f13
+source_sha256: 379dca2934f4c1ebe1fbac274ef00fd877175503acaf142d9898c560cdef5ab2
 ---
 
 # Thinking, Fast and Slow

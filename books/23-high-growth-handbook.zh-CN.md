@@ -6,10 +6,11 @@ topics: ["startup"]
 guest_mentions: 5
 transcript_guests: 4
 body_status: sections_read
+scenarios: [S05]
 checked: 2026-12-02
 lang: zh-CN
 source: 23-high-growth-handbook.md
-source_sha256: f8938b6bf4647a4e8e49bfe9140bb7ef0c8f7e8fe92dc1cdf3608ffda676ef90
+source_sha256: 81e043e35a5517a52d8a9783bf4c226d9b888b3017588b6e33f1b68407a20b27
 ---
 
 # High Growth Handbook

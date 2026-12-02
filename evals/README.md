@@ -1,0 +1,14 @@
+# Evals
+
+Test questions for this repository and records of real runs.
+
+- [`cases.md`](cases.md): twelve questions, each with the files a good run should open, what the answer must include, what it must cite, and what makes it fail.
+- `results-YYYY-MM-DD.md`: what happened when the cases were actually run on that date, with the model used, the files each run opened, and a pass, partial or fail for each case. A case that was not run is listed as not run.
+
+These files are in English only.
+
+## How to run
+
+Give an agent access to the repository and one user message from `cases.md`. Tell it to start from `AGENTS.md`, answer the user, and then list the files it opened in order. Use a fresh session for each case. Grade the answer against the case by hand, and write the results to a new dated file. Do not copy expected results into a results file.
+
+Rerun the cases after changing `AGENTS.md`, an index, a problem page or a playbook.

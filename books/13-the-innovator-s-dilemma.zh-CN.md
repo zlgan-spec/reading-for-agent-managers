@@ -6,10 +6,11 @@ topics: ["strategy"]
 guest_mentions: 7
 transcript_guests: 5
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 13-the-innovator-s-dilemma.md
-source_sha256: fda339c33c6cfa894e5752585e3187c105715bf6340fdb060858e4c429490a96
+source_sha256: c1a9e8ade311da8c708f6703604b6a284cf8f6520a44c6d264623f746df7fdf3
 ---
 
 # The Innovator’s Dilemma

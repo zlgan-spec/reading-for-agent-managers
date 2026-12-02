@@ -6,10 +6,11 @@ topics: ["product"]
 guest_mentions: 8
 transcript_guests: 5
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 05-crossing-the-chasm.md
-source_sha256: 9b850abc8fa2e918a4159ca86a0f5cce5a0c20c19f3bd4b1bd522087a354c374
+source_sha256: 32559fbb5de6f254045b87dc40ea569ca89580d0db93de4b5a90a73b2cba18a6
 ---
 
 # Crossing the Chasm

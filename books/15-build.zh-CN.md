@@ -6,10 +6,11 @@ topics: ["startup"]
 guest_mentions: 6
 transcript_guests: 5
 body_status: intro_read
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 15-build.md
-source_sha256: bb80ba209727424f4f2416608176589b82fbebebef7ef199a6c73c530fe59ff9
+source_sha256: f3d29cd2f74646902d686776afd6fe44e1259c882f21ab3459e54be901f79521
 ---
 
 # Build

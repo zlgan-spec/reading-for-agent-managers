@@ -6,10 +6,11 @@ topics: ["biography"]
 guest_mentions: 5
 transcript_guests: 4
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 26-man-s-search-for-meaning.md
-source_sha256: 5bc291caced960fdd8faa6ccf5b0584cac837b3d2e61a9d5355aacbec49d3df8
+source_sha256: 03ad08cf5763c5092200d18f0de217640d87da17510b31efbf62eed7bd81ef7d
 ---
 
 # Man's Search for Meaning

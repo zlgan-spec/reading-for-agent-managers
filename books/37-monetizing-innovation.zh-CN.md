@@ -6,10 +6,11 @@ topics: ["product"]
 guest_mentions: 4
 transcript_guests: 2
 body_status: intro_read
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 37-monetizing-innovation.md
-source_sha256: eb457794ded9cf4798aa1e5cbf83e3f921a80099fd9020882006618f13cb517d
+source_sha256: fa86bfb6b673470088b7d294304bf3fbc72d483c3310833738f8fb0b0e2a18d3
 ---
 
 # Monetizing Innovation

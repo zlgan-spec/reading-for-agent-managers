@@ -6,6 +6,7 @@ topics: ["product"]
 guest_mentions: 8
 transcript_guests: 4
 body_status: catalog_only
+scenarios: [S01]
 checked: 2026-12-02
 ---
 

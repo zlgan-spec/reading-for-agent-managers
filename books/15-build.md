@@ -6,6 +6,7 @@ topics: ["startup"]
 guest_mentions: 6
 transcript_guests: 5
 body_status: intro_read
+scenarios: []
 checked: 2026-12-02
 ---
 

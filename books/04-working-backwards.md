@@ -6,6 +6,7 @@ topics: ["startup"]
 guest_mentions: 9
 transcript_guests: 6
 body_status: author_material_read
+scenarios: [S01, S07]
 checked: 2026-12-02
 ---
 

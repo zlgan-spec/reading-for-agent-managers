@@ -6,10 +6,11 @@ topics: ["product"]
 guest_mentions: 5
 transcript_guests: 4
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 27-obviously-awesome.md
-source_sha256: 9d3b8c0a0e8a6eb58b5e80c78d4785ea56f14cd7d07bd3866e340ec64e0b7f5b
+source_sha256: 1e6dfbb754bffb0e59f8aec0e487afff67d790bb4a7f684eb948ef2d53176347
 ---
 
 # Obviously Awesome

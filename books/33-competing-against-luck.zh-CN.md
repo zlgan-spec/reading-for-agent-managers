@@ -6,10 +6,11 @@ topics: ["product"]
 guest_mentions: 4
 transcript_guests: 4
 body_status: author_material_read
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 33-competing-against-luck.md
-source_sha256: 9162f187877db78ef6580ecfbf21341f5dd430d122077aac86080707cf3aec54
+source_sha256: 4fcf16f80afeff338845dbe1c9456f3fa7cefd57572fe00b4848ed8e65345704
 ---
 
 # Competing Against Luck

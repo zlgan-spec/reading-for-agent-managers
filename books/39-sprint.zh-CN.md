@@ -6,10 +6,11 @@ topics: ["product"]
 guest_mentions: 4
 transcript_guests: 3
 body_status: author_material_read
+scenarios: [S04]
 checked: 2026-12-02
 lang: zh-CN
 source: 39-sprint.md
-source_sha256: f4dee631de3087e76f547384ab5eeee224c32aab103efb2d4dc0c84deb96dbc1
+source_sha256: 1556cc866ffc7f5cf1afbde2a66a7812ea252e7b21903d7bc5193abebb127aea
 ---
 
 # Sprint

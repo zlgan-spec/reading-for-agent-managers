@@ -6,6 +6,7 @@ topics: ["habit"]
 guest_mentions: 4
 transcript_guests: 4
 body_status: sections_read
+scenarios: [S03, S06]
 checked: 2026-12-02
 ---
 

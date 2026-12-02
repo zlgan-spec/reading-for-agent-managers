@@ -6,10 +6,11 @@ topics: ["habit"]
 guest_mentions: 4
 transcript_guests: 4
 body_status: sections_read
+scenarios: [S03, S06]
 checked: 2026-12-02
 lang: zh-CN
 source: 32-atomic-habits.md
-source_sha256: df0853bc74f70ccc924708a0e75df95d52265840e5b9d53ce53106394509d1c7
+source_sha256: fe323b5f2b366c9fbf67fcc990c33166a829e76c336c03d45e5475cde7876ae1
 ---
 
 # Atomic Habits

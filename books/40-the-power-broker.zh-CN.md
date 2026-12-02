@@ -6,10 +6,11 @@ topics: ["biography"]
 guest_mentions: 4
 transcript_guests: 1
 body_status: catalog_only
+scenarios: [S05]
 checked: 2026-12-02
 lang: zh-CN
 source: 40-the-power-broker.md
-source_sha256: 9173ced4a45c174ed368ebcc3d28b967f62e26df310e2ab4e883e2f506402bcc
+source_sha256: 012a2f83252bcdaa4c9a59e6ea36a959e6214ca53c910ecd096578c51b945e42
 ---
 
 # The Power Broker

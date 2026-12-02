@@ -6,10 +6,11 @@ topics: ["startup"]
 guest_mentions: 6
 transcript_guests: 5
 body_status: catalog_only
+scenarios: [S04]
 checked: 2026-12-02
 lang: zh-CN
 source: 18-the-lean-startup.md
-source_sha256: 658795e5962176c57991cd00893f25066b602aff4e0afee1c25af7c2408d245a
+source_sha256: 5f5214ae26442c61b0156573e43599f27428a1ec95081edda2df311d023e1b31
 ---
 
 # The Lean Startup

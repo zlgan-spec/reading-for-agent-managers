@@ -6,6 +6,7 @@ topics: ["management"]
 guest_mentions: 7
 transcript_guests: 7
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 ---
 

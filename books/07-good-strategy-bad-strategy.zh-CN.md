@@ -6,10 +6,11 @@ topics: ["strategy"]
 guest_mentions: 7
 transcript_guests: 5
 body_status: intro_read
+scenarios: [S01, S02]
 checked: 2026-12-02
 lang: zh-CN
 source: 07-good-strategy-bad-strategy.md
-source_sha256: ef148921be9d8c5dbe0b9e78b87a407393d107fa8bc0b2243b891c2e084de7de
+source_sha256: 2159c70cb051d61ec7a9f9a514543c5d94dbcbeb7c7c4003084e2195dea28181
 ---
 
 # Good Strategy Bad Strategy

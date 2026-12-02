@@ -6,6 +6,7 @@ topics: ["novel"]
 guest_mentions: 5
 transcript_guests: 2
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 ---
 

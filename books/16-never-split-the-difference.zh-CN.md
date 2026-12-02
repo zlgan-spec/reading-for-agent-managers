@@ -6,10 +6,11 @@ topics: ["communication"]
 guest_mentions: 6
 transcript_guests: 5
 body_status: catalog_only
+scenarios: [S01]
 checked: 2026-12-02
 lang: zh-CN
 source: 16-never-split-the-difference.md
-source_sha256: fabc95367cfb6a327c09d9bb8a54598b31140d3ac823fbe50576120f4a7dfca4
+source_sha256: f503381af990dd85b4fc57d6a67b3596598c17fbb44ed37d9c07c2e98c030f5f
 ---
 
 # Never Split the Difference

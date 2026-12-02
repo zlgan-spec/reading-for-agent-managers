@@ -6,10 +6,11 @@ topics: ["strategy"]
 guest_mentions: 7
 transcript_guests: 5
 body_status: author_material_read
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 08-playing-to-win.md
-source_sha256: f460e9b6e1fe4edf1874cffcd97b7a65fcbd6acfe2a04a5afa8a67e76500ed5e
+source_sha256: 7a32cece15cc7e8ab8b1c00c647cd0f3a2b3821a5ce1c40d45266ce84a02792b
 ---
 
 # Playing to Win

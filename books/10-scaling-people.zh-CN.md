@@ -6,10 +6,11 @@ topics: ["management"]
 guest_mentions: 7
 transcript_guests: 5
 body_status: sections_read
+scenarios: [S03]
 checked: 2026-12-02
 lang: zh-CN
 source: 10-scaling-people.md
-source_sha256: 750c26fc8241d5171fbf2a7ddbc4584be56a8d720fd09929b6a5ca3ed6b9f98a
+source_sha256: c13c078a0c2fb78d97e652ba9c3a831660e243974e4a0d905f4ade8a166ea915
 ---
 
 # Scaling People

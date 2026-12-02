@@ -6,10 +6,11 @@ topics: ["thinking"]
 guest_mentions: 7
 transcript_guests: 6
 body_status: author_material_read
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 09-range.md
-source_sha256: 36a7264ced73e3d61f35c837775fb4c38c11c82e300d40545ab6c86ae4b74fcc
+source_sha256: 64861ee69146c4e5da0efd4e0ee7b44691946b89628b362bf960c46c0ace3109
 ---
 
 # Range

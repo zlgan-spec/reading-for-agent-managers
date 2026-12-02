@@ -6,6 +6,7 @@ topics: ["product"]
 guest_mentions: 4
 transcript_guests: 3
 body_status: sections_read
+scenarios: [S01, S02, S05]
 checked: 2026-12-02
 ---
 

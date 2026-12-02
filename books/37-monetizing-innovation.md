@@ -6,6 +6,7 @@ topics: ["product"]
 guest_mentions: 4
 transcript_guests: 2
 body_status: intro_read
+scenarios: []
 checked: 2026-12-02
 ---
 

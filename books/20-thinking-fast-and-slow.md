@@ -6,6 +6,7 @@ topics: ["thinking"]
 guest_mentions: 6
 transcript_guests: 6
 body_status: sections_read
+scenarios: [S04]
 checked: 2026-12-02
 ---
 

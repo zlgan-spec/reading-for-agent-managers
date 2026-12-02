@@ -6,6 +6,7 @@ topics: ["design"]
 guest_mentions: 7
 transcript_guests: 5
 body_status: intro_read
+scenarios: [S03, S06]
 checked: 2026-12-02
 ---
 

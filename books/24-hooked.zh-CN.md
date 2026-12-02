@@ -6,10 +6,11 @@ topics: ["product"]
 guest_mentions: 5
 transcript_guests: 4
 body_status: author_material_read
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 24-hooked.md
-source_sha256: 0d0d6f945d8f0ef2f210da1a76ba765eaadc9c63ca18674a495d4f02252854a3
+source_sha256: 39eb994f402d9441aebacfbabb17667894ae06e46cd3ea1920e57d983da1344d
 ---
 
 # Hooked

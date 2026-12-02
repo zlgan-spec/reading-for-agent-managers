@@ -6,10 +6,11 @@ topics: ["management"]
 guest_mentions: 7
 transcript_guests: 7
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 11-the-15-commitments-of-conscious-leadership.md
-source_sha256: d0249ba7277e439b84774b0b90c79fd6849986b62627adc4db8a4d9c7bb75688
+source_sha256: 3227803f54a0988edeb7542401d8731e1d93fb177246fdda30bd7162e1e62ecf
 ---
 
 # The 15 Commitments of Conscious Leadership

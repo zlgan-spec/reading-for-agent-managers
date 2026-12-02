@@ -29,7 +29,7 @@ What I am unsure of:
 
 ## Rules for book pages
 
-- Edit the English page first, then the Chinese page. Update the Chinese page's `source_sha256` and run `python3 scripts/check_zh_sync.py` and `python3 scripts/check_links.py`.
+- Edit the English page first, then the Chinese page. Update the Chinese page's `source_sha256` and run `python3 scripts/check_zh_sync.py`, `python3 scripts/check_links.py` and `python3 scripts/check_index.py`.
 - Section 5 uses nested lists, four spaces per level, one entry per line, in the source's wording and order. Do not fill in levels the source lacks.
 - Section 6 is keywords plus at most five notes, each traceable in section 8.
 - Section 7 is plain paragraphs. Start from something specific the book says, say how it applies when working with agents, and say which parts are about people and do not carry over. No sub-headings, and do not repeat disclaimers.

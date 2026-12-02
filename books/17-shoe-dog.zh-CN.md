@@ -6,10 +6,11 @@ topics: ["startup"]
 guest_mentions: 6
 transcript_guests: 4
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 17-shoe-dog.md
-source_sha256: a3a8314b005714ec5486a09717fbcbfe42f170805dc324ffbfad715f6c6d4329
+source_sha256: 470a7f339d393be6617a479d6b37edb7fa490cd2024b50b73e5024d2273d793b
 ---
 
 # Shoe Dog

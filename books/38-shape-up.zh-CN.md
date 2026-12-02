@@ -6,10 +6,11 @@ topics: ["product"]
 guest_mentions: 4
 transcript_guests: 3
 body_status: sections_read
+scenarios: [S01, S02, S05]
 checked: 2026-12-02
 lang: zh-CN
 source: 38-shape-up.md
-source_sha256: 32483e7816359db860057b25e04ba3cc27522afae84b86389cdf6cf275f3f724
+source_sha256: f2be97c22c426885b76e5bd607d62d39a96fb27f91e3fa706439a7cc020b5dc0
 ---
 
 # Shape Up

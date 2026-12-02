@@ -6,10 +6,11 @@ topics: ["novel"]
 guest_mentions: 5
 transcript_guests: 5
 body_status: catalog_only
+scenarios: [S07]
 checked: 2026-12-02
 lang: zh-CN
 source: 29-the-goal.md
-source_sha256: 623618aca13396c491b6c86a36bae6e04e0bb8755d46689d767f008ae39d2767
+source_sha256: 2c77e25161e69ae631bcfc3c4500881ba869839f7fc26e24bba4309d68fed90d
 ---
 
 # The Goal

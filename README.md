@@ -13,7 +13,7 @@
 
 **English** · [中文](README.zh-CN.md)
 
-[Try it in 30 seconds](#-try-it-in-30-seconds) · [Find a book](#-find-a-book-by-theme) · [Fix a problem](#-fix-a-problem-with-your-agents) · [Use it with your AI](#-use-it-with-your-ai)
+[Try it in 30 seconds](#-try-it-in-30-seconds) · [Find a book](#-find-a-book-by-theme) · [Fix a problem](#-fix-a-problem-with-your-agents) · [Playbooks](playbooks/INDEX.md) · [Use it with your AI](#-use-it-with-your-ai)
 
 </div>
 
@@ -43,6 +43,7 @@ For example: *"My agents keep saying a task is done when it is not, and I spend 
 |---|---|---|
 | 📚 | **42 book pages**, each in English and Chinese, all with the same eight sections | [`books/`](books/INDEX.md) |
 | 🧭 | **7 problem pages** for common trouble when working with agents, in English and Chinese | [`scenarios/`](scenarios/INDEX.md) |
+| 🧰 | **7 playbooks**: templates you can copy for briefing, permissions, acceptance, stopping, evaluating, handing off and fixing repeat mistakes | [`playbooks/`](playbooks/INDEX.md) |
 | 🤖 | **A reading guide for your AI**, so it finds the right page and cites it | [`AGENTS.md`](AGENTS.md) |
 
 ## 👀 A taste
@@ -98,7 +99,7 @@ Came with a particular headache? Start from the row closest to yours.
 | A mistake you pointed out comes back next time | [The same mistake keeps coming back](scenarios/s06-repeated-mistakes.md) |
 | It says done, it fails your check, and your time goes into rework | [It says done, but it is not](scenarios/s07-done-but-not-done.md) |
 
-Each page covers how to tell the causes apart, what you can try, and which part of which book it comes from.
+Each page covers how to tell the causes apart, what you can try, and which source each point rests on. Each one has a matching [playbook](playbooks/INDEX.md): a template to copy, an example, and a way to tell whether it helps.
 
 ## 🤖 Use it with your AI
 
@@ -135,7 +136,7 @@ So you can sort what you read. The parts about setting goals, dividing work, che
 
 - **Who recommended a book and what they said**: checked line by line against the public [episode transcripts](https://github.com/ChatPRD/lennys-podcast-transcripts), with episode and timestamp. The archive runs through 2026-01-11. Quotes were not checked against audio.
 - **Notes**: drawn from public material such as author interviews, publisher samples and official free chapters. Section 1 of each page says what was used. Most books were not read in full, and the notes are no substitute for the book.
-- **Section 7 and the problem pages**: this repository's own view of what happens when methods for leading people are moved to agents. No controlled experiments were run. Treat them as things to try.
+- **Section 7, the problem pages and the playbooks**: this repository's own view of what happens when methods for leading people are moved to agents. No controlled experiments were run. Treat them as things to try. Each problem page has a table showing which source each point rests on and whether it was checked. The test questions in [`evals/`](evals/README.md) and their recorded runs show how an AI does with this repository.
 - **Mention counts**: taken from Lenny's chart. They show where the list comes from. They are not a ranking.
 
 ## 🤝 Contributing and rights

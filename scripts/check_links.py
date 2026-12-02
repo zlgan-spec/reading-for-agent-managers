@@ -19,6 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SINGLE_LANGUAGE = {"AGENTS.md"}  # written for agents, English only
+SINGLE_LANGUAGE_DIRS = {"evals"}  # test questions and recorded runs, English only
 LINK = re.compile(r"\]\(([^)\s]+)\)")
 
 
@@ -45,7 +46,8 @@ def main() -> int:
     for p in pages:
         rel = p.relative_to(ROOT)
         text = p.read_text(encoding="utf-8")
-        if rel.name not in SINGLE_LANGUAGE:
+        single = rel.name in SINGLE_LANGUAGE or rel.parts[0] in SINGLE_LANGUAGE_DIRS
+        if not single:
             twin = p.with_name(p.name[:-9] + ".md") if is_zh(p) else p.with_name(p.name[:-3] + ".zh-CN.md")
             if not twin.exists():
                 problems.append(f"{rel}: no counterpart in the other language ({twin.name})")
@@ -64,7 +66,7 @@ def main() -> int:
                     continue
                 if frag and dest.suffix == ".md" and urllib.parse.unquote(frag) not in anchors.get(dest, set()):
                     problems.append(f"{rel}: missing anchor {target}")
-                if dest.suffix != ".md" or dest.name in SINGLE_LANGUAGE or rel.name in SINGLE_LANGUAGE:
+                if dest.suffix != ".md" or dest.name in SINGLE_LANGUAGE or single or dest.relative_to(ROOT).parts[0] in SINGLE_LANGUAGE_DIRS:
                     continue
                 if is_switch(line):
                     continue

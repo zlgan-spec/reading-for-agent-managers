@@ -6,10 +6,11 @@ topics: ["management"]
 guest_mentions: 10
 transcript_guests: 6
 body_status: catalog_only
+scenarios: [S06]
 checked: 2026-12-02
 lang: zh-CN
 source: 03-radical-candor.md
-source_sha256: ba22dfaf7b9ab93d791c6717e2f51ae47310972a7effa4244fc81c968ef83264
+source_sha256: 02da9d7325b4d54df740c07f745c2042a0765e12e70a44eb395b9886db642cd1
 ---
 
 # Radical Candor

@@ -6,10 +6,11 @@ topics: ["design"]
 guest_mentions: 7
 transcript_guests: 5
 body_status: intro_read
+scenarios: [S03, S06]
 checked: 2026-12-02
 lang: zh-CN
 source: 12-the-design-of-everyday-things.md
-source_sha256: bf487d424387a5b067a96c224ee84d5982dfc46385fcb68d64596b812f814a66
+source_sha256: 15c2290f453f7561bfcdd9f77aa50dfa068629b83e9882a04cfb655ccf0e2062
 ---
 
 # The Design of Everyday Things

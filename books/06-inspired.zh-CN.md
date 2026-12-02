@@ -6,10 +6,11 @@ topics: ["product"]
 guest_mentions: 8
 transcript_guests: 4
 body_status: catalog_only
+scenarios: [S01]
 checked: 2026-12-02
 lang: zh-CN
 source: 06-inspired.md
-source_sha256: 55f99cf9e0d5cd9bebeb3e68eb7652cab818ceddc1478000966711883a16a998
+source_sha256: 738114169163c18f83cfb8dd8bff8edd60f761d1ac77cdb4360d9759b526f6ab
 ---
 
 # Inspired

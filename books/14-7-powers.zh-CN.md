@@ -6,10 +6,11 @@ topics: ["strategy"]
 guest_mentions: 6
 transcript_guests: 3
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 14-7-powers.md
-source_sha256: 12500517598f1f7bbc6518de451b241ce4629ca6c77905e305ac0c56cfec88a1
+source_sha256: 92049cf0ae5b01afff9ab5d9422b466f70d14618b93bf6f397b6ca544d9f1424
 ---
 
 # 7 Powers

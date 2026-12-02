@@ -6,10 +6,11 @@ topics: ["novel"]
 guest_mentions: 6
 transcript_guests: 4
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 19-the-three-body-problem.md
-source_sha256: 38f9b3bac335be64cf7e129ea00c948d031633b29f737d3b86670a3eb3d76d17
+source_sha256: db59805315a9e1c533c673f0795c841924fd0f085765bd56099a1a843f94f6a9
 ---
 
 # The Three-Body Problem

@@ -6,10 +6,11 @@ topics: ["communication"]
 guest_mentions: 4
 transcript_guests: 4
 body_status: catalog_only
+scenarios: [S04]
 checked: 2026-12-02
 lang: zh-CN
 source: 35-influence.md
-source_sha256: da937475c0289195077b7a3bf142fe4ede973b0220374853ee214c53cd53edb1
+source_sha256: ab9572b5be68e8fd40c7cfa683a58342eae6518539632135d63d6c8895d161e0
 ---
 
 # Influence

@@ -6,10 +6,11 @@ topics: ["startup"]
 guest_mentions: 10
 transcript_guests: 4
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 02-the-hard-thing-about-hard-things.md
-source_sha256: 9cc2d30cce1ee9db087286a52a88a8e9ceb4308b811673a31fd2c377f753cb8a
+source_sha256: 44fadcb0046e57a3e5afd2ee9e1e6631e28e1cbd10a448726548d675728af93f
 ---
 
 # The Hard Thing About Hard Things

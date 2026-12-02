@@ -6,10 +6,11 @@ topics: ["novel"]
 guest_mentions: 4
 transcript_guests: 3
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 42-pachinko.md
-source_sha256: ab9cdbf4fd150d0d73b967581c79dea11abcfeb4cb211e97ec0fda89302e7e95
+source_sha256: 09a7397d82261acf5944ed01c26a3207d701087a1dfb449c3a151d9153e08409
 ---
 
 # Pachinko

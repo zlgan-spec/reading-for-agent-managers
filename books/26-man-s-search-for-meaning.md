@@ -6,6 +6,7 @@ topics: ["biography"]
 guest_mentions: 5
 transcript_guests: 4
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 ---
 

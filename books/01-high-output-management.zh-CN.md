@@ -6,10 +6,11 @@ topics: ["management"]
 guest_mentions: 11
 transcript_guests: 11
 body_status: intro_read
+scenarios: [S07]
 checked: 2026-12-02
 lang: zh-CN
 source: 01-high-output-management.md
-source_sha256: 07ab707ce74b6d03e48b8790d456225e559f1b03a11e67a32fd6f8a0e6f8cf56
+source_sha256: 073ef81e19256564636aa709f73ccc0f70b2076066405f2f2f6550bdd3abba18
 ---
 
 # High Output Management

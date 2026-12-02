@@ -6,10 +6,11 @@ topics: ["thinking"]
 guest_mentions: 4
 transcript_guests: 3
 body_status: author_material_read
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 36-mindset.md
-source_sha256: 95687ceb83bef77a62a35d97b0d1769bf43269275c2f242712db8fbc899c0eb8
+source_sha256: 2c30d848c6578a608a3d51b55e2c78c6f05d6cb0417014d93ea17ce29c34de74
 ---
 
 # Mindset

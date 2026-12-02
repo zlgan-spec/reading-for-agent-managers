@@ -6,10 +6,11 @@ topics: ["management"]
 guest_mentions: 5
 transcript_guests: 4
 body_status: catalog_only
+scenarios: [S06]
 checked: 2026-12-02
 lang: zh-CN
 source: 28-switch.md
-source_sha256: efd71128a363e06a479f48d934660dc86dd82d0c5f00eeb1148a1298d9214c6c
+source_sha256: f26249f9822ea5c535ad919b76c1075b99d54dba6486f4a6effab77677af6915
 ---
 
 # Switch

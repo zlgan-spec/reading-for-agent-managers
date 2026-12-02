@@ -6,10 +6,11 @@ topics: ["strategy"]
 guest_mentions: 5
 transcript_guests: 4
 body_status: catalog_only
+scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 22-good-to-great.md
-source_sha256: ad4dfa5e426752dd6fbe908195d2b2212c1e300307e989e46a28c83b43e78976
+source_sha256: e44e4d3d1a5ea87dd715fb2537fb7393fc7239cc8a38f264ea2088b02e5da5a8
 ---
 
 # Good to Great

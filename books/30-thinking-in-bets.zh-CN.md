@@ -6,10 +6,11 @@ topics: ["thinking"]
 guest_mentions: 5
 transcript_guests: 3
 body_status: sections_read
+scenarios: [S04]
 checked: 2026-12-02
 lang: zh-CN
 source: 30-thinking-in-bets.md
-source_sha256: 19fd32ba26575d77689dcce3fdd347289e754517f0b53f1890bf9b2d37cf1e7b
+source_sha256: 16e3740415d7a8f304179eb1b82967ca42e1d014c5d04fb80a23d1e2b3d7f34e
 ---
 
 # Thinking in Bets
