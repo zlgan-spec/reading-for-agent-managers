@@ -40,6 +40,8 @@ agent 说做完了，只是它生成的一句话。要它交结果的时候带�
 
 第三样最要紧。它主动说出来的不确定，比你自己去找省事得多。
 
+凡是一条命令就能检查的事，比如测试、构建、链接检查，证据就是那条命令和它的原始输出，完整贴出来。一句测试通过了只是概括，出入往往就出在概括里。更好的办法是不让 agent 自己来说这句话：你自己一步跑一遍，或者把检查放进 hook 或 CI，交付绕不过去。你跑的结果和它跑的不一样时，先比两边的环境：目录、分支、装的依赖、选中了哪些测试。
+
 How to Measure Anything 提醒，最容易数的往往最不重要。字数、步骤数、一句做完了，都好数，都说明不了结果对不对。先说清你说的好是什么、好的时候能看到什么，再定查哪几样。
 
 可以直接交给 agent 的一段话：
@@ -64,6 +66,16 @@ The Goal 讲的是约束理论：一个系统的产出取决于最慢的那一�
 - 不用每份都细看。随机抽几份仔细看，心里就有数了。错了代价大的，比如要发给别人的东西，才逐份核对。
 
 High Output Management 说，管理者的产出是团队的产出。你一天审了多少份不算数，算数的是最后有多少能用的东西。
+
+## 别人的经验
+
+**Alexander Embiricos**，OpenAI 的 Codex 产品负责人（[00:42:25](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/alexander-embiricos/transcript.md)）：现在的瓶颈是确认代码能用，以及做代码审查。他的方向（00:35:04）是让 agent 更会验证自己的工作，并且把最省力的证据先给人看，比如先看做出来的效果预览，再看 diff。
+
+**Bret Taylor**，Sierra 联合创始人（[01:10:10](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bret-taylor/transcript.md)）：coding agent 的产出经常出错的话，修它要花很多注意力，团队可能功能上了很多，产品却变差了。
+
+**Jeanne DeWitt Grosser**，Vercel 的 COO（[00:30:57](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jeanne-grosser/transcript.md)）：她抽查线索 agent 发出去的回复，发现有些她自己不会发。agent 是照着团队里最好的销售做的，那位有两年经验，她有二十年。验收标准的水平，取决于它是从谁那里来的。
+
+以上是 Lenny's Podcast 的嘉宾讲自己的产品和团队，这里是转述。链接打开的是逐字稿，时间是那段话开始的位置。2026-12-03 对照逐字稿核对过。本仓库没有测试过这些做法。
 
 ## 出处和核对状态
 

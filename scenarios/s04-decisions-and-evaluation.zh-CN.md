@@ -53,6 +53,16 @@ agent 说自己有 90% 的把握，这个数没人测量过，不能当概率用
 
 [Anthropic 关于 agent 评测的文章](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)讲了任务、重复运行、过程记录和实际结果要分开看。这是一家公司的工程做法，可以参考。
 
+**Shreya Shankar**，和 Hamel Husain 一起教 AI evals 课（[00:24:04](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/hamel-husain-shreya-shankar/transcript.md)）：团队让 LLM 在产品的运行记录里找错，它通常回答一切正常，因为它没有上下文，不知道对这个产品来说什么算坏。她举的例子是一个助手在预约看房这件事上出现了幻觉。
+
+**Hamel Husain**（[00:25:41](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/hamel-husain-shreya-shankar/transcript.md)）：第一遍读产出、记下哪里不对，指定一个你信得过品味的人来做，通常是懂业务的那位。不要开成委员会。一个贵到做不起的流程，最后就没人做。
+
+**Bret Taylor**，Sierra 联合创始人（[01:10:10](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bret-taylor/transcript.md)）讲的是加第二个 agent 的理由：一个 agent 九成时候是对的，再做一个专门挑它错的，两个加起来能到 99% 左右。这笔账成立有个前提，第二个 agent 漏掉的和第一个出错的互不相关。同一个模型、同一份材料、同样的盲区去复核，就是上面说的一个证人说了三遍。
+
+**Kiriti Badam**，在 OpenAI 做 Codex（[00:37:20](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/aishwarya-naresh-reganti-kiriti-badam/transcript.md)）：针对一个已知问题建的评估集通过了，不说明只有这一个问题。真实使用里发生了什么还是要盯。
+
+以上是 Lenny's Podcast 的嘉宾讲自己的产品和团队，这里是转述。链接打开的是逐字稿，时间是那段话开始的位置。2026-12-03 对照逐字稿核对过。本仓库没有测试过这些做法。
+
 ## 出处和核对状态
 
 | 这一页用到的说法 | 出处 | 来源类型 | 有没有对照出处核对 |

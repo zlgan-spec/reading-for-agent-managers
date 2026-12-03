@@ -51,6 +51,14 @@ Shape Up 的做法是先定这件事值得花多少，到点没做完默认不�
 
 一份比较表：标题可以更好看，属于可选改善，不该挡住交付。表里某个产品的价格写错了，属于缺陷，最后一轮结束了也不能放行。你看完表想到应该再加一列售后政策，属于新增需求，记下来，另外决定。
 
+## 别人的经验
+
+**Benjamin Mann**，Anthropic 联合创始人（[00:18:36](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/benjamin-mann/transcript.md)）：Claude Code 用得好的人会直接提有野心的改动，失败了就从头再来、重新提一次。他说，从头重来的成功率，比在没成的那一版上继续改要高得多。
+
+**Farhan Thawar**，Shopify 工程负责人（[00:23:12](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/farhan-thawar/transcript.md)），讲的是人：Shopify 的 CEO 和 CTO 以前结对编程会定一小时的闹钟。到点没写完，就把代码删掉、测试留下、重新写，理由是超时说明设计错了。这三样放到 agent 上一样能用：预算固定，定义“对”的东西留下，这一版扔掉。
+
+以上是 Lenny's Podcast 的嘉宾讲自己的产品和团队，这里是转述。链接打开的是逐字稿，时间是那段话开始的位置。2026-12-03 对照逐字稿核对过。本仓库没有测试过这些做法。
+
 ## 出处和核对状态
 
 | 这一页用到的说法 | 出处 | 来源类型 | 有没有对照出处核对 |

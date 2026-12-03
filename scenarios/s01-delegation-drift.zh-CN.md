@@ -50,6 +50,16 @@ lang: zh-CN
 
 两种说法给的材料完全一样，差别只在任务怎么讲。第二种说了给谁用、限制是什么、哪些事不做、不知道的怎么办。
 
+## 别人的经验
+
+**Bret Taylor**，Sierra 联合创始人（[01:13:41](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bret-taylor/transcript.md)）：一个好模型做了差的决定，原因几乎总是缺上下文。他团队的规矩是从根上修：找出 coding agent 当时缺了什么，把它补上。
+
+**Scott Wu**，Cognition 的 CEO，Devin 是这家公司做的（[00:17:44](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/scott-wu/transcript.md)）：新用户常常一上来就让它重构整个代码库。后来行得通的顺序和带一位新来的初级工程师一样：先把仓库配好，让 agent 能跑测试和 linter，交几个小任务让它熟悉代码，再交大的。他还说（00:15:26），产品从交出任务等成品，变成了一起划定任务范围、对计划提意见。
+
+**Julie Zhuo**，曾长期负责 Facebook 应用的设计（[00:10:07](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/julie-zhuo-20/transcript.md)）：管理的基本功在 agent 这里照样用得上。还是要有目标，要想清楚结果长什么样，要了解每个模型擅长什么，还要决定给它哪些工具。
+
+以上是 Lenny's Podcast 的嘉宾讲自己的产品和团队，这里是转述。链接打开的是逐字稿，时间是那段话开始的位置。2026-12-03 对照逐字稿核对过。本仓库没有测试过这些做法。
+
 ## 出处和核对状态
 
 | 这一页用到的说法 | 出处 | 来源类型 | 有没有对照出处核对 |

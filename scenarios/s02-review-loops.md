@@ -52,6 +52,14 @@ This example is made up for illustration.
 
 A comparison table. The title could look better: optional improvement, and it should not block delivery. One product's price is wrong: a defect, and it cannot ship even though the last round is over. After reading the table you think of adding a column for after-sales policy: a new request, noted down and decided separately.
 
+## What others have seen
+
+**Benjamin Mann**, co-founder of Anthropic ([00:18:36](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/benjamin-mann/transcript.md)): people who use Claude Code well ask for the ambitious change, and when it fails they start over and ask again. He says the success rate of a clean restart is much higher than that of pushing on with the attempt that did not work.
+
+**Farhan Thawar**, head of engineering at Shopify ([00:23:12](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/farhan-thawar/transcript.md)), talking about people: Shopify's CEO and CTO used to pair-program against a one-hour timer. If the feature was not finished, they deleted the code, kept the tests, and started again, on the view that running over meant the design was wrong. The same three parts work with an agent: a fixed budget, keep whatever defines right, throw the attempt away.
+
+These are guests on Lenny's Podcast describing their own products and teams, paraphrased here. Each link opens the transcript, and the time is where the passage starts. Checked against the transcripts on 2026-12-03. None of it has been tested in this repository.
+
 ## Sources and status
 
 | What this page uses | Source | Kind of source | Checked against the source |

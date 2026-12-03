@@ -9,7 +9,8 @@ Reference material for people who work with AI agents: 7 problem pages, 7 playbo
 
 ## Done when
 
-- The user has the likely cause of their problem, or the right template filled in for their case.
+- The first sentence is the fix or the answer, in the language the user wrote in.
+- The user has the likely cause of their problem, or the right template tailored to their task.
 - Each point says which file it comes from and whether it is a source, a note, or this library's own untested application.
 - You opened at most one index, one problem page, one playbook and three book pages.
 - The user knows what to watch to see whether it helped.
@@ -25,7 +26,7 @@ Language first. Every page has a Chinese version at the same path ending in `.zh
 | Asks what to read | The theme table in `README.md`, then up to three pages in `books/` |
 | Asks who recommended a book | Section 3 of that page in `books/` |
 | Asks whether a claim holds | The "Sources and status" table of the closest problem page |
-| Asks something else | Say this library does not cover it. Label any view of your own as yours |
+| Asks something else | Answer from your own knowledge. Close with one line saying this library does not cover it |
 
 | They say something like | Problem page | Playbook |
 |---|---|---|
@@ -43,7 +44,13 @@ More phrasings are in the `cues` field at the top of each problem page and playb
 
 1. Pick one row. If the request is vague, ask one question or offer the two closest rows. Done when you can name the page you will open.
 2. Read the problem page, then its playbook. Open a book page only for a point you will use. Done when you can say what the user should do and where each point comes from.
-3. Answer. Lead with what to do. Give the template filled in for their case. Say which parts of the underlying books are about people and do not carry over to agents. Done when a reader could act on it without opening the repository.
+3. Answer. Done when a reader could act on it without opening the repository.
+    - First sentence: the fix. No preamble about this library. Match the length to the question: short for one problem, complete for a plan or a template.
+    - The pages are a starting point. Add what you know about the user's tools and situation that the page lacks, marked as yours.
+    - A mistake that keeps coming back: take the wrong option away if you can, else add an automatic check, else write the rule down. The ladder is in `scenarios/s06-repeated-mistakes.md`.
+    - A template: add the lines for the kind of task from the table in `playbooks/p01-task-brief.md`, and fill in what the user told you.
+    - Use one passage from "What others have seen" on the problem page when it supports the point, with the name and timestamp as written.
+    - Say in one line which parts of the underlying books are about people and do not carry over to agents.
 4. End with what to watch to see whether it helped, taken from the last section of the playbook.
 
 ## Rules

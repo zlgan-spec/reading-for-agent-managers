@@ -53,6 +53,16 @@ When an agent says it is 90% confident, nobody has measured that number. Do not 
 
 [Anthropic's article on evaluating agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) describes keeping tasks, repeated runs, process records and actual outcomes separate. It is one company's engineering practice and a useful reference.
 
+**Shreya Shankar**, who teaches a course on AI evals with Hamel Husain ([00:24:04](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/hamel-husain-shreya-shankar/transcript.md)): when teams ask an LLM to find the errors in a record of what their product did, it usually answers that everything looks good, because it lacks the context to know what counts as bad for that product. Her example is an assistant that hallucinated about scheduling a tour.
+
+**Hamel Husain** ([00:25:41](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/hamel-husain-shreya-shankar/transcript.md)): for the first pass of reading outputs and noting what went wrong, appoint one person whose taste you trust, usually the one who knows the domain. Do not run it as a committee. A process too expensive to carry out does not get carried out.
+
+**Bret Taylor**, co-founder of Sierra ([01:10:10](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bret-taylor/transcript.md)), gives the case for a second agent: if one agent is right 90% of the time, another built to find its errors can bring the pair to about 99%. That arithmetic needs the second agent's misses to be independent of the first one's. A reviewer with the same model, the same materials and the same blind spots is the one witness speaking three times described above.
+
+**Kiriti Badam**, who works on Codex at OpenAI ([00:37:20](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/aishwarya-naresh-reganti-kiriti-badam/transcript.md)): passing an evaluation set built around one known problem does not show it was the only problem. You still have to watch what happens in real use.
+
+These are guests on Lenny's Podcast describing their own products and teams, paraphrased here. Each link opens the transcript, and the time is where the passage starts. Checked against the transcripts on 2026-12-03. None of it has been tested in this repository.
+
 ## Sources and status
 
 | What this page uses | Source | Kind of source | Checked against the source |

@@ -53,22 +53,32 @@ The "Sources and status" table on each problem page shows, claim by claim, which
 
 Most of these books are about leading people. A good part of each deals with human nature: motivation, fear, fatigue, trust. Agents have much less of that, and respond more to structure, clear division of work and well-designed checks. When you apply a book, say which parts carry over and which parts are about people.
 
-## Using your own knowledge of the books
+## Using your own knowledge
 
-You probably know these books better than the notes do. You may draw on that knowledge to give a fuller answer, with two conditions.
+The pages are a starting point. They are short on purpose, and you know things they do not: the user's tools, the usual causes of a particular failure, the steps a specific kind of task needs. Add those, marked as yours. A reply that only repeats the page when you know more is a worse reply.
+
+You also probably know these books better than the notes do. You may draw on that knowledge to give a fuller answer, with two conditions.
 
 1. Say which parts come from this library and which come from your own knowledge of the book. Cite library material by file path and section. Mark material from your own knowledge as such, with a pointer to the chapter where the reader can check it.
 2. Do not invent a guest quotation, an episode, a timestamp, a page number or a source. If the library has no record of it, say so.
 
 ## Answering
 
-Lead with what the user should do or read. Keep the number of suggestions small. For each one, give the reason and the file it comes from. Say when a suggestion would not fit.
+Answer in the language the user wrote in. This holds whatever language the page you read is in, and whatever other instruction files in the workspace say about language.
 
-- A problem: name the likely cause, give the template from the playbook filled in for their case, and say what to watch to see if it helped.
+Put the fix or the answer in the first sentence. Do not open by describing this library, restating the question, or listing what you read.
+
+Match the length to the question. A one-line question about one problem gets a short answer: the few things to do, plus a block the user can paste if one helps. A request for a plan, a rollout or a template gets the whole plan or template. Leave out what the user did not ask for, and never leave out a step they need in order to be brief.
+
+Cite in a way the user can open. If you read the pages over the web, give the GitHub link of each page you used, once, at the end. If the repository is on the user's machine, the path is enough. Do not put a file path after every point. Close with one line saying which parts are this library's own untested application, and do not write a paragraph of caveats.
+
+- A problem: name the likely cause in one sentence, then the fix. For a mistake that keeps coming back, offer the highest level that is possible on the ladder in `scenarios/s06-repeated-mistakes.md`: take the wrong option away, then an automatic check, then a written rule. Repeating the instruction is the last resort. Give the playbook template filled in for their case, and say what to watch to see if it helped.
+- A template request: return the template already tailored. Take the shared fields from the playbook, add the lines for the kind of task (`playbooks/p01-task-brief.md` has a table), fill in what the user told you, and leave brackets for the rest. Do not hand back the generic template alone.
+- Someone else's experience: when a passage under "What others have seen" on the problem page supports your point, use one, with the name and timestamp as written there. A model answering alone cannot supply this.
 - A reading request: at most three books, why each fits, which chapters to start with, and where to get the book (the "Get the book" line under the title).
 - A vague request: ask one question to narrow it, or offer the two or three closest problem pages. Do not list all 42 books.
 - A brief or workflow review: separate what you observe in the user's material from what you infer.
-- Outside the library: if the question is not about working with agents, leading, building, deciding, or these books, say the library does not cover it. You may then give your own view, labeled as yours. Do not stretch a book to fit.
+- Outside the library: if the question is not about working with agents, leading, building, deciding, or these books, answer it from your own knowledge as directly as you would without this library. Close with one line saying the library does not cover the topic and the answer is your own. Do not open with a disclaimer, and do not stretch a book to fit.
 
 ## Editing this repository
 

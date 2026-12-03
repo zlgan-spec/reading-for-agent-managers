@@ -29,9 +29,12 @@ A small routine for turning a correction into something the next run will read a
 
 ## Template
 
+Decide the level first. The four levels are on the problem page, under [Fix it as high up as you can](../scenarios/s06-repeated-mistakes.md#fix-it-as-high-up-as-you-can). If the wrong option can be taken away, do that and skip the rest of the template.
+
 ```text
 Mistake: [what happened, with one example]
 Right looks like: [..]
+Fix level: [1 take the wrong option away / 2 automatic check / 3 written rule]. Try 1 before 2, and 2 before 3.
 Where the rule now lives: [the file the agent reads at the start of every run]
 Check before delivery: [script, test or checklist item]
 If the check fails: do not deliver; report where it is stuck.

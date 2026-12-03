@@ -39,6 +39,8 @@ When an agent says done, that is a sentence it generated. Ask it to hand back th
 
 The third matters most. Uncertainty it states on its own saves you far more work than finding it yourself.
 
+For anything a command can check, such as tests, a build or a link check, the evidence is the command and its raw output, pasted in full. A sentence saying the tests pass is a summary, and summaries are where the gap opens. Better still, take the claim out of the agent's hands. Run the check yourself in one step, or put it in a hook or a CI job that a hand-off cannot skip. When your run and its run disagree, compare the two setups before anything else: folder, branch, installed dependencies, and which tests were selected.
+
 How to Measure Anything warns that what is easiest to count often matters least. Word count, number of steps and a line saying "done" are easy to count, and none of them shows the result is right. First say what you mean by good and what you would see if it were good, then decide which few things to check.
 
 A block you can give an agent as it is:
@@ -63,6 +65,16 @@ Ways to work on the bottleneck:
 - You do not need to read every piece closely. Pick a few at random and read them carefully, and you will know where things stand. Check every piece only where an error is costly, such as anything going out to other people.
 
 High Output Management says a manager's output is the team's output. How many pieces you reviewed in a day does not count. What counts is how much usable work came out at the end.
+
+## What others have seen
+
+**Alexander Embiricos**, product lead for Codex at OpenAI ([00:42:25](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/alexander-embiricos/transcript.md)): the bottleneck now is validating that the code works and reviewing it. His direction (00:35:04) is to make the agent better at validating its own work, and to show the person the cheapest evidence first, such as a preview of what was built before the diff.
+
+**Bret Taylor**, co-founder of Sierra ([01:10:10](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bret-taylor/transcript.md)): when a coding agent's output is often wrong, fixing it takes a lot of attention, and a team can ship many features while making the product worse.
+
+**Jeanne DeWitt Grosser**, COO of Vercel ([00:30:57](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jeanne-grosser/transcript.md)): reviewing replies their lead agent had sent, she found some she would not have sent. The agent had been modeled on their best rep, who had two years of experience, and she had twenty. An acceptance standard is only as good as the person it was taken from.
+
+These are guests on Lenny's Podcast describing their own products and teams, paraphrased here. Each link opens the transcript, and the time is where the passage starts. Checked against the transcripts on 2026-12-03. None of it has been tested in this repository.
 
 ## Sources and status
 

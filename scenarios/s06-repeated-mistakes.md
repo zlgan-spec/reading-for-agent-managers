@@ -22,6 +22,19 @@ What you said in this conversation is gone in the next session. When you manage 
 
 So giving feedback to an agent is two questions: whether the comment is precise enough, and where it is written.
 
+## Fix it as high up as you can
+
+A correction can live in four places. They are listed from the one that holds best to the one that holds least.
+
+1. **Take the wrong option away.** The old file is moved out of the folder the agent works in. The tool cannot send without your approval. The starting file already has a Sources section waiting to be filled.
+2. **Let a check decide.** A script or test that fails when the mistake is there, run before anything is handed back.
+3. **Write the rule where every run starts.** That is the instructions file the agent reads first.
+4. **Say it again in the conversation.** This lasts until the session ends.
+
+Start at level 1 and move down only when the level above is not possible. Most people start at level 4, which is why the mistake comes back. The steps under "What you can do" below are levels 2 and 3.
+
+Take an agent that keeps using an old version of a file. Level 1: move the old versions into an archive folder outside its working folder, so there is only one file to find. Level 2: have it list the path and last-modified date of every file it used, and stop if any of them is in the archive. Level 3: write the full path of the current file into the instructions. Telling it a fourth time is level 4.
+
 ## What you can do
 
 **Make the comment precise.** Radical Candor says most people's mistakes come from leaving the needed thing unsaid. With an agent, "polish this a bit" leaves the problem in place. Say which part, what is wrong, and why it does not work.
@@ -51,6 +64,16 @@ Adding a paragraph to the rules after every mistake makes the rules longer and t
 Before adding a check, think about what it will bring. Thinking in Systems reminds you to look at second-order effects: add an agent whose job is to catch errors, and the one doing the writing may get careless.
 
 A passing check only shows that one thing passed. This repository compares hashes to detect whether a Chinese page has kept up with changes to the English page. A matching hash shows the versions line up. It says nothing about whether the translation is right.
+
+## What others have seen
+
+**Bret Taylor**, co-founder of Sierra ([01:11:10](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bret-taylor/transcript.md)): when their coding agent produces something wrong, the rule is to find the root cause before fixing the output. What context did it lack that would have led to the right result? One engineer works only on the context their coding tool receives. He adds that teams waiting for the models to improve will not see the gains now.
+
+**Dan Shipper**, CEO of Every ([00:00:20](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/dan-shipper/transcript.md)): one of his writers recorded every piece of editorial feedback he was given, put it into a prompt, and did not make the same mistake twice. Shipper says he made a year of progress in two months.
+
+**Shreya Shankar** ([01:05:23](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/hamel-husain-shreya-shankar/transcript.md)): many failures go away once the missing instruction is in the prompt. Build a dedicated check only for the stubborn ones, where you have already described the right behavior and it still fails.
+
+These are guests on Lenny's Podcast describing their own products and teams, paraphrased here. Each link opens the transcript, and the time is where the passage starts. Checked against the transcripts on 2026-12-03. None of it has been tested in this repository.
 
 ## Sources and status
 

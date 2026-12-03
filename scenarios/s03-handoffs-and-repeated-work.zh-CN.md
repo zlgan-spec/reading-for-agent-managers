@@ -48,6 +48,14 @@ lang: zh-CN
 
 [LangChain 的多 agent 架构评测](https://www.langchain.com/blog/benchmarking-multi-agent-architectures)提到，负责汇总的 agent 转述子 agent 的回答时会带进错误，改成直接转发原话是他们的改进之一。[Anthropic 的多 agent 研究系统工程记录](https://www.anthropic.com/research/multi-agent-research-system)写了用检查点恢复长任务，以及协调和状态一致带来的成本。这些是各自系统里的观察，可以参考，不能直接当成通用结论。
 
+**Alexander Embiricos**，OpenAI 的 Codex 产品负责人（[00:23:02](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/alexander-embiricos/transcript.md)）：一次运行持续很多个小时，一定会超出 context window。Codex 的办法团队叫 compaction，模型被告知马上要换到一个新的 context window 里继续，并为此做准备。交接说明是同一件事的手工版，趁上下文还在的时候写，比用完之后再重建省事。
+
+**Scott Wu**，Cognition 的 CEO（[01:14:05](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/scott-wu/transcript.md)）：对人来说，上下文和手上那条工作线是绑在一起的，一个人跟一条线、带一份上下文。agent 可以同时开几条探索的线，并共享每条线找到的东西。他说这还很早期。
+
+**Dan Shipper**，Every 的 CEO（[00:23:43](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/dan-shipper/transcript.md)）：把对的上下文交给模型是个难题，context window 再大也解决不了。
+
+以上是 Lenny's Podcast 的嘉宾讲自己的产品和团队，这里是转述。链接打开的是逐字稿，时间是那段话开始的位置。2026-12-03 对照逐字稿核对过。本仓库没有测试过这些做法。
+
 ## 出处和核对状态
 
 | 这一页用到的说法 | 出处 | 来源类型 | 有没有对照出处核对 |

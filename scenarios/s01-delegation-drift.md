@@ -49,6 +49,16 @@ Clear: "Help a team of 5 shortlist products that support CSV export for under 30
 
 Both versions come with exactly the same materials. Only the wording of the task differs. The second says who it is for, what the limits are, what not to do, and what to do about unknowns.
 
+## What others have seen
+
+**Bret Taylor**, co-founder of Sierra ([01:13:41](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bret-taylor/transcript.md)): when a good model makes a poor decision, the cause is almost always missing context. His team's rule is to fix that at the root: find what the coding agent did not have, and supply it.
+
+**Scott Wu**, CEO of Cognition, which makes Devin ([00:17:44](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/scott-wu/transcript.md)): new users often opened by asking for a re-architecture of the whole codebase. What worked was the order you would use with a new junior engineer. Set up the repository, give the agent a way to run the tests and the linter, hand over a couple of small tasks so it gets to know the code, then go bigger. He also says (00:15:26) the product moved from handing off a task and waiting for finished code to scoping the task together and commenting on the plan.
+
+**Julie Zhuo**, former head of design for the Facebook app ([00:10:07](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/julie-zhuo-20/transcript.md)): the basics of managing carry over to agentic systems. You still need a goal and a clear picture of the outcome, you need to know what each model is good at, and you decide which tools it gets.
+
+These are guests on Lenny's Podcast describing their own products and teams, paraphrased here. Each link opens the transcript, and the time is where the passage starts. Checked against the transcripts on 2026-12-03. None of it has been tested in this repository.
+
 ## Sources and status
 
 | What this page uses | Source | Kind of source | Checked against the source |

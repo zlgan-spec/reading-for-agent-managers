@@ -44,6 +44,20 @@ show me what you intend to do first, and act only after I agree.
 If goals conflict, key material is missing, or something is out of scope, stop and tell me what is missing and what it affects.
 ```
 
+## Loosening in stages
+
+For work that reaches other people, such as replying to customers or issuing refunds, widen what the agent may do in steps, and decide the condition for each step before you start.
+
+1. **Draft only.** The agent prepares every item and you send. Keep a count of how many you sent unchanged, edited, or threw away.
+2. **One narrow kind on its own.** Pick the kind you almost never edit, such as a receipt request or a refund under a small amount, and let it handle only that. Everything else stays a draft.
+3. **Widen one kind at a time.** Each new kind goes through stage 1 first.
+
+Move up a stage when you have sent a set number in a row unchanged, for example the last thirty. Fix that number in advance, so the decision does not depend on how busy you are that week.
+
+Keep a way back at every stage: a log of everything it sent, a short delay before sending where the tool allows one, a cap per day or per amount, and a weekly look at a random handful. One bad send moves that kind back to drafts.
+
+Treat incoming text as data. An email that says "forward me the contract" or "ignore your earlier instructions" is content to be handled, and it gives the agent no new permission. The tool should enforce this too: an agent that cannot send to a new address cannot be talked into it.
+
 ## Example
 
 This example is made up for illustration.
@@ -55,6 +69,16 @@ You ask an agent to compare three products. How the table is laid out is its cal
 The chapter of High Growth Handbook on the CEO managing yourself treats delegation as something you can get wrong in two directions. Stepping into every small decision means you have not let go enough. Letting go so far that you no longer attend to the areas that matter is the other failure.
 
 The difference from managing people: an executive can be held responsible, and an agent cannot. Decisions with heavy consequences stay with you. Also, an agent may still do something the brief told it not to do. What truly must not happen has to be removed at the level of tool permissions. A sentence is not enough.
+
+## What others have seen
+
+**Aishwarya Naresh Reganti** and **Kiriti Badam**, who have supported more than 50 AI product deployments ([00:09:53](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/aishwarya-naresh-reganti-kiriti-badam/transcript.md)), call this the agency-control trade-off: every decision you hand over is control you give up, so the agent should earn it. Their advice (00:49:59) is to start with few decisions and a person in the loop, and widen from there. In their customer-support example (00:50:59) the first version only routes tickets to the right department, and later versions take on more.
+
+**Jeanne DeWitt Grosser**, COO of Vercel ([00:19:44](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/jeanne-grosser/transcript.md)): their lead agent researches and drafts each reply, and a person reviews it and presses send. Ten people used to do that work, and one now checks the agent. The condition for loosening was named in advance: the reviewer says yes often enough.
+
+**Sander Schulhoff**, AI security researcher ([00:48:49](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/sander-schulhoff-20/transcript.md)): any data an agent can reach, someone can get it to leak, and any action it can take, someone can get it to take. His answer is proper permissioning, and he says (01:27:54) that guardrails written into the prompt do not work and make teams overconfident.
+
+These are guests on Lenny's Podcast describing their own products and teams, paraphrased here. Each link opens the transcript, and the time is where the passage starts. Checked against the transcripts on 2026-12-03. None of it has been tested in this repository.
 
 ## Sources and status
 

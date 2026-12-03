@@ -48,6 +48,14 @@ When picking up, read the current files first and confirm that what the record s
 
 [LangChain's benchmark of multi-agent architectures](https://www.langchain.com/blog/benchmarking-multi-agent-architectures) reports that a supervisor agent introduced errors when paraphrasing sub-agents' answers, and that forwarding the original message was one of their improvements. [Anthropic's engineering write-up on its multi-agent research system](https://www.anthropic.com/research/multi-agent-research-system) describes using checkpoints to resume long tasks, and the cost of coordination and keeping state consistent. These are observations from their own systems. They are useful reference points and should not be read as general conclusions.
 
+**Alexander Embiricos**, product lead for Codex at OpenAI ([00:23:02](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/alexander-embiricos/transcript.md)): a run that lasts many hours will exceed the context window. Codex handles this with what the team calls compaction, where the model is told it is about to continue in a fresh context window and prepares for that. A handoff note is the same move done by hand, and it is easier to write before the context runs out than to rebuild afterwards.
+
+**Scott Wu**, CEO of Cognition ([01:14:05](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/scott-wu/transcript.md)): for a person, context and thread of work are tied together. One person follows one line of work and carries one set of context. An agent can run several lines of exploration that share what each one finds. He calls this very early.
+
+**Dan Shipper**, CEO of Every ([00:23:43](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/dan-shipper/transcript.md)): getting the right context to a model is a hard problem, and a very large context window does not solve it.
+
+These are guests on Lenny's Podcast describing their own products and teams, paraphrased here. Each link opens the transcript, and the time is where the passage starts. Checked against the transcripts on 2026-12-03. None of it has been tested in this repository.
+
 ## Sources and status
 
 | What this page uses | Source | Kind of source | Checked against the source |
