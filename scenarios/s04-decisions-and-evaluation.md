@@ -4,6 +4,7 @@ kind: scenario
 title: "Several models agree, and I still cannot tell if it is right"
 playbook: P05
 books: [B30, B20, B35, B18, B39]
+cues: ["can I trust this", "all the models agree", "it sounds confident", "it worked once", "it failed once", "how do I know if it is right", "should I roll this out", "which prompt is better"]
 status: untested
 ---
 

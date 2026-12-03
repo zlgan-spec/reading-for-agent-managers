@@ -4,6 +4,7 @@ kind: scenario
 title: "该让 agent 自己定，还是先来问我"
 playbook: P02
 books: [B23, B38, B40]
+cues: ["它没问我就做了", "擅自发出去了", "事事都来问我", "该放手到什么程度", "哪些能让它自己定", "它自己删了东西", "自作主张"]
 status: untested
 lang: zh-CN
 ---

@@ -4,6 +4,7 @@ kind: scenario
 title: "说做完了，但不达标"
 playbook: P03
 books: [B29, B34, B01, B04]
+cues: ["说做完了其实没做好", "一验收一半不合格", "一天都在检查", "比自己做还累", "它糊弄我", "它说成功了其实没有", "agent 太多看不过来", "偷工减料"]
 status: untested
 lang: zh-CN
 ---

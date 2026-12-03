@@ -4,6 +4,7 @@ kind: playbook
 title: "Agent Handoff"
 scenario: S03
 books: [B10, B12, B32]
+cues: ["handoff template", "session summary", "context handover"]
 status: untested
 ---
 

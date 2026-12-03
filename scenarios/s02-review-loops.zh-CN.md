@@ -4,6 +4,7 @@ kind: scenario
 title: "改了很多轮还收不了尾"
 playbook: P04
 books: [B38, B07]
+cues: ["改不完", "改了好多轮", "总有新意见", "什么时候算够好", "越改越多", "一直在返工", "收不了尾"]
 status: untested
 lang: zh-CN
 ---

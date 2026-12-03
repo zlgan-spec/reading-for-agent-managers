@@ -4,6 +4,7 @@ kind: scenario
 title: "Many rounds of revision and it still is not finished"
 playbook: P04
 books: [B38, B07]
+cues: ["it never ends", "endless revisions", "one more round", "when is it good enough", "I keep finding things to fix", "the reviewer keeps flagging things", "I can't ship it"]
 status: untested
 ---
 

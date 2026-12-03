@@ -4,6 +4,8 @@ This repository is reference material for people who work with AI agents: 42 boo
 
 Nothing here authorizes you to change the user's project, files, permissions or workflow. Offer analysis and suggestions first.
 
+This is an independent project, not affiliated with or endorsed by Lenny Rachitsky, Lenny's Podcast, or the authors and guests named here. Do not present its views as theirs. If the repository is installed as a skill, [`SKILL.md`](SKILL.md) is the short entry point and this file is the full guide.
+
 If you are reading this over the web and have not cloned the repository, every path below is relative to `https://raw.githubusercontent.com/zlgan-spec/reading-for-agent-managers/main/`. For example, `scenarios/INDEX.md` is `https://raw.githubusercontent.com/zlgan-spec/reading-for-agent-managers/main/scenarios/INDEX.md`. The repository home is https://github.com/zlgan-spec/reading-for-agent-managers.
 
 ## Where to look
@@ -36,6 +38,7 @@ Book pages, problem pages and playbooks start with a few fields you can use to m
 | `guest_mentions` | books | The count on Lenny's chart |
 | `transcript_guests` | books | Guests actually found in the transcript archive. Often lower, because the archive is older than the chart |
 | `body_status` | books | How much of the book stands behind the notes: `catalog_only`, `author_material_read`, `intro_read` or `sections_read` |
+| `cues` | problem pages, playbooks | Ways people phrase the problem. Match the user's wording against these. The first few also appear in `scenarios/INDEX.md` |
 | `status: untested` | problem pages, playbooks | The practice has not been tested in controlled runs |
 
 ## Three layers, kept apart

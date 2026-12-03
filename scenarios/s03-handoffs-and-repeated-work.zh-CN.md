@@ -4,6 +4,7 @@ kind: scenario
 title: "换个会话就要从头讲一遍"
 playbook: P06
 books: [B10, B12, B32]
+cues: ["它全忘了", "每次都要从头讲", "又重新查了一遍", "把否掉的方案又提出来", "上下文丢了", "换个会话怎么接上", "怎么交接"]
 status: untested
 lang: zh-CN
 ---

@@ -4,6 +4,7 @@ kind: scenario
 title: "交出去的任务跑偏了"
 playbook: P01
 books: [B38, B04, B07, B06, B16]
+cues: ["跑偏了", "不是我要的", "答非所问", "它自己加戏", "没按我说的做", "老要我重新解释", "不知道怎么交代任务", "越做越多"]
 status: untested
 lang: zh-CN
 ---

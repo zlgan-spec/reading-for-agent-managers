@@ -18,7 +18,7 @@ import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SINGLE_LANGUAGE = {"AGENTS.md"}  # written for agents, English only
+SINGLE_LANGUAGE = {"AGENTS.md", "SKILL.md", "LICENSE-CONTENT.md"}  # agent-facing or legal, English only
 SINGLE_LANGUAGE_DIRS = {"evals"}  # test questions and recorded runs, English only
 LINK = re.compile(r"\]\(([^)\s]+)\)")
 

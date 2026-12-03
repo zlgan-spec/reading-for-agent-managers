@@ -4,6 +4,7 @@ kind: playbook
 title: "Permission Matrix"
 scenario: S05
 books: [B23, B38, B40]
+cues: ["授权规则", "哪些要先问我", "审批规则"]
 status: untested
 lang: zh-CN
 ---

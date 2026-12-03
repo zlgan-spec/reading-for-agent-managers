@@ -4,6 +4,7 @@ kind: playbook
 title: "Feedback Loop"
 scenario: S06
 books: [B32, B03, B28, B31, B12]
+cues: ["纠错机制", "经验沉淀", "给 agent 的规则文件"]
 status: untested
 lang: zh-CN
 ---

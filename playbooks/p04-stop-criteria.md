@@ -4,6 +4,7 @@ kind: playbook
 title: "Stop Criteria"
 scenario: S02
 books: [B38, B07]
+cues: ["when to stop revising", "good enough criteria", "how many review rounds"]
 status: untested
 ---
 

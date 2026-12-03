@@ -4,6 +4,7 @@ kind: scenario
 title: "The task I handed off went off course"
 playbook: P01
 books: [B38, B04, B07, B06, B16]
+cues: ["it went off-topic", "not what I asked for", "it did too much", "it ignored my instructions", "I keep re-explaining", "it missed the point", "how do I brief an agent", "scope creep"]
 status: untested
 ---
 

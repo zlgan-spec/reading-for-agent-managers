@@ -4,6 +4,7 @@ kind: playbook
 title: "Feedback Loop"
 scenario: S06
 books: [B32, B03, B28, B31, B12]
+cues: ["feedback loop", "lessons learned file", "rules file for the agent"]
 status: untested
 ---
 

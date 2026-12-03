@@ -4,6 +4,7 @@ kind: scenario
 title: "Should the agent decide, or ask me first"
 playbook: P02
 books: [B23, B38, B40]
+cues: ["it did it without asking", "it sent it without telling me", "it asks about everything", "how much should I let it decide", "what should it be allowed to do", "it deleted something", "it went ahead on its own"]
 status: untested
 ---
 

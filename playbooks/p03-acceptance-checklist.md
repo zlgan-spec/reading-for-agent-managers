@@ -4,6 +4,7 @@ kind: playbook
 title: "Acceptance Checklist"
 scenario: S07
 books: [B29, B34, B01, B04]
+cues: ["acceptance checklist", "definition of done", "how to review agent output"]
 status: untested
 ---
 

@@ -4,6 +4,7 @@ kind: scenario
 title: "It says done, but it is not"
 playbook: P03
 books: [B29, B34, B01, B04]
+cues: ["it says done but it isn't", "half of it fails my review", "I spend all day checking", "it's more work than doing it myself", "it cut corners", "it claimed success", "too many agents to review", "it faked it"]
 status: untested
 ---
 

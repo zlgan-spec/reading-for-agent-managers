@@ -4,6 +4,7 @@ kind: playbook
 title: "Task Brief"
 scenario: S01
 books: [B38, B04, B07, B06, B16]
+cues: ["任务说明模板", "怎么给 agent 交代任务", "任务书"]
 status: untested
 lang: zh-CN
 ---

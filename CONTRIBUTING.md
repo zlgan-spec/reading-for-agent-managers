@@ -42,4 +42,4 @@ Unauthorized full texts, scans, complete translations or paid material; data fro
 
 The original 42 stay complete and the mention counts do not change. To suggest a book outside the list, put it on the relevant problem page and say it is not one of the 42.
 
-Contributions are published under the repository's [MIT License](LICENSE). Please confirm you have the right to provide them. For third-party content, see [RIGHTS.md](RIGHTS.md).
+Contributions are published under the repository's terms: [CC BY 4.0](LICENSE-CONTENT.md) for writing and the [MIT License](LICENSE) for scripts. Please confirm you have the right to provide them. For third-party content, see [RIGHTS.md](RIGHTS.md).

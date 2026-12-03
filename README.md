@@ -9,7 +9,7 @@
 ![42 books](https://img.shields.io/badge/books-42-2f6feb?style=flat-square)
 ![7 problem pages](https://img.shields.io/badge/problem_pages-7-e36209?style=flat-square)
 ![English and Chinese](https://img.shields.io/badge/languages-English_·_中文-2da44e?style=flat-square)
-![MIT License](https://img.shields.io/badge/license-MIT-8b949e?style=flat-square)
+![CC BY 4.0 and MIT](https://img.shields.io/badge/license-CC_BY_4.0_·_MIT-8b949e?style=flat-square)
 
 **English** · [中文](README.zh-CN.md)
 
@@ -103,7 +103,7 @@ Each page covers how to tell the causes apart, what you can try, and which sourc
 
 ## 🤖 Use it with your AI
 
-Three ways, from light to heavy.
+Four ways, from light to heavy.
 
 **1. Ask once.** The block at the top of this page.
 
@@ -120,7 +120,15 @@ In the situations below, first read https://raw.githubusercontent.com/zlgan-spec
 - Several models agree, and I still cannot tell if it is right
 ```
 
-**3. Browse it yourself.** Start from the themes or the problem list above.
+**3. Install it as a skill.** If your coding agent supports skills, clone the repository into its skills folder. It then picks the right page on its own when you describe one of these problems:
+
+```sh
+git clone https://github.com/zlgan-spec/reading-for-agent-managers.git ~/.claude/skills/reading-for-agent-managers
+```
+
+That path is for Claude Code. Codex reads `~/.agents/skills`. For other agents, check where they look for skills. The entry point is [`SKILL.md`](SKILL.md).
+
+**4. Browse it yourself.** Start from the themes or the problem list above.
 
 If you have cloned the repository, replace the addresses in the two blocks with your local path.
 
@@ -143,7 +151,7 @@ So you can sort what you read. The parts about setting goals, dividing work, che
 
 Corrections, sources and counterexamples are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). How things were checked is in [SOURCE.md](SOURCE.md).
 
-No book's full text is here. Officially free editions are linked directly, and everything else links to legitimate sources. Rights in the books, translations and guest quotations belong to their owners; see [RIGHTS.md](RIGHTS.md). The repository's own writing is under the [MIT License](LICENSE). The map is editable in Excalidraw: [assets/overview.en.excalidraw](assets/overview.en.excalidraw).
+No book's full text is here. Officially free editions are linked directly, and everything else links to legitimate sources. Rights in the books, translations and guest quotations belong to their owners; see [RIGHTS.md](RIGHTS.md). The repository's own writing is under [CC BY 4.0](LICENSE-CONTENT.md), so you can reuse it with credit, and the scripts are under the [MIT License](LICENSE). This is an independent project. It is not affiliated with, sponsored by or endorsed by Lenny Rachitsky, Lenny's Podcast, or the authors, publishers and guests named here. Names and titles are used only to identify the works and who said what. The map is editable in Excalidraw: [assets/overview.en.excalidraw](assets/overview.en.excalidraw).
 
 <div align="center">
 

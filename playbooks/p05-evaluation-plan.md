@@ -4,6 +4,7 @@ kind: playbook
 title: "Evaluation Plan"
 scenario: S04
 books: [B30, B20, B35, B18, B39]
+cues: ["evaluation plan", "compare two prompts", "test whether a setup works"]
 status: untested
 ---
 

@@ -41,4 +41,4 @@
 
 原始的 42 本保持完整，提及次数不改。想推荐书单以外的书，放在对应问题页里，并注明不在原始 42 本之内。
 
-提交的内容按仓库的 [MIT 许可](LICENSE)发布，请确认你有权提供。第三方内容的权利见 [RIGHTS.md](RIGHTS.zh-CN.md)。
+提交的内容按仓库的许可发布：文字用 [CC BY 4.0](LICENSE-CONTENT.md)，脚本用 [MIT 许可](LICENSE)，请确认你有权提供。第三方内容的权利见 [RIGHTS.md](RIGHTS.zh-CN.md)。

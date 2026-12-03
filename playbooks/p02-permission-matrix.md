@@ -4,6 +4,7 @@ kind: playbook
 title: "Permission Matrix"
 scenario: S05
 books: [B23, B38, B40]
+cues: ["permission rules", "what can it do without asking", "approval rules"]
 status: untested
 ---
 

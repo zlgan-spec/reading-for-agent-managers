@@ -4,6 +4,7 @@ kind: scenario
 title: "同样的错误反复出现"
 playbook: P07
 books: [B32, B03, B28, B31, B12]
+cues: ["说了三遍了", "老犯同一个错", "每次都说好下次还犯", "它不长记性", "纠正了又忘", "怎么给 agent 反馈", "答应了又犯"]
 status: untested
 lang: zh-CN
 ---

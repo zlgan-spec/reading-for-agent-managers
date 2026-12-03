@@ -4,6 +4,7 @@ kind: playbook
 title: "Agent Handoff"
 scenario: S03
 books: [B10, B12, B32]
+cues: ["交接模板", "会话总结", "上下文交接"]
 status: untested
 lang: zh-CN
 ---

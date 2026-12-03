@@ -4,6 +4,7 @@ kind: playbook
 title: "Stop Criteria"
 scenario: S02
 books: [B38, B07]
+cues: ["什么时候停", "够好的标准", "改几轮"]
 status: untested
 lang: zh-CN
 ---

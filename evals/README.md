@@ -5,6 +5,8 @@ Test questions for this repository and records of real runs.
 - [`cases.md`](cases.md): twelve questions, each with the files a good run should open, what the answer must include, what it must cite, and what makes it fail.
 - `results-YYYY-MM-DD.md`: what happened when the cases were actually run on that date, with the model used, the files each run opened, and a pass, partial or fail for each case. A case that was not run is listed as not run.
 
+- `results-YYYY-MM-DD-comparison.md`: the same questions answered with and without the repository, judged blind, including the cases where the repository made the answer worse.
+
 These files are in English only.
 
 ## How to run

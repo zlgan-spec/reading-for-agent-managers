@@ -4,6 +4,7 @@ kind: playbook
 title: "Acceptance Checklist"
 scenario: S07
 books: [B29, B34, B01, B04]
+cues: ["验收清单", "怎么算做完", "怎么检查 agent 的产出"]
 status: untested
 lang: zh-CN
 ---

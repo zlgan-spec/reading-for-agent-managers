@@ -9,7 +9,7 @@
 ![42 本书](https://img.shields.io/badge/books-42-2f6feb?style=flat-square)
 ![7 个问题页](https://img.shields.io/badge/problem_pages-7-e36209?style=flat-square)
 ![中英双语](https://img.shields.io/badge/languages-English_·_中文-2da44e?style=flat-square)
-![MIT 许可](https://img.shields.io/badge/license-MIT-8b949e?style=flat-square)
+![CC BY 4.0 和 MIT](https://img.shields.io/badge/license-CC_BY_4.0_·_MIT-8b949e?style=flat-square)
 
 [English](README.md) · **中文**
 
@@ -103,7 +103,7 @@ AI agent 越来越能干，人的工作就越来越像带团队：把事情交�
 
 ## 🤖 让你的 AI 用上这个仓库
 
-三种用法，从轻到重。
+四种用法，从轻到重。
 
 **1. 问一次。** 就是页面开头那一段。
 
@@ -120,7 +120,15 @@ AI agent 越来越能干，人的工作就越来越像带团队：把事情交�
 - 几个模型都说对，但不知道到底对不对
 ```
 
-**3. 自己翻。** 从上面的主题或问题列表进去读。
+**3. 装成 skill。** 你的 coding agent 支持 skill 的话，把仓库克隆进它的 skills 目录。之后你一说到这几类问题，它会自己找到对应的页面：
+
+```sh
+git clone https://github.com/zlgan-spec/reading-for-agent-managers.git ~/.claude/skills/reading-for-agent-managers
+```
+
+上面是 Claude Code 的路径；Codex 读的是 `~/.agents/skills`；其他 agent 看它们各自从哪里读 skill。入口文件是 [`SKILL.md`](SKILL.md)。
+
+**4. 自己翻。** 从上面的主题或问题列表进去读。
 
 如果你把仓库下载到了本地，把上面两段里的网址换成本地路径就行。
 
@@ -143,7 +151,7 @@ AI agent 越来越能干，人的工作就越来越像带团队：把事情交�
 
 欢迎纠错、补充来源和反例，看 [CONTRIBUTING.md](CONTRIBUTING.zh-CN.md)。核对方法在 [SOURCE.md](SOURCE.zh-CN.md)。
 
-这里不放任何书的全文。官方免费公开的版本直接给链接，其余给正版入口。书、译本和嘉宾原话的权利归各自的权利人，见 [RIGHTS.md](RIGHTS.zh-CN.md)。仓库自己写的内容按 [MIT 许可](LICENSE)使用。导览图可以在 Excalidraw 里编辑：[assets/overview.excalidraw](assets/overview.excalidraw)。
+这里不放任何书的全文。官方免费公开的版本直接给链接，其余给正版入口。书、译本和嘉宾原话的权利归各自的权利人，见 [RIGHTS.md](RIGHTS.zh-CN.md)。仓库自己写的文字按 [CC BY 4.0](LICENSE-CONTENT.md) 使用，注明出处就可以转载和改编；脚本按 [MIT 许可](LICENSE)使用。这是一个独立项目，和 Lenny Rachitsky、Lenny's Podcast，以及这里提到的作者、出版社、嘉宾都没有关联，也没有得到他们的赞助或认可。人名和书名只用来指明作品和发言的人。导览图可以在 Excalidraw 里编辑：[assets/overview.excalidraw](assets/overview.excalidraw)。
 
 <div align="center">
 

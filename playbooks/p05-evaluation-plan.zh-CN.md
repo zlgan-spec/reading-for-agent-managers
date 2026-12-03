@@ -4,6 +4,7 @@ kind: playbook
 title: "Evaluation Plan"
 scenario: S04
 books: [B30, B20, B35, B18, B39]
+cues: ["评估计划", "比较两个提示词", "怎么判断这套做法行不行"]
 status: untested
 lang: zh-CN
 ---

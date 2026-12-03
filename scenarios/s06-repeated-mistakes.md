@@ -4,6 +4,7 @@ kind: scenario
 title: "The same mistake keeps coming back"
 playbook: P07
 books: [B32, B03, B28, B31, B12]
+cues: ["I told it three times", "it keeps making the same mistake", "it says it will fix it and doesn't", "it doesn't learn", "it forgets my corrections", "how do I give an agent feedback", "it promised and did it again"]
 status: untested
 ---
 

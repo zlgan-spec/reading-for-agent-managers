@@ -4,6 +4,7 @@ kind: scenario
 title: "A new session means explaining everything again"
 playbook: P06
 books: [B10, B12, B32]
+cues: ["it forgot everything", "starting from scratch every session", "it redid the research", "it brought back an idea we rejected", "lost context", "how do I hand over between sessions", "the context ran out"]
 status: untested
 ---
 

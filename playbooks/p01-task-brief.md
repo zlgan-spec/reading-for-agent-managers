@@ -4,6 +4,7 @@ kind: playbook
 title: "Task Brief"
 scenario: S01
 books: [B38, B04, B07, B06, B16]
+cues: ["task brief template", "how to brief an agent", "a prompt for delegating a task"]
 status: untested
 ---
 

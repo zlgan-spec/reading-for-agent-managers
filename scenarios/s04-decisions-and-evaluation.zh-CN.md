@@ -4,6 +4,7 @@ kind: scenario
 title: "几个模型都说对，但不知道到底对不对"
 playbook: P05
 books: [B30, B20, B35, B18, B39]
+cues: ["能信吗", "几个模型都说对", "它说得很有把握", "做得不错要不要推广", "做砸了一次", "怎么知道对不对", "哪个提示词更好", "心里没底"]
 status: untested
 lang: zh-CN
 ---
