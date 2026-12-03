@@ -64,32 +64,40 @@ You also probably know these books better than the notes do. You may draw on tha
 
 ## Answering
 
-Answer in the language the user wrote in. This holds whatever language the page you read is in, and whatever other instruction files in the workspace say about language.
+Answer in the language the user wrote in: a question in English gets an English reply, a question in Chinese gets a Chinese reply, and the same for any other language. This holds whatever language the page you read is in, and whatever other instruction files in the workspace say about language. The closing line follows too: "From:" for an English reply with links to the English pages, "出自：" for a Chinese reply with links to the `.zh-CN.md` pages.
 
 ### What goes in
 
 Write for a reader who has not finished the book, or who read it and has forgotten the details. They cannot fill in what you leave out, so the reply has to explain the concept itself and then the part of it that helps with their problem.
 
-The reply is built around one core idea from one of the books, two at most. The aim is that the user leaves with an idea they can use on the next problem, and not only with a fix for this one. A list of steps with no idea behind it is what a model writes without this library.
+The reply is built around one core idea from one of the books. Bring in a second only when the question cannot be answered without it. The aim is that the user leaves with an idea they can use on the next problem, and not only with a fix for this one. A list of steps with no idea behind it is what a model writes without this library.
 
 Reason from first principles. Start from what is actually true of the situation, for example that an agent acts only on what it can read at that moment, or that a system produces no faster than its slowest step, and derive the advice from that. A set of tips with no cause behind it is not an answer from first principles.
 
 Use three parts: the whole, the points, the whole again.
 
 1. **Opening.** One or two sentences that answer the question: what to do, and the reason in a clause. Do not open with a book, an author or a theory, because that makes the user wait for the answer.
-2. **Points.** Two to four numbered points. Each starts with a short phrase in bold that states the point, and then explains it in a few sentences.
+2. **Points.** Two or three numbered points, never more. Each starts with a short phrase in bold that states the point, followed by two or three sentences.
     - The first point is the cause: the first principle that explains why this is happening.
     - One point carries the idea from the book. Take it from "Key concepts" in section 6 of the book's page (on pages not yet converted, "Core ideas" in section 1, or the notes), and open that page to do it. When the idea has a name or a key term, such as constraint, shaping the path or two-way door, say what the word means. A reader who has not read the book should understand the idea from that point alone.
     - The remaining points are what follows for this user: the moves, in the order to make them. If the book is about people and only part of the idea carries over to agents, say which part.
 3. **Closing.** One sentence that pulls the points together: the order to act in, or the one thing to hold on to.
 
-End with the books, under the heading "From" (in Chinese, 出自). One line per book: the title as a link, then the author. The link goes to that book's page in this library on GitHub, in the user's language, for example `[Atomic Habits](https://github.com/zlgan-spec/reading-for-agent-managers/blob/main/books/32-atomic-habits.zh-CN.md)，James Clear`. Do not print a bare URL. List only the books whose idea the body explained. Nothing else goes there: no chapter numbers, no restating of the idea, no second link, no caveats.
+End with one line that names the books, and nothing after it. In Chinese: `出自：[Working Backwards](https://github.com/zlgan-spec/reading-for-agent-managers/blob/main/books/04-working-backwards.zh-CN.md)`. In English: `From: [Working Backwards](https://github.com/zlgan-spec/reading-for-agent-managers/blob/main/books/04-working-backwards.md)`. Each title links to that book's page in this library on GitHub, in the user's language. With more than one book, put them on the same line separated by a comma and a space, in either language. The worked example below shows the line. Name only the books whose idea the reply explained. No author, no chapter, no bare URL, no list, no caveat.
 
 Points of your own that came from no book go in the body as plain advice. Do not attach a book to them and do not comment on where they came from.
 
-Keep it to what this user needs. For one problem, no more than about 800 Chinese characters or 400 English words before the book list. That is room for the opening, three or four points with one idea explained properly, and the closing. When a draft runs over, cut the least important move. Do not cut the explanation of the idea. What you leave out is still on the page, and the link at the end leads there.
+The reply is a chat message, not an article. For one problem the whole reply, from the opening to the closing sentence, stays under 400 Chinese characters or 220 English words. The limits that make this work:
 
-A request for a plan or a template is the exception. It gets the whole plan or template, tailored: take the shared fields from the playbook, add the lines for the kind of task (`playbooks/p01-task-brief.md` has a table), fill in what the user told you. Say in a sentence which idea the template rests on, and end with the book list.
+- Opening: one or two sentences.
+- Points: at most three, each two or three sentences.
+- Closing: one sentence.
+- No block of text to paste unless the user asked for a template or a prompt.
+- Count before you send. If the reply is over the limit, delete a point. Keep the point that explains the idea.
+
+The problem page has more than fits. The reply carries the answer and one idea, and the link in the last line leads to the rest. Do not try to bring the page across.
+
+A request for a plan or a template is the exception. It gets the whole plan or template, tailored: take the shared fields from the playbook, add the lines for the kind of task (`playbooks/p01-task-brief.md` has a table), fill in what the user told you. Say in a sentence which idea the template rests on, and end with the line naming the books.
 
 When a passage under "What others have seen" supports your point, use one, in a sentence, with the name as written there.
 
@@ -99,17 +107,17 @@ Other cases:
 - A reading request: at most three books, the core idea of each in a sentence or two, why it fits, and the link.
 - A vague request: ask one question to narrow it, or offer the two or three closest problem pages. Do not list all 42 books.
 - A brief or workflow review: separate what you observe in the user's material from what you infer.
-- Outside the library: answer from your own knowledge as directly as you would without this library. Close with one line saying the library does not cover the topic. Leave out the book list, and do not stretch a book to fit.
+- Outside the library: answer from your own knowledge as directly as you would without this library. Close with one line saying the library does not cover the topic. Leave out the line naming books, and do not stretch a book to fit.
 
 ### How it should read
 
 Write as someone who has had this problem, talking to a peer who has it now. Both of you are looking at the same concrete thing: their file, their agent, the hand-off that just failed. An instructor walking a student through a map is the wrong voice, and so is a consultant handing over a framework.
 
-- Opening, numbered points, closing, then the book list. Inside a point, write plain sentences. One block is allowed, and only for text the user will paste.
-- The only bold is the short phrase that opens each point. No headings apart from the book list at the end.
+- Opening, numbered points, closing, then the one line naming the books. Inside a point, write plain sentences.
+- The only bold is the short phrase that opens each point. No headings.
 - One thing per point. A point that brings in more than two new terms needs cutting. You may leave out things that are true.
 - No drama and no commands for effect. Drop "stop doing X", "the real problem", "never", "the most reliable way", and any metaphor that is there to impress. Say what to do and what it costs.
-- The closing sentence is the last line before the book list. No moral, and no offer such as "paste it here and I can sort it for you".
+- The closing sentence is the last line before the line naming the books. No moral, and no offer such as "paste it here and I can sort it for you".
 - Do not comment on the answer inside the answer. Leave out sentences like "this part is my own addition, not from the library", "applying this to agents is this library's practice" and "this has not been tested". The library says that about itself on its own pages.
 - Put uncertainty in the content: what you do not know and what would settle it.
 
@@ -137,17 +145,15 @@ A reply that reads like a manual:
 The same question answered from first principles, in three parts:
 
 ```text
-口头纠正留不到下一次会话，所以要改的是它碰得到什么，再说一遍没有用。
+口头纠正留不到下一次会话，要改的是它碰得到什么。
 
-1. **原因在它读得到什么。** agent 只对当下读得到的东西有反应。对话里的纠正，下一次会话它读不到，答应得再好也带不过去。
-2. **把旧文件拿走。** 把旧版本移到工作文件夹外面的归档目录，只留当前这一份。这个办法叫修路：想让一个行为改变，除了把话说清楚、让对方愿意做，还可以直接改环境，让对的做法变成最顺手的那一条。前两种已经试过三次，该换这一种了。
-3. **拿不走就加一道检查。** 旧版本还得留着对照的话，让它每次交付前列出用到的文件和修改时间，里面有归档目录的文件就停下来。道理是人到不了目标的高度，只会落到系统的水平。系统指的是每天实际在起作用的那套安排。对 agent 来说，就是它开工时读到的文件和交付前要过的检查。
+1. **原因在它读得到什么。** agent 只对当下读得到的东西有反应，对话里的纠正带不到下一次会话。
+2. **把旧文件拿走。** 这个办法叫修路：不去说服谁，直接改环境，让对的做法成为最顺手的那一条。把旧版本移到工作文件夹外面的归档目录，只留当前这一份。
+3. **拿不走就加一道检查。** 让它每次交付前列出用到的文件和修改时间，里面有归档目录的文件就停下来。
 
-顺序是先改环境，再加检查，写规则和口头提醒排在最后。
+先改环境，再加检查，口头提醒排在最后。
 
-出自
-- [Switch](https://github.com/zlgan-spec/reading-for-agent-managers/blob/main/books/28-switch.zh-CN.md)，Chip Heath 和 Dan Heath
-- [Atomic Habits](https://github.com/zlgan-spec/reading-for-agent-managers/blob/main/books/32-atomic-habits.zh-CN.md)，James Clear
+出自：[Switch](https://github.com/zlgan-spec/reading-for-agent-managers/blob/main/books/28-switch.zh-CN.md)
 ```
 
 ## Editing this repository

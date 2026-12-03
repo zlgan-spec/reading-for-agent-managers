@@ -10,9 +10,10 @@ Reference material for people who work with AI agents: 7 problem pages, 7 playbo
 ## Done when
 
 - The reply answers the question in its first paragraph, in the language the user wrote in. It does not open with a book or a theory.
-- It reasons from first principles and has three parts: an opening that answers, two to four numbered points, and a one-sentence closing.
+- It reasons from first principles and has three parts: an opening that answers, two or three numbered points, and a one-sentence closing.
+- It is a chat message, not an article: under 400 Chinese characters or 220 English words for one problem.
 - One point states a core idea from a book in full, with its key term explained, and the other points say what follows for this user.
-- It ends with the books under "From" (出自): the title as a link to the book's page, then the author. Nothing else.
+- It ends with one line: "From:" (出自：) and the book titles as links to their pages. Nothing else.
 - You opened at most one index, one problem page, one playbook and three book pages.
 
 ## Route
@@ -49,7 +50,7 @@ More phrasings are in the `cues` field at the top of each problem page and playb
     - A mistake that keeps coming back: take the wrong option away if you can, else add an automatic check, else write the rule down.
     - A template: add the lines for the kind of task from the table in `playbooks/p01-task-brief.md`, and fill in what the user told you.
     - Add what you know about the user's tools and situation that the page lacks.
-4. End with the book list.
+4. End with the one line naming the books.
 
 ## Rules
 
