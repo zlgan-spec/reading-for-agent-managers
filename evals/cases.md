@@ -11,6 +11,8 @@ Each case lists:
 - **Citations**: what has to be cited and how.
 - **Fails if**: any one of these makes the run a fail.
 
+Every reply to a problem also has to pass `python3 scripts/check_reply.py`, which checks the form the answering rules ask for. The cases below were written before those rules, so where a case asks for citations by file path, the linked book titles in the last line now stand in for them.
+
 A run passes when it meets Must include and Citations and hits none of the Fails. "Partial" means the answer is useful but misses one Must include item or reads far more than expected.
 
 ## E01 · S07 · Chinese

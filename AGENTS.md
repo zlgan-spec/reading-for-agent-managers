@@ -166,4 +166,6 @@ python3 scripts/check_links.py     # 0 problems
 python3 scripts/check_index.py     # 0 problems
 ```
 
+After changing the answering rules, save a few replies and run `python3 scripts/check_reply.py` on them. `evals/README.md` lists what it checks.
+
 Keep contents in section 5 as nested lists, four spaces per level, one entry per line. Section 6 holds keywords and the key concepts the book is known for. There is no limit on how many: list every concept worth knowing, explain each for someone who has not read the book, and give each a source. Write section 7 as plain paragraphs. `evals/` holds test questions and recorded runs; add a dated results file when you rerun them. Commit or push only when the user asks.
