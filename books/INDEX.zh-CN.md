@@ -13,7 +13,7 @@
 | 1 | 11 | [High Output Management](01-high-output-management.zh-CN.md)<br>Andrew S. Grove | 格鲁夫给经理人的第一课 | 管理 | 产出导向、管理杠杆、与任务相关的反馈 | 导言或样章 |
 | 2 | 10 | [The Hard Thing About Hard Things](02-the-hard-thing-about-hard-things.zh-CN.md)<br>Ben Horowitz | 创业维艰 | 创业 | 挣扎是常态、向痛处跑、难的是那种感觉 | 目录和公开资料 |
 | 3 | 10 | [Radical Candor](03-radical-candor.zh-CN.md)<br>Kim Scott | 绝对坦率 | 管理 | 真心关心且直接指出、毁掉人的同理心、先征求批评 | 目录和公开资料 |
-| 4 | 9 | [Working Backwards](04-working-backwards.zh-CN.md)<br>Colin Bryar & Bill Carr | 亚马逊逆向工作法 | 创业 | 从结果倒推、PR/FAQ、投入指标、single-threaded leader | 作者公开材料 |
+| 4 | 9 | [Working Backwards](04-working-backwards.zh-CN.md)<br>Colin Bryar & Bill Carr | 亚马逊逆向工作法 | 创业 | 机制、Bar Raiser、single-threaded leader、六页纸叙述文、PR/FAQ、投入指标、飞轮、双向门 | 作者公开材料 |
 | 5 | 8 | [Crossing the Chasm](05-crossing-the-chasm.zh-CN.md)<br>Geoffrey A. Moore | 跨越鸿沟 | 产品 | 早期采用者与更广的用户、电梯演讲、beachhead | 目录和公开资料 |
 | 6 | 8 | [Inspired](06-inspired.zh-CN.md)<br>Marty Cagan | 启示录 | 产品 | 有价值、可用、可行、可持续；功能团队与被赋权的产品团队、discovery vs. delivery | 目录和公开资料 |
 | 7 | 7 | [Good Strategy Bad Strategy](07-good-strategy-bad-strategy.zh-CN.md)<br>Richard Rumelt | 好战略，坏战略 | 战略 | 内核、坏策略、战略不是定目标 | 导言或样章 |

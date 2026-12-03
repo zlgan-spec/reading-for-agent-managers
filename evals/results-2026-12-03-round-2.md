@@ -104,9 +104,17 @@ Average scores on H07 to H12, with / without:
 
 So the repository earns its place for questions that need what it holds (who recommended a book and what they said, what people running agents reported, which claims were checked) and for the seven problems it was written for. For a general how-to question about agents, a current model is about as good without it.
 
-## Changed after this run, not retested
+## Changed later the same day, not judged
 
-`AGENTS.md` now asks for citations the user can open (a link, once, at the end) in place of a file path after every point. This responds to the Opus judge's comment and has not been run.
+After the runs above, the answering rules in `AGENTS.md` were rewritten several times on the owner's review of sample replies, and none of the later versions has been through blind judging. The replies recorded above no longer show what the repository produces.
+
+- A reply now reasons from first principles and has three parts: an opening that answers the question, two to four numbered points, and a one-sentence closing. One point explains a core idea from a book for a reader who has not read it.
+- It ends with the books it drew on, each title linked to its page here. File paths, chapter numbers and caveats are gone from the reply.
+- Rules on voice were added, with one question answered both ways as an example.
+- Four book pages gained fuller ideas with sources: key concepts on Working Backwards, and core ideas on Switch, The Goal and Atomic Habits. The limit of five notes per book was removed. The other 38 pages are unchanged.
+- The "Get the book" line was checked on all 42 pages and changed on 20, to an author's or publisher's page where one could be opened.
+
+Each change was looked at on two to five reruns of single questions, read by the owner. That is a check of form. It says nothing about whether the new replies are better than a model answering alone.
 
 ## Limits
 

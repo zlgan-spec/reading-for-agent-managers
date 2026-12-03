@@ -13,7 +13,7 @@ To pick by theme, see [the groups on the home page](../README.md#-find-a-book-by
 | 1 | 11 | [High Output Management](01-high-output-management.md)<br>Andrew S. Grove | 格鲁夫给经理人的第一课 | Management | output-oriented approach, managerial leverage, task-relevant feedback | Introduction or sample |
 | 2 | 10 | [The Hard Thing About Hard Things](02-the-hard-thing-about-hard-things.md)<br>Ben Horowitz | 创业维艰 | Startup | the struggle is normal, run toward the pain, the hard part is the feeling | Contents and public material |
 | 3 | 10 | [Radical Candor](03-radical-candor.md)<br>Kim Scott | 绝对坦率 | Management | care personally and challenge directly, ruinous empathy, solicit criticism first | Contents and public material |
-| 4 | 9 | [Working Backwards](04-working-backwards.md)<br>Colin Bryar & Bill Carr | 亚马逊逆向工作法 | Startup | Working Backwards, PR/FAQ, input metrics, single-threaded leader | Author's public material |
+| 4 | 9 | [Working Backwards](04-working-backwards.md)<br>Colin Bryar & Bill Carr | 亚马逊逆向工作法 | Startup | mechanisms, Bar Raiser, single-threaded leader, six-page narrative, PR/FAQ, input metrics, flywheel, two-way doors | Author's public material |
 | 5 | 8 | [Crossing the Chasm](05-crossing-the-chasm.md)<br>Geoffrey A. Moore | 跨越鸿沟 | Product | early adopters versus a broad audience, elevator pitch, beachhead | Contents and public material |
 | 6 | 8 | [Inspired](06-inspired.md)<br>Marty Cagan | 启示录 | Product | valuable, usable, feasible, viable; feature team versus empowered product team, discovery vs. delivery | Contents and public material |
 | 7 | 7 | [Good Strategy Bad Strategy](07-good-strategy-bad-strategy.md)<br>Richard Rumelt | 好战略，坏战略 | Strategy | the kernel, bad strategy, strategy is not goal setting | Introduction or sample |

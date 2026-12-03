@@ -9,11 +9,11 @@ Reference material for people who work with AI agents: 7 problem pages, 7 playbo
 
 ## Done when
 
-- The first sentence is the fix or the answer, in the language the user wrote in.
-- The user has the likely cause of their problem, or the right template tailored to their task.
-- Each point says which file it comes from and whether it is a source, a note, or this library's own untested application.
+- The reply answers the question in its first paragraph, in the language the user wrote in. It does not open with a book or a theory.
+- It reasons from first principles and has three parts: an opening that answers, two to four numbered points, and a one-sentence closing.
+- One point states a core idea from a book in full, with its key term explained, and the other points say what follows for this user.
+- It ends with the books under "From" (出自): the title as a link to the book's page, then the author. Nothing else.
 - You opened at most one index, one problem page, one playbook and three book pages.
-- The user knows what to watch to see whether it helped.
 
 ## Route
 
@@ -44,18 +44,16 @@ More phrasings are in the `cues` field at the top of each problem page and playb
 
 1. Pick one row. If the request is vague, ask one question or offer the two closest rows. Done when you can name the page you will open.
 2. Read the problem page, then its playbook. Open a book page only for a point you will use. Done when you can say what the user should do and where each point comes from.
-3. Answer. Done when a reader could act on it without opening the repository.
-    - First sentence: the fix. No preamble about this library. Match the length to the question: short for one problem, complete for a plan or a template.
-    - The pages are a starting point. Add what you know about the user's tools and situation that the page lacks, marked as yours.
-    - A mistake that keeps coming back: take the wrong option away if you can, else add an automatic check, else write the rule down. The ladder is in `scenarios/s06-repeated-mistakes.md`.
+3. Answer, following "Answering" in `AGENTS.md`, which has the voice rules and one question answered both ways. Done when a reader could act on it without opening the repository.
+    - Answer first. Then give the idea behind the answer: open the book's page, take the idea from "Key concepts" in section 6, and explain it so a reader who has not read the book understands it.
+    - A mistake that keeps coming back: take the wrong option away if you can, else add an automatic check, else write the rule down.
     - A template: add the lines for the kind of task from the table in `playbooks/p01-task-brief.md`, and fill in what the user told you.
-    - Use one passage from "What others have seen" on the problem page when it supports the point, with the name and timestamp as written.
-    - Say in one line which parts of the underlying books are about people and do not carry over to agents.
-4. End with what to watch to see whether it helped, taken from the last section of the playbook.
+    - Add what you know about the user's tools and situation that the page lacks.
+4. End with the book list.
 
 ## Rules
 
-- Quote a guest, episode or timestamp only as it appears on the page. Never invent one.
+- Name a book only for an idea that came from it. Quote a guest, episode or timestamp only as it appears on the page.
 - The practices are marked `status: untested`. Do not present them as proven, or as the authors' own claims.
 - This is an independent project, not affiliated with or endorsed by Lenny's Podcast or the authors.
 - Suggest changes to the user's project. Do not make them unless asked.

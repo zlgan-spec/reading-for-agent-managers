@@ -16,7 +16,7 @@ checked: 2026-12-02
 
 Ben Horowitz · Startup · 10 guest mentions · Chinese edition: 《创业维艰》
 
-Get the book: [English edition, Open Library](https://openlibrary.org/books/OL25444822M) · [Chinese edition, Douban](https://book.douban.com/subject/26306686/)
+Get the book: [English edition, the author's firm, a16z](https://a16z.com/books/the-hard-thing-about-hard-things/) · [Chinese edition, Douban](https://book.douban.com/subject/26306686/)
 
 ## 1. Overview
 

@@ -10,7 +10,7 @@ scenarios: [S05]
 checked: 2026-12-02
 lang: zh-CN
 source: 40-the-power-broker.md
-source_sha256: 012a2f83252bcdaa4c9a59e6ea36a959e6214ca53c910ecd096578c51b945e42
+source_sha256: 179e67df1e5b0b69d6670d54308661267d4ace8ca0585e2adacad8691be766a4
 ---
 
 # The Power Broker
@@ -18,6 +18,8 @@ source_sha256: 012a2f83252bcdaa4c9a59e6ea36a959e6214ca53c910ecd096578c51b945e42
 [English](40-the-power-broker.md) · **中文**
 
 Robert A. Caro · 传记 · 4 位嘉宾提及
+
+读这本书：[英文版，Penguin Random House 出版社](https://www.penguinrandomhouse.com/books/22872/the-power-broker-by-robert-a-caro/9780394720241/)
 
 ## 1. 概览
 

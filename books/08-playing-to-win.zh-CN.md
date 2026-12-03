@@ -10,7 +10,7 @@ scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 08-playing-to-win.md
-source_sha256: 7a32cece15cc7e8ab8b1c00c647cd0f3a2b3821a5ce1c40d45266ce84a02792b
+source_sha256: 8f0fbd676ab4151f05aaff01d7c6c2b67bedf8c0edf2b29f9bbc797550eff0c0
 ---
 
 # Playing to Win
@@ -19,7 +19,7 @@ source_sha256: 7a32cece15cc7e8ab8b1c00c647cd0f3a2b3821a5ce1c40d45266ce84a02792b
 
 A.G. Lafley & Roger L. Martin · 战略 · 7 位嘉宾提及 · 中文版：《宝洁制胜战略》
 
-读这本书：[中文版，豆瓣](https://book.douban.com/subject/26578034/) · [英文版，Open Library](https://openlibrary.org/books/OL27143899M)
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/26578034/) · [英文版，作者网站](https://rogerlmartin.com/lets-read/playing-to-win)
 
 ## 1. 概览
 

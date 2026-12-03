@@ -7,10 +7,10 @@ guest_mentions: 5
 transcript_guests: 4
 body_status: catalog_only
 scenarios: [S06]
-checked: 2026-12-02
+checked: 2026-12-03
 lang: zh-CN
 source: 28-switch.md
-source_sha256: f26249f9822ea5c535ad919b76c1075b99d54dba6486f4a6effab77677af6915
+source_sha256: c7e496d172f67366ba285769a1b35af8b11547e32a3a14eaa2cd1e90e1ba8189
 ---
 
 # Switch
@@ -19,7 +19,7 @@ source_sha256: f26249f9822ea5c535ad919b76c1075b99d54dba6486f4a6effab77677af6915
 
 Chip Heath & Dan Heath · 管理 · 5 位嘉宾提及 · 中文版：《瞬变》
 
-读这本书：[中文版，豆瓣](https://book.douban.com/subject/25828158/) · [英文版，Open Library](https://openlibrary.org/books/OL24234233M)
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/25828158/) · [英文版，作者网站](https://heathbrothers.com/books/switch/)
 
 ## 1. 概览
 
@@ -28,6 +28,21 @@ Chip Heath & Dan Heath · 管理 · 5 位嘉宾提及 · 中文版：《瞬变�
 写给需要让团队或组织改变的领导者。
 
 本页依据：目录、关于这本书的公开资料、嘉宾逐字稿。
+
+### 核心观点
+
+1. **改变难，是因为脑子里有两个部分在往不同方向拉。** 理性的一面和情感的一面在争控制权。一个想改，另一个舍不得现在的习惯。两边都照顾到，改变才成。
+    - 书里的位置：第 1 章。出处：[作者网站上这本书的页面](https://heathbrothers.com/books/switch/)。作者网站，2026-12-03 页面上找到了。
+    - 用到 agent 上：这一条讲的是人。agent 没有需要去打动的情感那一面。
+2. **三个着力点：骑象人、大象、路。** 给骑象人指方向，把该做什么说清楚：找亮点、把关键动作写成脚本、指明终点。打动大象，也就是情感那一面：找到感觉、把改变缩小、让人成长。修路，把环境改到对的做法更容易：调整环境、养成习惯、带动群体。
+    - 书里的位置：第 2 到第 10 章。出处：章名见第 5 节目录。三分法按 [Shishir Mehrotra 在 Lenny's Podcast 里的讲法，00:42:24 起](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/shishir-mehrotra/transcript.md)，逐字稿里找到了。哪几章归哪一类，来自对这本书的一般了解，没有对照原文核对。
+    - 用到 agent 上：骑象人和路这两部分成立。把关键动作写成脚本，就是写任务说明。修路，就是把文件、工具和检查安排好，让对的做法最顺手。讲大象的几章是人的事。
+3. **看上去是人的问题，往往是环境的问题。** 第 1 章讲关于改变的三个意外。另外两个是：看上去是抗拒，往往是没说清楚；看上去是懒，往往是累了。
+    - 书里的位置：第 1 章 Three Surprises About Change。出处：章名见目录。这三句话来自对这本书的一般了解，没有对照原文核对。作者网站的页面上有第 1 章的链接。
+    - 马上读原文：[第 1 章，在作者网站上](https://heathbrothers.com/member-content/switch-chapter-one/)，英文。链接来自作者网站的页面；2026-12-03 用脚本没能打开，可能要登录。
+    - 用到 agent 上：前两条直接成立。agent 老做错，先看交给它的东西和说明清不清楚，再去怪模型。第三条讲的是人。
+
+“用到 agent 上”是本仓库的看法，没有做过测试。
 
 ## 2. 为什么读
 

@@ -10,7 +10,7 @@ scenarios: [S04]
 checked: 2026-12-02
 lang: zh-CN
 source: 35-influence.md
-source_sha256: ab9572b5be68e8fd40c7cfa683a58342eae6518539632135d63d6c8895d161e0
+source_sha256: 695cd260065273ee892ae29caac7bfc718d42b0a06958481379ae6ad870d22b3
 ---
 
 # Influence
@@ -19,7 +19,7 @@ source_sha256: ab9572b5be68e8fd40c7cfa683a58342eae6518539632135d63d6c8895d161e0
 
 Robert B. Cialdini · 沟通 · 4 位嘉宾提及 · 中文版：《影响力》
 
-读这本书：[中文版，豆瓣](https://book.douban.com/subject/35637771/) · [英文版，Open Library](https://openlibrary.org/books/OL3179378M)
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/35637771/) · [英文版，作者网站](https://www.influenceatwork.com/books/)
 
 ## 1. 概览
 

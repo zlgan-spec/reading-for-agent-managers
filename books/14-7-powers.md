@@ -16,7 +16,7 @@ checked: 2026-12-02
 
 Hamilton Helmer · Strategy · 6 guest mentions · Chinese edition: 《战略7力》
 
-Get the book: [Chinese edition, Douban](https://book.douban.com/subject/36341883/)
+Get the book: [English edition, Open Library](https://openlibrary.org/works/OL20883142W) · [Chinese edition, Douban](https://book.douban.com/subject/36341883/)
 
 ## 1. Overview
 

@@ -16,7 +16,7 @@ checked: 2026-12-02
 
 A.G. Lafley & Roger L. Martin · Strategy · 7 guest mentions · Chinese edition: 《宝洁制胜战略》
 
-Get the book: [English edition, Open Library](https://openlibrary.org/books/OL27143899M) · [Chinese edition, Douban](https://book.douban.com/subject/26578034/)
+Get the book: [English edition, the author's site](https://rogerlmartin.com/lets-read/playing-to-win) · [Chinese edition, Douban](https://book.douban.com/subject/26578034/)
 
 ## 1. Overview
 

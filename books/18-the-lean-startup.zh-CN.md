@@ -10,7 +10,7 @@ scenarios: [S04]
 checked: 2026-12-02
 lang: zh-CN
 source: 18-the-lean-startup.md
-source_sha256: 5f5214ae26442c61b0156573e43599f27428a1ec95081edda2df311d023e1b31
+source_sha256: 77c8698b7be56c1806453e20e090248c6eadd9039a24e616890ed8b8d2e8c470
 ---
 
 # The Lean Startup
@@ -19,7 +19,7 @@ source_sha256: 5f5214ae26442c61b0156573e43599f27428a1ec95081edda2df311d023e1b31
 
 Eric Ries · 创业 · 6 位嘉宾提及 · 中文版：《精益创业》
 
-读这本书：[中文版，豆瓣](https://book.douban.com/subject/10945606/) · [英文版，Open Library](https://openlibrary.org/books/OL27876905M)
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/10945606/) · [英文版，本书官网](https://theleanstartup.com/book)
 
 ## 1. 概览
 

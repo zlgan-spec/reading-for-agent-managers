@@ -16,7 +16,7 @@ checked: 2026-12-02
 
 Eric Ries · Startup · 6 guest mentions · Chinese edition: 《精益创业》
 
-Get the book: [English edition, Open Library](https://openlibrary.org/books/OL27876905M) · [Chinese edition, Douban](https://book.douban.com/subject/10945606/)
+Get the book: [English edition, the book's official site](https://theleanstartup.com/book) · [Chinese edition, Douban](https://book.douban.com/subject/10945606/)
 
 ## 1. Overview
 

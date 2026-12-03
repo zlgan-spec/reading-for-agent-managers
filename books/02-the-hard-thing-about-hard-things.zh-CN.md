@@ -10,7 +10,7 @@ scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 02-the-hard-thing-about-hard-things.md
-source_sha256: 44fadcb0046e57a3e5afd2ee9e1e6631e28e1cbd10a448726548d675728af93f
+source_sha256: ee87c1e3d11c91286f62b87d0a1065820eec6531a531785d134f588943e819f5
 ---
 
 # The Hard Thing About Hard Things
@@ -19,7 +19,7 @@ source_sha256: 44fadcb0046e57a3e5afd2ee9e1e6631e28e1cbd10a448726548d675728af93f
 
 Ben Horowitz · 创业 · 10 位嘉宾提及 · 中文版：《创业维艰》
 
-读这本书：[中文版，豆瓣](https://book.douban.com/subject/26306686/) · [英文版，Open Library](https://openlibrary.org/books/OL25444822M)
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/26306686/) · [英文版，作者所在的 a16z 网站](https://a16z.com/books/the-hard-thing-about-hard-things/)
 
 ## 1. 概览
 

@@ -31,6 +31,8 @@ A correction can live in four places. They are listed from the one that holds be
 3. **Write the rule where every run starts.** That is the instructions file the agent reads first.
 4. **Say it again in the conversation.** This lasts until the session ends.
 
+Level 1 is what Switch calls shaping the path, and what Atomic Habits means by fixing the system: arrange things so the right move is the easy one. Levels 2 and 3 are the same idea with less force. Level 4 relies on memory, which an agent does not carry into the next session.
+
 Start at level 1 and move down only when the level above is not possible. Most people start at level 4, which is why the mistake comes back. The steps under "What you can do" below are levels 2 and 3.
 
 Take an agent that keeps using an old version of a file. Level 1: move the old versions into an archive folder outside its working folder, so there is only one file to find. Level 2: have it list the path and last-modified date of every file it used, and stop if any of them is in the archive. Level 3: write the full path of the current file into the instructions. Telling it a fourth time is level 4.

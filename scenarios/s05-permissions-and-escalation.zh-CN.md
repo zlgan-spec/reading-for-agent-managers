@@ -3,7 +3,7 @@ id: S05
 kind: scenario
 title: "该让 agent 自己定，还是先来问我"
 playbook: P02
-books: [B23, B38, B40]
+books: [B04, B23, B38, B40]
 cues: ["它没问我就做了", "擅自发出去了", "事事都来问我", "该放手到什么程度", "哪些能让它自己定", "它自己删了东西", "自作主张"]
 status: untested
 lang: zh-CN
@@ -27,6 +27,8 @@ agent 事事来问，你又变回了干活的人。全都放手让它定，它�
 4. 对外产生影响：发消息、发邮件、发布、购买、删除。
 
 前三种，授权了而且能恢复的，让它在范围内自己往前走。第四种收不回来，放在你看过之后。
+
+Amazon 给这种分法起了名字：双向门和单向门。双向门是发现错了还能退回来的决定，应该用很轻的流程快速定。单向门是做了就回不了头的决定，要慢、要仔细。常见的错是两种决定用同一套流程。这个概念的解释在 [Working Backwards](../books/04-working-backwards.zh-CN.md#常和这本书一起被提到的) 那一页。
 
 给 agent 一个全权负责的角色名解决不了这个问题。要看的是具体这件任务里，它有什么权限，做了会影响谁，错了能不能撤回。
 
@@ -86,6 +88,7 @@ High Growth Handbook 讲 CEO 怎么管自己的那一章，把委派看成两头
 |---|---|---|---|
 | 委派两头都会出错 | [High Growth Handbook](../books/23-high-growth-handbook.zh-CN.md)：[The role of the CEO: managing yourself](https://growth.eladgil.com/book/the-role-of-the-ceo/role-of-the-ceo-managing-yourself/) | 书的正文，官方免费版 | 页面上找到了，2026-12-02 |
 | 交出去之前先定边界 | [Shape Up](../books/38-shape-up.zh-CN.md)：[第 3 章 Set Boundaries](https://basecamp.com/shapeup/1.2-chapter-03) | 书的正文，官方免费版 | 页面上找到了，2026-12-02 |
+| 能反悔和不能反悔的决定，用不同的流程 | [Working Backwards](../books/04-working-backwards.zh-CN.md)：[Jeff Bezos 2016 年致股东信](https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders) | 致股东信。Amazon 的理念，没有确认书里是否展开 | 页面上找到了，2026-12-03 |
 | 权力更多落在结构里 | [The Power Broker](../books/40-the-power-broker.zh-CN.md)：书页上的笔记 | 书页上没有逐条写出处 | 这一轮没核对 |
 
 “可以怎么做”和模板里的内容，是本仓库把这些来源用到 agent 上的做法，不是原作者的说法，也没有做过对照测试。

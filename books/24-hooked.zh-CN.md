@@ -10,7 +10,7 @@ scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 24-hooked.md
-source_sha256: 39eb994f402d9441aebacfbabb17667894ae06e46cd3ea1920e57d983da1344d
+source_sha256: d0cf838798b816e75e62f01434af09ae7f2d9c0a2ed4cc6b01969e3a2ded60a0
 ---
 
 # Hooked
@@ -19,7 +19,7 @@ source_sha256: 39eb994f402d9441aebacfbabb17667894ae06e46cd3ea1920e57d983da1344d
 
 Nir Eyal · 产品 · 5 位嘉宾提及 · 中文版：《上瘾》
 
-读这本书：[中文版，豆瓣](https://book.douban.com/subject/27030507/) · [英文版，Open Library](https://openlibrary.org/books/OL27172184M)
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/27030507/) · [英文版，作者网站](https://www.nirandfar.com/hooked/)
 
 ## 1. 概览
 

@@ -10,7 +10,7 @@ scenarios: [S06]
 checked: 2026-12-02
 lang: zh-CN
 source: 03-radical-candor.md
-source_sha256: 02da9d7325b4d54df740c07f745c2042a0765e12e70a44eb395b9886db642cd1
+source_sha256: bccf7af40c0e9dc54754000ec813793cd6c4891388bbf48890643882a0e4f96d
 ---
 
 # Radical Candor
@@ -19,7 +19,7 @@ source_sha256: 02da9d7325b4d54df740c07f745c2042a0765e12e70a44eb395b9886db642cd1
 
 Kim Scott · 管理 · 10 位嘉宾提及 · 中文版：《绝对坦率》
 
-读这本书：[中文版，豆瓣](https://book.douban.com/subject/34442779/) · [英文版，Internet Archive](https://archive.org/details/radicalcandorbek0000scot)
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/34442779/) · [英文版，作者网站](https://www.radicalcandor.com/the-book/)
 
 ## 1. 概览
 

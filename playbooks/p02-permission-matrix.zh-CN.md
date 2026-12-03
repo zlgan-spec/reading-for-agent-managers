@@ -3,7 +3,7 @@ id: P02
 kind: playbook
 title: "Permission Matrix"
 scenario: S05
-books: [B23, B38, B40]
+books: [B04, B23, B38, B40]
 cues: ["授权规则", "哪些要先问我", "审批规则"]
 status: untested
 lang: zh-CN
@@ -51,6 +51,7 @@ lang: zh-CN
 
 ## 出自哪里
 
+- [Working Backwards](../books/04-working-backwards.zh-CN.md)：双向门和单向门。能反悔的决定用轻的流程，不能反悔的要仔细。
 - [High Growth Handbook](../books/23-high-growth-handbook.zh-CN.md) 讲 CEO 怎么管自己的那一章：委派两头都会出错。
 - [Shape Up](../books/38-shape-up.zh-CN.md) 第 3 章：先定边界。
 - [The Power Broker](../books/40-the-power-broker.zh-CN.md)：会发生什么，更多由结构决定，说出来的意图决定得少。

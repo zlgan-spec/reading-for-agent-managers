@@ -10,7 +10,7 @@ scenarios: [S03, S06]
 checked: 2026-12-02
 lang: zh-CN
 source: 12-the-design-of-everyday-things.md
-source_sha256: 15c2290f453f7561bfcdd9f77aa50dfa068629b83e9882a04cfb655ccf0e2062
+source_sha256: 5ac36f1274cb7635b464607a3a7d0196035038e975ac15995a821acef016cca4
 ---
 
 # The Design of Everyday Things
@@ -19,7 +19,7 @@ source_sha256: 15c2290f453f7561bfcdd9f77aa50dfa068629b83e9882a04cfb655ccf0e2062
 
 Don Norman · 设计 · 7 位嘉宾提及 · 中文版：《设计心理学1》
 
-读这本书：[中文版，豆瓣](https://book.douban.com/subject/26102860/)
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/26102860/) · [英文版，作者网站](https://jnd.org/books/the-design-of-everyday-things-revised-and-expanded-edition/)
 
 ## 1. 概览
 

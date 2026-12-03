@@ -16,7 +16,7 @@ checked: 2026-12-02
 
 Peter Thiel & Blake Masters · Startup · 4 guest mentions · Chinese edition: 《从0到1》
 
-Get the book: [English edition, Open Library](https://openlibrary.org/books/OL25648567M) · [Chinese edition, Douban](https://book.douban.com/subject/26297606/)
+Get the book: [English edition, Penguin Random House](https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/) · [Chinese edition, Douban](https://book.douban.com/subject/26297606/)
 
 ## 1. Overview
 

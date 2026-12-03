@@ -16,7 +16,7 @@ checked: 2026-12-02
 
 Clayton M. Christensen · Strategy · 7 guest mentions · Chinese edition: 《创新者的窘境》
 
-Get the book: [English edition, Open Library](https://openlibrary.org/books/OL973965M) · [Chinese edition, Douban](https://book.douban.com/subject/35148452/)
+Get the book: [English edition, Christensen Institute](https://www.christenseninstitute.org/books/the-innovators-dilemma/) · [Chinese edition, Douban](https://book.douban.com/subject/35148452/)
 
 ## 1. Overview
 

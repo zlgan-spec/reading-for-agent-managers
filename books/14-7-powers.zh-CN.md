@@ -10,7 +10,7 @@ scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 14-7-powers.md
-source_sha256: 92049cf0ae5b01afff9ab5d9422b466f70d14618b93bf6f397b6ca544d9f1424
+source_sha256: 69b601698ab8c4a9f5a21c8e91dbc1a348ce3ae9e02e72881b656dfa3c941dc3
 ---
 
 # 7 Powers
@@ -19,7 +19,7 @@ source_sha256: 92049cf0ae5b01afff9ab5d9422b466f70d14618b93bf6f397b6ca544d9f1424
 
 Hamilton Helmer · 战略 · 6 位嘉宾提及 · 中文版：《战略7力》
 
-读这本书：[中文版，豆瓣](https://book.douban.com/subject/36341883/)
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/36341883/) · [英文版，Open Library 书籍页](https://openlibrary.org/works/OL20883142W)
 
 ## 1. 概览
 

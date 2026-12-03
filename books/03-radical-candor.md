@@ -16,7 +16,7 @@ checked: 2026-12-02
 
 Kim Scott · Management · 10 guest mentions · Chinese edition: 《绝对坦率》
 
-Get the book: [English edition, Internet Archive](https://archive.org/details/radicalcandorbek0000scot) · [Chinese edition, Douban](https://book.douban.com/subject/34442779/)
+Get the book: [English edition, the author's site](https://www.radicalcandor.com/the-book/) · [Chinese edition, Douban](https://book.douban.com/subject/34442779/)
 
 ## 1. Overview
 

@@ -16,7 +16,7 @@ checked: 2026-12-02
 
 Richard Rumelt · Strategy · 7 guest mentions · Chinese edition: 《好战略，坏战略》
 
-Get the book: [Chinese edition, Douban](https://book.douban.com/subject/27593604/)
+Get the book: [English edition, Profile Books](https://profilebooks.com/work/good-strategy-bad-strategy/) · [Chinese edition, Douban](https://book.douban.com/subject/27593604/)
 
 ## 1. Overview
 

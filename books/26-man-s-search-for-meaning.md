@@ -16,7 +16,7 @@ checked: 2026-12-02
 
 Viktor E. Frankl · Biography · 5 guest mentions · Chinese edition: 《活出生命的意义》
 
-Get the book: [English edition, Open Library](https://openlibrary.org/books/OL58936271M) · [Chinese edition, Douban](https://book.douban.com/subject/26373271/)
+Get the book: [English edition, Beacon Press](https://www.beacon.org/Mans-Search-for-Meaning-P602.aspx) · [Chinese edition, Douban](https://book.douban.com/subject/26373271/)
 
 ## 1. Overview
 

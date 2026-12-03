@@ -10,7 +10,7 @@ scenarios: [S06]
 checked: 2026-12-02
 lang: zh-CN
 source: 31-thinking-in-systems.md
-source_sha256: 3021fc5e339d1f2db331fcffef0c104f26daeb04d4f6ef8369cf891e25980dba
+source_sha256: 6a3ec8c99c2b8a6155b5e8e32b7f74d09e9f94e0e8402a39a029f33f11cf873e
 ---
 
 # Thinking in Systems
@@ -19,7 +19,7 @@ source_sha256: 3021fc5e339d1f2db331fcffef0c104f26daeb04d4f6ef8369cf891e25980dba
 
 Donella H. Meadows · 思考 · 5 位嘉宾提及 · 中文版：《系统之美》
 
-读这本书：[中文版，豆瓣](https://book.douban.com/subject/36675575/) · [英文版，Open Library](https://openlibrary.org/books/OL27091993M)
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/36675575/) · [英文版，Donella Meadows Project](https://donellameadows.org/systems-thinking-book-sale/)
 
 ## 1. 概览
 

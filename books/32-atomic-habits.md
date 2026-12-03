@@ -7,7 +7,7 @@ guest_mentions: 4
 transcript_guests: 4
 body_status: sections_read
 scenarios: [S03, S06]
-checked: 2026-12-02
+checked: 2026-12-03
 ---
 
 # Atomic Habits
@@ -16,7 +16,7 @@ checked: 2026-12-02
 
 James Clear · Habit · 4 guest mentions · Chinese edition: 《掌控习惯》
 
-Get the book: [English edition, Open Library](https://openlibrary.org/books/OL27918581M) · [Chinese edition, Douban](https://book.douban.com/subject/36607425/)
+Get the book: [English edition, the author's site](https://jamesclear.com/atomic-habits) · [Chinese edition, Douban](https://book.douban.com/subject/36607425/)
 
 ## 1. Overview
 
@@ -25,6 +25,28 @@ Clear argues that small habits compound: get 1% better each day. Every habit run
 For anyone trying to build a habit or break one.
 
 Based on: the table of contents, the author's chapter 3 excerpt, and guest transcripts.
+
+### Core ideas
+
+The author names three core lessons in his own summary of the book, and one method that the rest of the book teaches.
+
+1. **Small habits make a big difference.** Getting 1 percent better is hard to notice on the day and adds up over a long run. What matters is which way the habits point.
+    - Where: chapter 1. Source: [James Clear's summary of the book](https://jamesclear.com/atomic-habits-summary), Lesson 1. Author's site, found on the page 2026-12-03.
+    - With agents: carries over to the small standing things an agent reads on every run. One corrected line in its instructions file is applied on every run after that.
+2. **Forget goals, focus on the system.** Goals are the results you want, and systems are the processes that lead to them. When a habit will not change, the problem is the system. People do not rise to the level of their goals; they fall to the level of their systems.
+    - Where: chapter 1. Source: the same page, Lesson 2. Found on the page 2026-12-03.
+    - Read it now: [the chapter 1 excerpt on goals and systems](https://jamesclear.com/goals-systems), free on the author's site.
+    - With agents: carries over, and more strongly than with people. For an agent the system is what it reads at the start, the tools it has, and the checks before hand-off. A goal stated in conversation is gone by the next session.
+3. **Build identity-based habits.** Lasting change starts from who you believe you are, and behavior follows.
+    - Where: chapter 2. Source: the same page, Lesson 3. Found on the page 2026-12-03.
+    - Read it now: [the author's article on identity-based habits](https://jamesclear.com/identity-based-habits), free on his site.
+    - With agents: this one is about people. A line such as "you are a careful reviewer" is not something an agent holds from one run to the next.
+4. **The Four Laws of Behavior Change.** To build a habit: make it obvious, make it attractive, make it easy, make it satisfying. To break one, turn each around: invisible, unattractive, difficult, unsatisfying.
+    - Where: chapter 3, then one part of the book per law. Source: the same page. Found on the page 2026-12-03.
+    - Read it now: [the chapter 3 excerpt](https://jamesclear.com/three-steps-habit-change), free on the author's site.
+    - With agents: the first and third laws carry over. Put what the agent should use where it cannot miss it, and make the right action the one that takes least effort. Their opposites are how a wrong option is taken away: make it invisible, make it difficult. The second and fourth laws are about craving and reward, which is about people.
+
+"With agents" is this repository's view, untested.
 
 ## 2. Why read it
 

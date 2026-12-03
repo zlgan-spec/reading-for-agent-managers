@@ -16,6 +16,8 @@ checked: 2026-12-02
 
 Robert A. Caro · Biography · 4 guest mentions
 
+Get the book: [English edition, Penguin Random House](https://www.penguinrandomhouse.com/books/22872/the-power-broker-by-robert-a-caro/9780394720241/)
+
 ## 1. Overview
 
 Caro's biography of Robert Moses, who never won elected office yet built New York's highways, bridges and parks, often at great cost to the communities in the way.

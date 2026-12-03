@@ -6,8 +6,8 @@ topics: ["startup"]
 guest_mentions: 9
 transcript_guests: 6
 body_status: author_material_read
-scenarios: [S01, S07]
-checked: 2026-12-02
+scenarios: [S01, S05, S07]
+checked: 2026-12-03
 ---
 
 # Working Backwards
@@ -75,13 +75,47 @@ English edition, from a bookseller's contents listing.
 
 ## 6. Notes
 
-Keywords: Working Backwards, PR/FAQ, input metrics, single-threaded leader
+Keywords: mechanisms, Bar Raiser, single-threaded leader, six-page narrative, PR/FAQ, input metrics, flywheel, two-way doors
 
-- Working Backwards and the PR/FAQ. On the official Working Backwards site, the method is a systematic way to vet ideas and create new products. The key tenet is to start by defining the customer experience, then iteratively work backwards from that point until the team achieves clarity of thought around what to build. The principal tool is the PR/FAQ: write the press release and a list of frequently asked questions before you build the product. Writing a press release is usually the last step in launching a new product. Doing it first is a forcing function that keeps the creator focused on the customer, rather than on competitors, current capabilities, or the profit-and-loss statement.
+### Key concepts
 
-- Input metrics. On the official site, input metrics are the drivers that, when managed well, lead to the desired outputs, such as profitable growth in revenue and customers. They should be controllable: the company can change them through its own actions and initiatives. They are usually customer-facing: when they improve, the customer experience improves. Output metrics such as orders, revenue, and profit matter, but they lag, and they generally cannot be manipulated directly or in a sustainable way. Finding the right input metrics is an iterative process.
+The ideas this book is known for, each explained for someone who has not read it. The sources are free articles on the authors' site, opened on 2026-12-03. "With agents" is this repository's view, untested.
 
-- Single-threaded leader. For any important initiative, ask who is the most senior person working on it full time and on nothing else, whether they can deliver it, and whether they control the resources. If all three answers are yes, you have a single-threaded leader; the team reporting to them works only on that initiative. The authors also say to remove as many dependencies on other teams as possible, accepting some duplicated effort.
+1. **Good intentions don't work; mechanisms do.** Amazon has a written set of Leadership Principles. The book's point is that writing them down changes little by itself. They hold because they are built into processes people go through anyway: how hiring is done, how plans are reviewed, how decisions are written up. A mechanism is a process that makes the wanted behavior happen whether or not anyone remembers to try.
+    - Source: [Amazon's Leadership Principles, on the authors' site](https://workingbackwards.com/concepts/leadership-principles/). Found on the page.
+    - With agents: carries over fully. A sentence in a prompt is an intention. A check that runs before hand-off, or a tool that cannot do the forbidden thing, is a mechanism.
+2. **The Bar Raiser.** Every interview loop includes one trained interviewer from outside the hiring team, called the Bar Raiser. Each interviewer assesses the candidate against a few of the principles and writes up the assessment alone, before anyone discusses it. The Bar Raiser's job is to keep the standard from slipping when a team is in a hurry to fill a seat, and they may veto the hire.
+    - Source: [The Bar Raiser process](https://workingbackwards.com/concepts/bar-raiser-hiring/). Found on the page.
+    - With agents: carries over to review. A reviewing agent is useful when it sits outside the work, judges against criteria fixed beforehand, writes its verdict before seeing anyone else's, and can stop the hand-off.
+3. **Single-threaded leadership.** For anything important, one leader works on it full time and on nothing else, and the team and the resources it needs report to that leader. The aim is to cut dependencies on other teams, because waiting on others is what slows work down. Amazon accepts some duplicated effort between teams as the price.
+    - Source: [Single-threaded leadership](https://workingbackwards.com/concepts/amazon-single-threaded-teams/). Found on the page.
+    - With agents: carries over. Give one agent or one session one job, together with the files and tools that job needs. Fewer hand-offs between agents matters more than better coordination among them.
+4. **Narratives in place of slides: the six-pager.** Amazon's senior team stopped using PowerPoint in meetings. A meeting starts with everyone silently reading a written narrative of up to six pages, and the discussion follows. Writing full sentences forces the author to connect the facts and show the reasoning, which bullet points let them skip. The page limit forces a choice of what matters.
+    - Source: [Narratives and decision making](https://workingbackwards.com/concepts/narratives-decision-making/). Found on the page.
+    - With agents: carries over in both directions. A brief written as connected prose leaves fewer gaps than a list of fragments. And asking an agent for its reasoning in sentences shows where the reasoning is thin.
+5. **Working backwards, and the PR/FAQ.** Start from the customer experience you want and work back to what has to be built. The tool is the PR/FAQ: before building anything, write the press release that would announce the finished product, and the list of hard questions with their answers. If the press release is not exciting, or the questions cannot be answered, the idea is not ready.
+    - Source: [The Working Backwards PR/FAQ process](https://workingbackwards.com/concepts/working-backwards-pr-faq-process/). Found on the page.
+    - With agents: carries over. Describe the finished result and how you would check it before handing the task off.
+6. **Input metrics, and the Weekly Business Review.** Output metrics such as orders, revenue and profit matter, and they cannot be moved directly. Input metrics are the things a team controls that lead to those outputs, such as selection, price and delivery speed, and they usually improve the customer's experience when they improve. Amazon reviews its input metrics every week and spends the meeting on what moved and why.
+    - Source: [Input metrics and the Weekly Business Review](https://workingbackwards.com/concepts/input-metrics/). Found on the page.
+    - With agents: carries over. Watch what you control, such as how clear the brief was and which checks ran, alongside whether the result was good.
+7. **The flywheel.** The idea comes from Jim Collins's [Good to Great](22-good-to-great.md), which the authors say greatly influenced Amazon. A flywheel is a loop in which each part pushes the next, so effort put in anywhere builds momentum for the whole. Amazon uses its flywheel to decide which input metrics to track: each part of the loop is something to measure and improve.
+    - Source: the input metrics article above, section on the flywheel method. Found on the page.
+    - With agents: a loose fit. The nearest thing is a correction written into the instructions, which improves every later run and so makes the next correction cheaper.
+8. **Planning and operating cadence.** A yearly planning process sets goals for input and output metrics, ranks the initiatives that would reach them, and allocates people and money accordingly. Weekly, monthly and quarterly reviews then check progress against the plan.
+    - Source: [Amazon's operating cadence](https://workingbackwards.com/concepts/amazon-operating-cadence/). Found on the page.
+    - With agents: little carries over beyond the habit of reviewing on a fixed rhythm.
+
+### Often cited with this book
+
+These are Amazon ideas that people often attribute to the book. They come from Jeff Bezos's letters to shareholders. Whether the book itself spells them out was not checked.
+
+1. **One-way doors and two-way doors.** Some decisions cannot be undone once made. Those are one-way doors and deserve slow, careful deliberation. Most decisions can be reversed if they turn out wrong. Those are two-way doors, and they should be made quickly by the people closest to the work, with a light process. The mistake Bezos warns about is using the heavy process for everything.
+    - Source: [Jeff Bezos's 2016 letter to shareholders](https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders), which says many decisions are reversible two-way doors and refers to the previous year's letter for detail. Found on the page. The 2015 letter could not be opened.
+    - With agents: carries over directly, and it is the basis of [Should the agent decide, or ask me first](../scenarios/s05-permissions-and-escalation.md). Editing a local draft is a two-way door. Sending, publishing, buying and deleting are one-way doors.
+2. **Disagree and commit, and deciding with about 70 percent of the information.** When there is no consensus, a person can say they disagree and still commit fully to the decision, which is faster than waiting for agreement. And most decisions should be made with roughly 70 percent of the information one would like to have, because waiting for 90 percent is usually too slow.
+    - Source: the same 2016 letter. Found on the page.
+    - With agents: the second half carries over as a stop rule for research tasks. The first half is about people.
 
 ## 7. For agent managers
 
@@ -103,3 +137,4 @@ Related: [The task I handed off went off course](../scenarios/s01-delegation-dri
 6. [Working Backwards site, About](https://workingbackwards.com/about/): author background in 1 and 4. [Concepts](https://workingbackwards.com/concepts/): the mechanisms named in 1 and 2.
 7. Chinese edition: [Douban](https://book.douban.com/subject/35771946/).
 8. [Working Backwards site, Single-Threaded Leadership](https://workingbackwards.com/concepts/amazon-single-threaded-teams/): the note on the single-threaded leader in 6.
+9. Key concepts in 6: the free articles on the authors' site and Jeff Bezos's 2016 letter to shareholders, each linked next to the concept it supports. Opened 2026-12-03.

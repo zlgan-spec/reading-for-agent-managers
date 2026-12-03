@@ -7,7 +7,7 @@ guest_mentions: 5
 transcript_guests: 4
 body_status: catalog_only
 scenarios: [S06]
-checked: 2026-12-02
+checked: 2026-12-03
 ---
 
 # Switch
@@ -16,7 +16,7 @@ checked: 2026-12-02
 
 Chip Heath & Dan Heath · Management · 5 guest mentions · Chinese edition: 《瞬变》
 
-Get the book: [English edition, Open Library](https://openlibrary.org/books/OL24234233M) · [Chinese edition, Douban](https://book.douban.com/subject/25828158/)
+Get the book: [English edition, the authors' site](https://heathbrothers.com/books/switch/) · [Chinese edition, Douban](https://book.douban.com/subject/25828158/)
 
 ## 1. Overview
 
@@ -25,6 +25,21 @@ Why change is hard even when people agree with it, and how to make it happen. Gu
 For leaders who need a team or organization to change.
 
 Based on: the table of contents, public material about the book, and guest transcripts.
+
+### Core ideas
+
+1. **Change is hard because two parts of the mind pull in different directions.** The rational mind and the emotional mind compete for control. One wants the change and the other wants the comfort of the existing routine. A change succeeds when it reaches both.
+    - Where: chapter 1. Source: [the authors' page for the book](https://heathbrothers.com/books/switch/). Authors' site, found on the page 2026-12-03.
+    - With agents: this one is about people. An agent has no emotional side to win over.
+2. **Three things to work on: the Rider, the Elephant and the Path.** Direct the Rider by making clear what to do: find the bright spots, script the critical moves, point to the destination. Motivate the Elephant, the emotional side: find the feeling, shrink the change, grow your people. Shape the Path by changing the situation so the right behavior is easier: tweak the environment, build habits, rally the herd.
+    - Where: chapters 2 to 10. Source: the chapter titles are in the table of contents in section 5. The frame is as [Shishir Mehrotra describes it on Lenny's Podcast, from 00:42:24](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/shishir-mehrotra/transcript.md), found in the transcript. Which chapters fall under which of the three comes from general knowledge of the book and was not checked against the text.
+    - With agents: the Rider and the Path carry over. Scripting the critical moves is writing the brief. Shaping the path is arranging the files, tools and checks so the right move is the easy one. The Elephant chapters are about people.
+3. **What looks like a people problem is often a situation problem.** The opening chapter gives three surprises about change. Besides this one: what looks like resistance is often a lack of clarity, and what looks like laziness is often exhaustion.
+    - Where: chapter 1, Three Surprises About Change. Source: the chapter title is in the table of contents. The three statements come from general knowledge of the book and were not checked against the text. The authors' page links to the first chapter.
+    - Read it now: [chapter 1, on the authors' site](https://heathbrothers.com/member-content/switch-chapter-one/). The link is on the authors' page; it could not be opened by script on 2026-12-03, so it may ask for a sign-in.
+    - With agents: the first two carry over directly. When an agent keeps doing the wrong thing, look at what it was given and how clear the instruction was before blaming the model. The third is about people.
+
+"With agents" is this repository's view, untested.
 
 ## 2. Why read it
 

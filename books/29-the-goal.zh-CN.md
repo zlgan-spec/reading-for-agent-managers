@@ -7,10 +7,10 @@ guest_mentions: 5
 transcript_guests: 5
 body_status: catalog_only
 scenarios: [S07]
-checked: 2026-12-02
+checked: 2026-12-03
 lang: zh-CN
 source: 29-the-goal.md
-source_sha256: 2c77e25161e69ae631bcfc3c4500881ba869839f7fc26e24bba4309d68fed90d
+source_sha256: 0c256961e032c464d2a8efe00178191f0169e0f75c120228f5c1cf26922ace1e
 ---
 
 # The Goal
@@ -28,6 +28,21 @@ Eliyahu M. Goldratt & Jeff Cox · 小说 · 5 位嘉宾提及 · 中文版：《
 写给在管流程、团队或管道、产出卡住了的人。
 
 本页依据：维基百科、出版社的版次说明、嘉宾逐字稿。
+
+### 核心观点
+
+1. **先弄清目标，再对着目标衡量。** 对一家公司来说，目标是现在和将来都赚钱。由此有三个衡量：throughput，系统通过销售产生钱的速度；inventory，投在打算卖出去的东西上的钱；operational expense，把 inventory 变成 throughput 花掉的钱。
+    - 书里的位置：小说的前段。出处：[维基百科，Theory of constraints](https://en.wikipedia.org/wiki/Theory_of_constraints)。二手来源，2026-12-03 页面上找到了。书的正文没有读。
+    - 用到 agent 上：成立。先定什么算产出，比如能用的结果，再去数活动量，比如开了几个 agent、出了多少页。
+2. **系统的产出，取决于约束能放过去多少。** 链条的强度取决于最弱的一环。小说里团队在工厂找到两个瓶颈，一台机器和热处理工序，把这两处疏通之后工厂的产出才上去。给别的环节提速不增加产出。
+    - 书里的位置：小说的中段。出处：[维基百科，The Goal](https://en.wikipedia.org/wiki/The_Goal_(novel)) 的 Bottlenecks 一节，以及 Theory of constraints。二手来源，2026-12-03 页面上找到了。最后一句来自对这本书的一般了解，没有对照原文核对。
+    - 马上读原文：[Routledge 版的 Google Books 预览](https://books.google.com/books?id=HyxLDQAAQBAJ&printsec=frontcover)，出版社授权，能读到一部分，英文。
+    - 用到 agent 上：直接成立。agent 的产出快了很多倍，约束就移到验收的人身上。[Mike Krieger 在 Lenny's Podcast 里说（00:13:54）](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/mike-krieger/transcript.md)，AI 写代码让新的瓶颈露了出来。
+3. **聚焦五步。** 找出约束。决定怎么把它用足。让其他环节都服从这个决定。给约束增加能力。约束移走之后回到第一步，别让惯性变成新的约束。
+    - 书里的位置：书中人物在故事里一步步摸出来的。出处：[维基百科，Theory of constraints](https://en.wikipedia.org/wiki/Theory_of_constraints)。二手来源，2026-12-03 页面上找到了。
+    - 用到 agent 上：成立，可以当成做事的顺序。找到活堆在哪一步。这一步只花在非它不可的事上。其他环节按它的节奏走，通常就是少开几个 agent。再用脚本或负责审查的 agent 加能力。然后重新看一遍。
+
+“用到 agent 上”是本仓库的看法，没有做过测试。
 
 ## 2. 为什么读
 

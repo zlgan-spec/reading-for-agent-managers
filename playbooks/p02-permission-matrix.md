@@ -3,7 +3,7 @@ id: P02
 kind: playbook
 title: "Permission Matrix"
 scenario: S05
-books: [B23, B38, B40]
+books: [B04, B23, B38, B40]
 cues: ["permission rules", "what can it do without asking", "approval rules"]
 status: untested
 ---
@@ -50,6 +50,7 @@ You ask an agent to compare three products. It reads the product sheets and lays
 
 ## Where it comes from
 
+- [Working Backwards](../books/04-working-backwards.md): two-way doors and one-way doors. Decisions that can be reversed get a light process; ones that cannot get a careful one.
 - [High Growth Handbook](../books/23-high-growth-handbook.md), the managing-yourself chapter: delegation goes wrong in two directions.
 - [Shape Up](../books/38-shape-up.md), chapter 3: set boundaries first.
 - [The Power Broker](../books/40-the-power-broker.md): what can happen is decided by structure more than by stated intent.

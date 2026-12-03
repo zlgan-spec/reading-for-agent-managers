@@ -10,7 +10,7 @@ scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 41-zero-to-one.md
-source_sha256: 7fd4705409496f76be87ab02b28b1d13b0faa8e2e889df3776432082a871cc4c
+source_sha256: f20a63c1659bec0ecf895b601818a8111824037047723537d986c98fbd43a0cc
 ---
 
 # Zero to One
@@ -19,7 +19,7 @@ source_sha256: 7fd4705409496f76be87ab02b28b1d13b0faa8e2e889df3776432082a871cc4c
 
 Peter Thiel & Blake Masters · 创业 · 4 位嘉宾提及 · 中文版：《从0到1》
 
-读这本书：[中文版，豆瓣](https://book.douban.com/subject/26297606/) · [英文版，Open Library](https://openlibrary.org/books/OL25648567M)
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/26297606/) · [英文版，Penguin Random House 出版社](https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/)
 
 ## 1. 概览
 

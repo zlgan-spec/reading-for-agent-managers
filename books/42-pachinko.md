@@ -16,7 +16,7 @@ checked: 2026-12-02
 
 Min Jin Lee · Novel · 4 guest mentions · Chinese edition: 《柏青哥》
 
-Get the book: [Chinese edition, Douban](https://book.douban.com/subject/30424101/)
+Get the book: [English edition, Hachette Book Group](https://www.hachettebookgroup.com/titles/min-jin-lee/pachinko/9781455563920/) · [Chinese edition, Douban](https://book.douban.com/subject/30424101/)
 
 ## 1. Overview
 

@@ -10,7 +10,7 @@ scenarios: [S01]
 checked: 2026-12-02
 lang: zh-CN
 source: 16-never-split-the-difference.md
-source_sha256: f503381af990dd85b4fc57d6a67b3596598c17fbb44ed37d9c07c2e98c030f5f
+source_sha256: 8e8ac15f7bc14b17ecfd190ae1262cf6ebd4dd48026ca15e68cd4557947c6dcc
 ---
 
 # Never Split the Difference
@@ -19,7 +19,7 @@ source_sha256: f503381af990dd85b4fc57d6a67b3596598c17fbb44ed37d9c07c2e98c030f5f
 
 Chris Voss & Tahl Raz · 沟通 · 6 位嘉宾提及 · 中文版：《掌控谈话》
 
-读这本书：[中文版，豆瓣](https://book.douban.com/subject/30358753/) · [英文版，Open Library](https://openlibrary.org/books/OL26706016M)
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/30358753/) · [英文版，作者的公司 Black Swan Group](https://www.blackswanltd.com/never-split-the-difference)
 
 ## 1. 概览
 

@@ -3,7 +3,7 @@ id: S05
 kind: scenario
 title: "Should the agent decide, or ask me first"
 playbook: P02
-books: [B23, B38, B40]
+books: [B04, B23, B38, B40]
 cues: ["it did it without asking", "it sent it without telling me", "it asks about everything", "how much should I let it decide", "what should it be allowed to do", "it deleted something", "it went ahead on its own"]
 status: untested
 ---
@@ -26,6 +26,8 @@ Split the actions in a task into four kinds and say something about each:
 4. Acting on the outside world: sending messages or email, publishing, buying, deleting.
 
 For the first three, when authorized and reversible, let it move ahead on its own within the scope. The fourth cannot be taken back, so it comes after you have looked.
+
+Amazon has a name for this split: two-way doors and one-way doors. A two-way door is a decision you can walk back through if it turns out wrong, and it should be made quickly with a light process. A one-way door cannot be undone, so it gets slow and careful deliberation. The mistake is to use one process for both. The idea is explained on the [Working Backwards](../books/04-working-backwards.md#often-cited-with-this-book) page.
 
 Giving the agent a role name such as "fully responsible" does not solve this. What matters in a specific task is what permissions it has, who is affected by what it does, and whether a mistake can be undone.
 
@@ -86,6 +88,7 @@ These are guests on Lenny's Podcast describing their own products and teams, par
 |---|---|---|---|
 | Delegation goes wrong in two directions | [High Growth Handbook](../books/23-high-growth-handbook.md): [The role of the CEO: managing yourself](https://growth.eladgil.com/book/the-role-of-the-ceo/role-of-the-ceo-managing-yourself/) | Book text, official free edition | Found on the page, 2026-12-02 |
 | Set boundaries before handing over | [Shape Up](../books/38-shape-up.md): [chapter 3, Set Boundaries](https://basecamp.com/shapeup/1.2-chapter-03) | Book text, official free edition | Found on the page, 2026-12-02 |
+| Reversible and irreversible decisions deserve different processes | [Working Backwards](../books/04-working-backwards.md): [Jeff Bezos's 2016 letter to shareholders](https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders) | Shareholder letter. An Amazon idea, not confirmed to be in the book | Found on the page, 2026-12-03 |
 | Power sits in structure more than in stated intent | [The Power Broker](../books/40-the-power-broker.md): notes on the book page | Not itemized on the book page | Not checked this round |
 
 What is under "What you can do", and the templates, are this repository's application of these sources to agents. They are not the authors' claims and have not been tested in controlled runs.

@@ -16,7 +16,7 @@ checked: 2026-12-02
 
 Don Norman · Design · 7 guest mentions · Chinese edition: 《设计心理学1》
 
-Get the book: [Chinese edition, Douban](https://book.douban.com/subject/26102860/)
+Get the book: [English edition, the author's site](https://jnd.org/books/the-design-of-everyday-things-revised-and-expanded-edition/) · [Chinese edition, Douban](https://book.douban.com/subject/26102860/)
 
 ## 1. Overview
 

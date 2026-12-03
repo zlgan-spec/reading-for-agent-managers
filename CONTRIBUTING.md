@@ -31,7 +31,7 @@ What I am unsure of:
 
 - Edit the English page first, then the Chinese page. Update the Chinese page's `source_sha256` and run `python3 scripts/check_zh_sync.py`, `python3 scripts/check_links.py` and `python3 scripts/check_index.py`.
 - Section 5 uses nested lists, four spaces per level, one entry per line, in the source's wording and order. Do not fill in levels the source lacks.
-- Section 6 is keywords plus at most five notes, each traceable in section 8.
+- Section 6 is keywords plus the key concepts the book is known for, with no limit on how many. Explain each for a reader who has not read the book, and give each a source.
 - Section 7 is plain paragraphs. Start from something specific the book says, say how it applies when working with agents, and say which parts are about people and do not carry over. No sub-headings, and do not repeat disclaimers.
 - Novels and biographies do not need a practice forced out of them.
 - English pages link to English pages and Chinese pages to Chinese pages. The language switch at the top of each page is the way across.

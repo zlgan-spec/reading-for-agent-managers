@@ -10,7 +10,7 @@ scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 26-man-s-search-for-meaning.md
-source_sha256: 03ad08cf5763c5092200d18f0de217640d87da17510b31efbf62eed7bd81ef7d
+source_sha256: 650309b7cd80076117ca1a8eb8387182d7b6c4094b88b97c60651c7b3d1b03b5
 ---
 
 # Man's Search for Meaning
@@ -19,7 +19,7 @@ source_sha256: 03ad08cf5763c5092200d18f0de217640d87da17510b31efbf62eed7bd81ef7d
 
 Viktor E. Frankl · 传记 · 5 位嘉宾提及 · 中文版：《活出生命的意义》
 
-读这本书：[中文版，豆瓣](https://book.douban.com/subject/26373271/) · [英文版，Open Library](https://openlibrary.org/books/OL58936271M)
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/26373271/) · [英文版，Beacon Press 出版社](https://www.beacon.org/Mans-Search-for-Meaning-P602.aspx)
 
 ## 1. 概览
 

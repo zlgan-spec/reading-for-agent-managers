@@ -10,7 +10,7 @@ scenarios: []
 checked: 2026-12-02
 lang: zh-CN
 source: 17-shoe-dog.md
-source_sha256: 470a7f339d393be6617a479d6b37edb7fa490cd2024b50b73e5024d2273d793b
+source_sha256: 17d0307a9b5cd6a913d49b04f01dc9ebad6ca8917316c47f648a4c6a5ac7f4d0
 ---
 
 # Shoe Dog
@@ -19,7 +19,7 @@ source_sha256: 470a7f339d393be6617a479d6b37edb7fa490cd2024b50b73e5024d2273d793b
 
 Phil Knight · 创业 · 6 位嘉宾提及 · 中文版：《鞋狗》
 
-读这本书：[中文版，豆瓣](https://book.douban.com/subject/26860776/)
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/26860776/) · [英文版，Open Library 书籍页](https://openlibrary.org/works/OL17825802W)
 
 ## 1. 概览
 

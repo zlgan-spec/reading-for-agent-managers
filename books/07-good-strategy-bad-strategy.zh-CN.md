@@ -10,7 +10,7 @@ scenarios: [S01, S02]
 checked: 2026-12-02
 lang: zh-CN
 source: 07-good-strategy-bad-strategy.md
-source_sha256: 2159c70cb051d61ec7a9f9a514543c5d94dbcbeb7c7c4003084e2195dea28181
+source_sha256: 60939557174d40b62bbff7ef83312931d956b4517d770088e7628f2b06a4bf75
 ---
 
 # Good Strategy Bad Strategy
@@ -19,7 +19,7 @@ source_sha256: 2159c70cb051d61ec7a9f9a514543c5d94dbcbeb7c7c4003084e2195dea28181
 
 Richard Rumelt · 战略 · 7 位嘉宾提及 · 中文版：《好战略，坏战略》
 
-读这本书：[中文版，豆瓣](https://book.douban.com/subject/27593604/)
+读这本书：[中文版，豆瓣](https://book.douban.com/subject/27593604/) · [英文版，Profile Books 出版社](https://profilebooks.com/work/good-strategy-bad-strategy/)
 
 ## 1. 概览
 

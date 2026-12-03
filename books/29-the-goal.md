@@ -7,7 +7,7 @@ guest_mentions: 5
 transcript_guests: 5
 body_status: catalog_only
 scenarios: [S07]
-checked: 2026-12-02
+checked: 2026-12-03
 ---
 
 # The Goal
@@ -25,6 +25,21 @@ A business novel. Plant manager Alex Rogo has three months to save his factory; 
 For anyone running a process, team or pipeline whose output is stuck.
 
 Based on: Wikipedia, the publishers' edition notes, and guest transcripts.
+
+### Core ideas
+
+1. **Know the goal, and measure against it.** For a company the goal is to make money now and in the future. Three measures follow from it: throughput, the rate at which the system generates money through sales; inventory, the money invested in things it intends to sell; and operational expense, the money spent turning inventory into throughput.
+    - Where: the early chapters of the novel. Source: [Wikipedia, Theory of constraints](https://en.wikipedia.org/wiki/Theory_of_constraints). Secondary source, found on the page 2026-12-03. The book's own text was not read.
+    - With agents: carries over. Decide what counts as output, such as results you can use, before counting activity, such as agents running or pages produced.
+2. **A system produces only as much as its constraint lets through.** A chain is no stronger than its weakest link. In the novel the team finds two bottlenecks in the plant, a machine and the heat-treatment step, and the plant's output rises once those two are relieved. Speeding up any other step adds nothing.
+    - Where: the middle of the novel. Source: [Wikipedia, The Goal](https://en.wikipedia.org/wiki/The_Goal_(novel)), section Bottlenecks, and Theory of constraints. Secondary sources, found on the pages 2026-12-03. The last sentence comes from general knowledge of the book and was not checked against the text.
+    - Read it now: [Google Books preview of the Routledge edition](https://books.google.com/books?id=HyxLDQAAQBAJ&printsec=frontcover), authorised by the publisher. It shows part of the book.
+    - With agents: carries over directly. Once agents produce many times faster, the constraint moves to the person checking the work. [Mike Krieger says on Lenny's Podcast (00:13:54)](https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/mike-krieger/transcript.md) that AI-written code exposes new bottlenecks.
+3. **Five focusing steps.** Identify the constraint. Decide how to get the most out of it. Make everything else follow that decision. Add capacity at the constraint. When the constraint has moved, go back to the first step, and do not let habit become the new constraint.
+    - Where: worked out by the characters over the course of the novel. Source: [Wikipedia, Theory of constraints](https://en.wikipedia.org/wiki/Theory_of_constraints). Secondary source, found on the page 2026-12-03.
+    - With agents: carries over as an order of work. Find where work is queuing. Spend that step only on what needs it. Run the rest at its pace, which usually means fewer agents at once. Then add capacity with scripts or a reviewing agent. Then look again.
+
+"With agents" is this repository's view, untested.
 
 ## 2. Why read it
 

@@ -16,7 +16,7 @@ checked: 2026-12-02
 
 Liu Cixin · Novel · 6 guest mentions · Chinese edition: 《三体》
 
-Get the book: [Chinese edition, Douban](https://book.douban.com/subject/2567698/)
+Get the book: [English edition, Open Library](https://openlibrary.org/works/OL46515196W) · [Chinese edition, Douban](https://book.douban.com/subject/2567698/)
 
 ## 1. Overview
 
